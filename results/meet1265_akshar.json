@@ -1,0 +1,3258 @@
+{
+  "device": "cpu",
+  "epochs": 30,
+  "image_size": 96,
+  "batch_size": 64,
+  "lr": 0.001,
+  "weight_decay": 0.0001,
+  "seed": 0,
+  "augment": true,
+  "invert": true,
+  "train_size": 2548,
+  "test_size": 782,
+  "num_classes": 432,
+  "test_accuracy": 0.06777493606138107,
+  "best_test_accuracy": 0.07161125319693094,
+  "final_train_accuracy": 0.07260596546310832,
+  "macro_accuracy": 0.06712962962962964,
+  "classes_with_test_support": 432,
+  "classes_with_zero_test_support": 0,
+  "history": [
+    {
+      "epoch": 1,
+      "train_loss": 6.073359540343472,
+      "train_accuracy": 0.0027472527472527475,
+      "test_loss": 6.068767536631631,
+      "test_accuracy": 0.0025575447570332483
+    },
+    {
+      "epoch": 2,
+      "train_loss": 6.069887736154314,
+      "train_accuracy": 0.0007849293563579278,
+      "test_loss": 6.068548448860188,
+      "test_accuracy": 0.0012787723785166241
+    },
+    {
+      "epoch": 3,
+      "train_loss": 6.069671682510496,
+      "train_accuracy": 0.0019623233908948193,
+      "test_loss": 6.06833604168709,
+      "test_accuracy": 0.0038363171355498722
+    },
+    {
+      "epoch": 4,
+      "train_loss": 6.067439632475657,
+      "train_accuracy": 0.0019623233908948193,
+      "test_loss": 6.043143807774615,
+      "test_accuracy": 0.005115089514066497
+    },
+    {
+      "epoch": 5,
+      "train_loss": 5.975020269396915,
+      "train_accuracy": 0.0043171114599686025,
+      "test_loss": 5.877669623440794,
+      "test_accuracy": 0.0076726342710997444
+    },
+    {
+      "epoch": 6,
+      "train_loss": 5.819889263230927,
+      "train_accuracy": 0.005886970172684459,
+      "test_loss": 5.743514400004121,
+      "test_accuracy": 0.0038363171355498722
+    },
+    {
+      "epoch": 7,
+      "train_loss": 5.681586041742442,
+      "train_accuracy": 0.007456828885400314,
+      "test_loss": 5.630547596670477,
+      "test_accuracy": 0.017902813299232736
+    },
+    {
+      "epoch": 8,
+      "train_loss": 5.572822115672065,
+      "train_accuracy": 0.012951334379905808,
+      "test_loss": 5.515498130827608,
+      "test_accuracy": 0.017902813299232736
+    },
+    {
+      "epoch": 9,
+      "train_loss": 5.432839472215254,
+      "train_accuracy": 0.016875981161695447,
+      "test_loss": 5.419737854881969,
+      "test_accuracy": 0.01918158567774936
+    },
+    {
+      "epoch": 10,
+      "train_loss": 5.33406294533746,
+      "train_accuracy": 0.012951334379905808,
+      "test_loss": 5.324565688667395,
+      "test_accuracy": 0.023017902813299233
+    },
+    {
+      "epoch": 11,
+      "train_loss": 5.239130836079596,
+      "train_accuracy": 0.02119309262166405,
+      "test_loss": 5.23251834123031,
+      "test_accuracy": 0.01918158567774936
+    },
+    {
+      "epoch": 12,
+      "train_loss": 5.139655374470086,
+      "train_accuracy": 0.023940345368916798,
+      "test_loss": 5.144185400375015,
+      "test_accuracy": 0.020460358056265986
+    },
+    {
+      "epoch": 13,
+      "train_loss": 5.022261047662708,
+      "train_accuracy": 0.020015698587127158,
+      "test_loss": 5.0623595842619995,
+      "test_accuracy": 0.02557544757033248
+    },
+    {
+      "epoch": 14,
+      "train_loss": 4.9505154790833386,
+      "train_accuracy": 0.03218210361067504,
+      "test_loss": 5.020812935841358,
+      "test_accuracy": 0.029411764705882353
+    },
+    {
+      "epoch": 15,
+      "train_loss": 4.890565380383885,
+      "train_accuracy": 0.025902668759811617,
+      "test_loss": 4.923343514542445,
+      "test_accuracy": 0.04092071611253197
+    },
+    {
+      "epoch": 16,
+      "train_loss": 4.808007695424126,
+      "train_accuracy": 0.03571428571428571,
+      "test_loss": 4.856496116999165,
+      "test_accuracy": 0.02557544757033248
+    },
+    {
+      "epoch": 17,
+      "train_loss": 4.726339890406682,
+      "train_accuracy": 0.045133437990580845,
+      "test_loss": 4.776453731614915,
+      "test_accuracy": 0.034526854219948847
+    },
+    {
+      "epoch": 18,
+      "train_loss": 4.685817459501688,
+      "train_accuracy": 0.03532182103610675,
+      "test_loss": 4.711989640579809,
+      "test_accuracy": 0.0370843989769821
+    },
+    {
+      "epoch": 19,
+      "train_loss": 4.613827607321028,
+      "train_accuracy": 0.04434850863422292,
+      "test_loss": 4.647004605559132,
+      "test_accuracy": 0.04603580562659847
+    },
+    {
+      "epoch": 20,
+      "train_loss": 4.544955323217803,
+      "train_accuracy": 0.05572998430141287,
+      "test_loss": 4.590371107506325,
+      "test_accuracy": 0.05115089514066496
+    },
+    {
+      "epoch": 21,
+      "train_loss": 4.495777453507883,
+      "train_accuracy": 0.05612244897959184,
+      "test_loss": 4.555157156551585,
+      "test_accuracy": 0.04859335038363171
+    },
+    {
+      "epoch": 22,
+      "train_loss": 4.443168819792791,
+      "train_accuracy": 0.049843014128728415,
+      "test_loss": 4.5364602142587644,
+      "test_accuracy": 0.05370843989769821
+    },
+    {
+      "epoch": 23,
+      "train_loss": 4.403108078793417,
+      "train_accuracy": 0.06318681318681318,
+      "test_loss": 4.490191890150689,
+      "test_accuracy": 0.07161125319693094
+    },
+    {
+      "epoch": 24,
+      "train_loss": 4.373936742965243,
+      "train_accuracy": 0.05926216640502355,
+      "test_loss": 4.476388006868874,
+      "test_accuracy": 0.058823529411764705
+    },
+    {
+      "epoch": 25,
+      "train_loss": 4.341846235505828,
+      "train_accuracy": 0.05847723704866562,
+      "test_loss": 4.434207278444334,
+      "test_accuracy": 0.06905370843989769
+    },
+    {
+      "epoch": 26,
+      "train_loss": 4.2735205864419745,
+      "train_accuracy": 0.06671899529042387,
+      "test_loss": 4.463377839159173,
+      "test_accuracy": 0.06010230179028133
+    },
+    {
+      "epoch": 27,
+      "train_loss": 4.22743781282913,
+      "train_accuracy": 0.06711145996860282,
+      "test_loss": 4.336913736884856,
+      "test_accuracy": 0.0639386189258312
+    },
+    {
+      "epoch": 28,
+      "train_loss": 4.2134395439171906,
+      "train_accuracy": 0.07142857142857142,
+      "test_loss": 4.377575793839477,
+      "test_accuracy": 0.06521739130434782
+    },
+    {
+      "epoch": 29,
+      "train_loss": 4.194003702520014,
+      "train_accuracy": 0.07967032967032966,
+      "test_loss": 4.311006130159968,
+      "test_accuracy": 0.06010230179028133
+    },
+    {
+      "epoch": 30,
+      "train_loss": 4.15919641797172,
+      "train_accuracy": 0.07260596546310832,
+      "test_loss": 4.28827399548972,
+      "test_accuracy": 0.06777493606138107
+    }
+  ],
+  "per_class": [
+    {
+      "index": 0,
+      "support": 2,
+      "correct": 0,
+      "accuracy": 0.0,
+      "label": "અ"
+    },
+    {
+      "index": 1,
+      "support": 2,
+      "correct": 0,
+      "accuracy": 0.0,
+      "label": "આ"
+    },
+    {
+      "index": 2,
+      "support": 2,
+      "correct": 0,
+      "accuracy": 0.0,
+      "label": "ઇ"
+    },
+    {
+      "index": 3,
+      "support": 2,
+      "correct": 0,
+      "accuracy": 0.0,
+      "label": "ઈ"
+    },
+    {
+      "index": 4,
+      "support": 2,
+      "correct": 1,
+      "accuracy": 0.5,
+      "label": "ઉ"
+    },
+    {
+      "index": 5,
+      "support": 2,
+      "correct": 0,
+      "accuracy": 0.0,
+      "label": "ઊ"
+    },
+    {
+      "index": 6,
+      "support": 2,
+      "correct": 0,
+      "accuracy": 0.0,
+      "label": "ઋ"
+    },
+    {
+      "index": 7,
+      "support": 2,
+      "correct": 0,
+      "accuracy": 0.0,
+      "label": "એ"
+    },
+    {
+      "index": 8,
+      "support": 2,
+      "correct": 0,
+      "accuracy": 0.0,
+      "label": "ઐ"
+    },
+    {
+      "index": 9,
+      "support": 2,
+      "correct": 0,
+      "accuracy": 0.0,
+      "label": "ઓ"
+    },
+    {
+      "index": 10,
+      "support": 2,
+      "correct": 0,
+      "accuracy": 0.0,
+      "label": "ઔ"
+    },
+    {
+      "index": 11,
+      "support": 2,
+      "correct": 0,
+      "accuracy": 0.0,
+      "label": "અં"
+    },
+    {
+      "index": 12,
+      "support": 2,
+      "correct": 0,
+      "accuracy": 0.0,
+      "label": "ક"
+    },
+    {
+      "index": 13,
+      "support": 1,
+      "correct": 0,
+      "accuracy": 0.0,
+      "label": "કા"
+    },
+    {
+      "index": 14,
+      "support": 1,
+      "correct": 0,
+      "accuracy": 0.0,
+      "label": "કિ"
+    },
+    {
+      "index": 15,
+      "support": 2,
+      "correct": 0,
+      "accuracy": 0.0,
+      "label": "કી"
+    },
+    {
+      "index": 16,
+      "support": 2,
+      "correct": 0,
+      "accuracy": 0.0,
+      "label": "કુ"
+    },
+    {
+      "index": 17,
+      "support": 2,
+      "correct": 0,
+      "accuracy": 0.0,
+      "label": "કૂ"
+    },
+    {
+      "index": 18,
+      "support": 2,
+      "correct": 0,
+      "accuracy": 0.0,
+      "label": "કે"
+    },
+    {
+      "index": 19,
+      "support": 2,
+      "correct": 0,
+      "accuracy": 0.0,
+      "label": "કૈ"
+    },
+    {
+      "index": 20,
+      "support": 2,
+      "correct": 0,
+      "accuracy": 0.0,
+      "label": "કો"
+    },
+    {
+      "index": 21,
+      "support": 2,
+      "correct": 0,
+      "accuracy": 0.0,
+      "label": "કૌ"
+    },
+    {
+      "index": 22,
+      "support": 2,
+      "correct": 0,
+      "accuracy": 0.0,
+      "label": "કં"
+    },
+    {
+      "index": 23,
+      "support": 2,
+      "correct": 0,
+      "accuracy": 0.0,
+      "label": "કઃ"
+    },
+    {
+      "index": 24,
+      "support": 2,
+      "correct": 1,
+      "accuracy": 0.5,
+      "label": "ખ"
+    },
+    {
+      "index": 25,
+      "support": 2,
+      "correct": 1,
+      "accuracy": 0.5,
+      "label": "ખા"
+    },
+    {
+      "index": 26,
+      "support": 2,
+      "correct": 0,
+      "accuracy": 0.0,
+      "label": "ખિ"
+    },
+    {
+      "index": 27,
+      "support": 2,
+      "correct": 1,
+      "accuracy": 0.5,
+      "label": "ખી"
+    },
+    {
+      "index": 28,
+      "support": 2,
+      "correct": 0,
+      "accuracy": 0.0,
+      "label": "ખુ"
+    },
+    {
+      "index": 29,
+      "support": 2,
+      "correct": 0,
+      "accuracy": 0.0,
+      "label": "ખૂ"
+    },
+    {
+      "index": 30,
+      "support": 2,
+      "correct": 0,
+      "accuracy": 0.0,
+      "label": "ખે"
+    },
+    {
+      "index": 31,
+      "support": 2,
+      "correct": 0,
+      "accuracy": 0.0,
+      "label": "ખૈ"
+    },
+    {
+      "index": 32,
+      "support": 2,
+      "correct": 0,
+      "accuracy": 0.0,
+      "label": "ખો"
+    },
+    {
+      "index": 33,
+      "support": 2,
+      "correct": 0,
+      "accuracy": 0.0,
+      "label": "ખૌ"
+    },
+    {
+      "index": 34,
+      "support": 2,
+      "correct": 0,
+      "accuracy": 0.0,
+      "label": "ખં"
+    },
+    {
+      "index": 35,
+      "support": 2,
+      "correct": 1,
+      "accuracy": 0.5,
+      "label": "ખઃ"
+    },
+    {
+      "index": 36,
+      "support": 2,
+      "correct": 0,
+      "accuracy": 0.0,
+      "label": "ગ"
+    },
+    {
+      "index": 37,
+      "support": 2,
+      "correct": 0,
+      "accuracy": 0.0,
+      "label": "ગા"
+    },
+    {
+      "index": 38,
+      "support": 2,
+      "correct": 0,
+      "accuracy": 0.0,
+      "label": "ગિ"
+    },
+    {
+      "index": 39,
+      "support": 2,
+      "correct": 0,
+      "accuracy": 0.0,
+      "label": "ગી"
+    },
+    {
+      "index": 40,
+      "support": 2,
+      "correct": 0,
+      "accuracy": 0.0,
+      "label": "ગુ"
+    },
+    {
+      "index": 41,
+      "support": 2,
+      "correct": 0,
+      "accuracy": 0.0,
+      "label": "ગૂ"
+    },
+    {
+      "index": 42,
+      "support": 2,
+      "correct": 0,
+      "accuracy": 0.0,
+      "label": "ગે"
+    },
+    {
+      "index": 43,
+      "support": 1,
+      "correct": 0,
+      "accuracy": 0.0,
+      "label": "ગૈ"
+    },
+    {
+      "index": 44,
+      "support": 2,
+      "correct": 0,
+      "accuracy": 0.0,
+      "label": "ગો"
+    },
+    {
+      "index": 45,
+      "support": 2,
+      "correct": 0,
+      "accuracy": 0.0,
+      "label": "ગૌ"
+    },
+    {
+      "index": 46,
+      "support": 2,
+      "correct": 0,
+      "accuracy": 0.0,
+      "label": "ગં"
+    },
+    {
+      "index": 47,
+      "support": 2,
+      "correct": 0,
+      "accuracy": 0.0,
+      "label": "ગઃ"
+    },
+    {
+      "index": 48,
+      "support": 2,
+      "correct": 0,
+      "accuracy": 0.0,
+      "label": "ઘ"
+    },
+    {
+      "index": 49,
+      "support": 2,
+      "correct": 0,
+      "accuracy": 0.0,
+      "label": "ઘા"
+    },
+    {
+      "index": 50,
+      "support": 2,
+      "correct": 0,
+      "accuracy": 0.0,
+      "label": "ઘિ"
+    },
+    {
+      "index": 51,
+      "support": 2,
+      "correct": 0,
+      "accuracy": 0.0,
+      "label": "ઘી"
+    },
+    {
+      "index": 52,
+      "support": 2,
+      "correct": 0,
+      "accuracy": 0.0,
+      "label": "ઘુ"
+    },
+    {
+      "index": 53,
+      "support": 2,
+      "correct": 0,
+      "accuracy": 0.0,
+      "label": "ઘૂ"
+    },
+    {
+      "index": 54,
+      "support": 2,
+      "correct": 0,
+      "accuracy": 0.0,
+      "label": "ઘે"
+    },
+    {
+      "index": 55,
+      "support": 2,
+      "correct": 0,
+      "accuracy": 0.0,
+      "label": "ઘૈ"
+    },
+    {
+      "index": 56,
+      "support": 2,
+      "correct": 0,
+      "accuracy": 0.0,
+      "label": "ઘો"
+    },
+    {
+      "index": 57,
+      "support": 2,
+      "correct": 1,
+      "accuracy": 0.5,
+      "label": "ઘૌ"
+    },
+    {
+      "index": 58,
+      "support": 2,
+      "correct": 0,
+      "accuracy": 0.0,
+      "label": "ઘં"
+    },
+    {
+      "index": 59,
+      "support": 2,
+      "correct": 0,
+      "accuracy": 0.0,
+      "label": "ઘઃ"
+    },
+    {
+      "index": 60,
+      "support": 2,
+      "correct": 0,
+      "accuracy": 0.0,
+      "label": "ચ"
+    },
+    {
+      "index": 61,
+      "support": 2,
+      "correct": 0,
+      "accuracy": 0.0,
+      "label": "ચા"
+    },
+    {
+      "index": 62,
+      "support": 2,
+      "correct": 0,
+      "accuracy": 0.0,
+      "label": "ચિ"
+    },
+    {
+      "index": 63,
+      "support": 2,
+      "correct": 0,
+      "accuracy": 0.0,
+      "label": "ચી"
+    },
+    {
+      "index": 64,
+      "support": 2,
+      "correct": 0,
+      "accuracy": 0.0,
+      "label": "ચુ"
+    },
+    {
+      "index": 65,
+      "support": 2,
+      "correct": 0,
+      "accuracy": 0.0,
+      "label": "ચૂ"
+    },
+    {
+      "index": 66,
+      "support": 2,
+      "correct": 0,
+      "accuracy": 0.0,
+      "label": "ચે"
+    },
+    {
+      "index": 67,
+      "support": 2,
+      "correct": 0,
+      "accuracy": 0.0,
+      "label": "ચૈ"
+    },
+    {
+      "index": 68,
+      "support": 2,
+      "correct": 0,
+      "accuracy": 0.0,
+      "label": "ચો"
+    },
+    {
+      "index": 69,
+      "support": 2,
+      "correct": 0,
+      "accuracy": 0.0,
+      "label": "ચૌ"
+    },
+    {
+      "index": 70,
+      "support": 2,
+      "correct": 0,
+      "accuracy": 0.0,
+      "label": "ચં"
+    },
+    {
+      "index": 71,
+      "support": 2,
+      "correct": 0,
+      "accuracy": 0.0,
+      "label": "ચઃ"
+    },
+    {
+      "index": 72,
+      "support": 2,
+      "correct": 0,
+      "accuracy": 0.0,
+      "label": "છ"
+    },
+    {
+      "index": 73,
+      "support": 2,
+      "correct": 0,
+      "accuracy": 0.0,
+      "label": "છા"
+    },
+    {
+      "index": 74,
+      "support": 2,
+      "correct": 0,
+      "accuracy": 0.0,
+      "label": "છિ"
+    },
+    {
+      "index": 75,
+      "support": 2,
+      "correct": 0,
+      "accuracy": 0.0,
+      "label": "છી"
+    },
+    {
+      "index": 76,
+      "support": 2,
+      "correct": 0,
+      "accuracy": 0.0,
+      "label": "છુ"
+    },
+    {
+      "index": 77,
+      "support": 2,
+      "correct": 0,
+      "accuracy": 0.0,
+      "label": "છૂ"
+    },
+    {
+      "index": 78,
+      "support": 2,
+      "correct": 0,
+      "accuracy": 0.0,
+      "label": "છે"
+    },
+    {
+      "index": 79,
+      "support": 2,
+      "correct": 0,
+      "accuracy": 0.0,
+      "label": "છૈ"
+    },
+    {
+      "index": 80,
+      "support": 2,
+      "correct": 0,
+      "accuracy": 0.0,
+      "label": "છો"
+    },
+    {
+      "index": 81,
+      "support": 2,
+      "correct": 0,
+      "accuracy": 0.0,
+      "label": "છૌ"
+    },
+    {
+      "index": 82,
+      "support": 2,
+      "correct": 0,
+      "accuracy": 0.0,
+      "label": "છં"
+    },
+    {
+      "index": 83,
+      "support": 2,
+      "correct": 0,
+      "accuracy": 0.0,
+      "label": "છઃ"
+    },
+    {
+      "index": 84,
+      "support": 2,
+      "correct": 0,
+      "accuracy": 0.0,
+      "label": "જ"
+    },
+    {
+      "index": 85,
+      "support": 2,
+      "correct": 0,
+      "accuracy": 0.0,
+      "label": "જા"
+    },
+    {
+      "index": 86,
+      "support": 1,
+      "correct": 0,
+      "accuracy": 0.0,
+      "label": "જિ"
+    },
+    {
+      "index": 87,
+      "support": 2,
+      "correct": 0,
+      "accuracy": 0.0,
+      "label": "જી"
+    },
+    {
+      "index": 88,
+      "support": 2,
+      "correct": 0,
+      "accuracy": 0.0,
+      "label": "જુ"
+    },
+    {
+      "index": 89,
+      "support": 2,
+      "correct": 0,
+      "accuracy": 0.0,
+      "label": "જૂ"
+    },
+    {
+      "index": 90,
+      "support": 2,
+      "correct": 0,
+      "accuracy": 0.0,
+      "label": "જે"
+    },
+    {
+      "index": 91,
+      "support": 2,
+      "correct": 0,
+      "accuracy": 0.0,
+      "label": "જૈ"
+    },
+    {
+      "index": 92,
+      "support": 2,
+      "correct": 0,
+      "accuracy": 0.0,
+      "label": "જો"
+    },
+    {
+      "index": 93,
+      "support": 2,
+      "correct": 0,
+      "accuracy": 0.0,
+      "label": "જૌ"
+    },
+    {
+      "index": 94,
+      "support": 2,
+      "correct": 0,
+      "accuracy": 0.0,
+      "label": "જં"
+    },
+    {
+      "index": 95,
+      "support": 2,
+      "correct": 1,
+      "accuracy": 0.5,
+      "label": "જઃ"
+    },
+    {
+      "index": 96,
+      "support": 2,
+      "correct": 1,
+      "accuracy": 0.5,
+      "label": "ઝ"
+    },
+    {
+      "index": 97,
+      "support": 1,
+      "correct": 0,
+      "accuracy": 0.0,
+      "label": "ઝા"
+    },
+    {
+      "index": 98,
+      "support": 2,
+      "correct": 0,
+      "accuracy": 0.0,
+      "label": "ઝિ"
+    },
+    {
+      "index": 99,
+      "support": 2,
+      "correct": 1,
+      "accuracy": 0.5,
+      "label": "ઝી"
+    },
+    {
+      "index": 100,
+      "support": 2,
+      "correct": 0,
+      "accuracy": 0.0,
+      "label": "ઝુ"
+    },
+    {
+      "index": 101,
+      "support": 2,
+      "correct": 0,
+      "accuracy": 0.0,
+      "label": "ઝૂ"
+    },
+    {
+      "index": 102,
+      "support": 2,
+      "correct": 1,
+      "accuracy": 0.5,
+      "label": "ઝે"
+    },
+    {
+      "index": 103,
+      "support": 2,
+      "correct": 1,
+      "accuracy": 0.5,
+      "label": "ઝૈ"
+    },
+    {
+      "index": 104,
+      "support": 2,
+      "correct": 0,
+      "accuracy": 0.0,
+      "label": "ઝો"
+    },
+    {
+      "index": 105,
+      "support": 2,
+      "correct": 0,
+      "accuracy": 0.0,
+      "label": "ઝૌ"
+    },
+    {
+      "index": 106,
+      "support": 1,
+      "correct": 1,
+      "accuracy": 1.0,
+      "label": "ઝં"
+    },
+    {
+      "index": 107,
+      "support": 2,
+      "correct": 0,
+      "accuracy": 0.0,
+      "label": "ઝઃ"
+    },
+    {
+      "index": 108,
+      "support": 2,
+      "correct": 0,
+      "accuracy": 0.0,
+      "label": "ટ"
+    },
+    {
+      "index": 109,
+      "support": 2,
+      "correct": 0,
+      "accuracy": 0.0,
+      "label": "ટા"
+    },
+    {
+      "index": 110,
+      "support": 2,
+      "correct": 0,
+      "accuracy": 0.0,
+      "label": "ટિ"
+    },
+    {
+      "index": 111,
+      "support": 2,
+      "correct": 0,
+      "accuracy": 0.0,
+      "label": "ટી"
+    },
+    {
+      "index": 112,
+      "support": 2,
+      "correct": 1,
+      "accuracy": 0.5,
+      "label": "ટુ"
+    },
+    {
+      "index": 113,
+      "support": 2,
+      "correct": 0,
+      "accuracy": 0.0,
+      "label": "ટૂ"
+    },
+    {
+      "index": 114,
+      "support": 2,
+      "correct": 0,
+      "accuracy": 0.0,
+      "label": "ટે"
+    },
+    {
+      "index": 115,
+      "support": 2,
+      "correct": 0,
+      "accuracy": 0.0,
+      "label": "ટૈ"
+    },
+    {
+      "index": 116,
+      "support": 2,
+      "correct": 0,
+      "accuracy": 0.0,
+      "label": "ટો"
+    },
+    {
+      "index": 117,
+      "support": 1,
+      "correct": 0,
+      "accuracy": 0.0,
+      "label": "ટૌ"
+    },
+    {
+      "index": 118,
+      "support": 1,
+      "correct": 0,
+      "accuracy": 0.0,
+      "label": "ટં"
+    },
+    {
+      "index": 119,
+      "support": 1,
+      "correct": 0,
+      "accuracy": 0.0,
+      "label": "ટઃ"
+    },
+    {
+      "index": 120,
+      "support": 2,
+      "correct": 0,
+      "accuracy": 0.0,
+      "label": "ઠ"
+    },
+    {
+      "index": 121,
+      "support": 2,
+      "correct": 0,
+      "accuracy": 0.0,
+      "label": "ઠા"
+    },
+    {
+      "index": 122,
+      "support": 2,
+      "correct": 0,
+      "accuracy": 0.0,
+      "label": "ઠિ"
+    },
+    {
+      "index": 123,
+      "support": 2,
+      "correct": 1,
+      "accuracy": 0.5,
+      "label": "ઠી"
+    },
+    {
+      "index": 124,
+      "support": 2,
+      "correct": 0,
+      "accuracy": 0.0,
+      "label": "ઠુ"
+    },
+    {
+      "index": 125,
+      "support": 2,
+      "correct": 1,
+      "accuracy": 0.5,
+      "label": "ઠૂ"
+    },
+    {
+      "index": 126,
+      "support": 2,
+      "correct": 0,
+      "accuracy": 0.0,
+      "label": "ઠે"
+    },
+    {
+      "index": 127,
+      "support": 2,
+      "correct": 0,
+      "accuracy": 0.0,
+      "label": "ઠૈ"
+    },
+    {
+      "index": 128,
+      "support": 2,
+      "correct": 0,
+      "accuracy": 0.0,
+      "label": "ઠો"
+    },
+    {
+      "index": 129,
+      "support": 1,
+      "correct": 0,
+      "accuracy": 0.0,
+      "label": "ઠૌ"
+    },
+    {
+      "index": 130,
+      "support": 1,
+      "correct": 0,
+      "accuracy": 0.0,
+      "label": "ઠં"
+    },
+    {
+      "index": 131,
+      "support": 2,
+      "correct": 0,
+      "accuracy": 0.0,
+      "label": "ઠઃ"
+    },
+    {
+      "index": 132,
+      "support": 2,
+      "correct": 0,
+      "accuracy": 0.0,
+      "label": "ડ"
+    },
+    {
+      "index": 133,
+      "support": 2,
+      "correct": 0,
+      "accuracy": 0.0,
+      "label": "ડા"
+    },
+    {
+      "index": 134,
+      "support": 2,
+      "correct": 0,
+      "accuracy": 0.0,
+      "label": "ડિ"
+    },
+    {
+      "index": 135,
+      "support": 2,
+      "correct": 0,
+      "accuracy": 0.0,
+      "label": "ડી"
+    },
+    {
+      "index": 136,
+      "support": 2,
+      "correct": 0,
+      "accuracy": 0.0,
+      "label": "ડુ"
+    },
+    {
+      "index": 137,
+      "support": 2,
+      "correct": 0,
+      "accuracy": 0.0,
+      "label": "ડૂ"
+    },
+    {
+      "index": 138,
+      "support": 2,
+      "correct": 0,
+      "accuracy": 0.0,
+      "label": "ડે"
+    },
+    {
+      "index": 139,
+      "support": 2,
+      "correct": 0,
+      "accuracy": 0.0,
+      "label": "ડૈ"
+    },
+    {
+      "index": 140,
+      "support": 2,
+      "correct": 0,
+      "accuracy": 0.0,
+      "label": "ડો"
+    },
+    {
+      "index": 141,
+      "support": 2,
+      "correct": 0,
+      "accuracy": 0.0,
+      "label": "ડૌ"
+    },
+    {
+      "index": 142,
+      "support": 1,
+      "correct": 0,
+      "accuracy": 0.0,
+      "label": "ડં"
+    },
+    {
+      "index": 143,
+      "support": 2,
+      "correct": 0,
+      "accuracy": 0.0,
+      "label": "ડઃ"
+    },
+    {
+      "index": 144,
+      "support": 2,
+      "correct": 0,
+      "accuracy": 0.0,
+      "label": "ઢ"
+    },
+    {
+      "index": 145,
+      "support": 2,
+      "correct": 0,
+      "accuracy": 0.0,
+      "label": "ઢા"
+    },
+    {
+      "index": 146,
+      "support": 2,
+      "correct": 0,
+      "accuracy": 0.0,
+      "label": "ઢિ"
+    },
+    {
+      "index": 147,
+      "support": 2,
+      "correct": 0,
+      "accuracy": 0.0,
+      "label": "ઢી"
+    },
+    {
+      "index": 148,
+      "support": 2,
+      "correct": 0,
+      "accuracy": 0.0,
+      "label": "ઢુ"
+    },
+    {
+      "index": 149,
+      "support": 2,
+      "correct": 0,
+      "accuracy": 0.0,
+      "label": "ઢૂ"
+    },
+    {
+      "index": 150,
+      "support": 2,
+      "correct": 0,
+      "accuracy": 0.0,
+      "label": "ઢે"
+    },
+    {
+      "index": 151,
+      "support": 2,
+      "correct": 0,
+      "accuracy": 0.0,
+      "label": "ઢૈ"
+    },
+    {
+      "index": 152,
+      "support": 2,
+      "correct": 0,
+      "accuracy": 0.0,
+      "label": "ઢો"
+    },
+    {
+      "index": 153,
+      "support": 1,
+      "correct": 0,
+      "accuracy": 0.0,
+      "label": "ઢૌ"
+    },
+    {
+      "index": 154,
+      "support": 1,
+      "correct": 0,
+      "accuracy": 0.0,
+      "label": "ઢં"
+    },
+    {
+      "index": 155,
+      "support": 2,
+      "correct": 0,
+      "accuracy": 0.0,
+      "label": "ઢઃ"
+    },
+    {
+      "index": 156,
+      "support": 2,
+      "correct": 1,
+      "accuracy": 0.5,
+      "label": "ણ"
+    },
+    {
+      "index": 157,
+      "support": 2,
+      "correct": 1,
+      "accuracy": 0.5,
+      "label": "ણા"
+    },
+    {
+      "index": 158,
+      "support": 2,
+      "correct": 1,
+      "accuracy": 0.5,
+      "label": "ણિ"
+    },
+    {
+      "index": 159,
+      "support": 2,
+      "correct": 0,
+      "accuracy": 0.0,
+      "label": "ણી"
+    },
+    {
+      "index": 160,
+      "support": 1,
+      "correct": 1,
+      "accuracy": 1.0,
+      "label": "ણુ"
+    },
+    {
+      "index": 161,
+      "support": 2,
+      "correct": 0,
+      "accuracy": 0.0,
+      "label": "ણૂ"
+    },
+    {
+      "index": 162,
+      "support": 2,
+      "correct": 0,
+      "accuracy": 0.0,
+      "label": "ણે"
+    },
+    {
+      "index": 163,
+      "support": 2,
+      "correct": 0,
+      "accuracy": 0.0,
+      "label": "ણૈ"
+    },
+    {
+      "index": 164,
+      "support": 1,
+      "correct": 0,
+      "accuracy": 0.0,
+      "label": "ણો"
+    },
+    {
+      "index": 165,
+      "support": 1,
+      "correct": 0,
+      "accuracy": 0.0,
+      "label": "ણૌ"
+    },
+    {
+      "index": 166,
+      "support": 1,
+      "correct": 0,
+      "accuracy": 0.0,
+      "label": "ણં"
+    },
+    {
+      "index": 167,
+      "support": 2,
+      "correct": 1,
+      "accuracy": 0.5,
+      "label": "ણઃ"
+    },
+    {
+      "index": 168,
+      "support": 2,
+      "correct": 0,
+      "accuracy": 0.0,
+      "label": "ત"
+    },
+    {
+      "index": 169,
+      "support": 2,
+      "correct": 1,
+      "accuracy": 0.5,
+      "label": "તા"
+    },
+    {
+      "index": 170,
+      "support": 2,
+      "correct": 0,
+      "accuracy": 0.0,
+      "label": "તિ"
+    },
+    {
+      "index": 171,
+      "support": 2,
+      "correct": 0,
+      "accuracy": 0.0,
+      "label": "તી"
+    },
+    {
+      "index": 172,
+      "support": 2,
+      "correct": 0,
+      "accuracy": 0.0,
+      "label": "તુ"
+    },
+    {
+      "index": 173,
+      "support": 2,
+      "correct": 0,
+      "accuracy": 0.0,
+      "label": "તૂ"
+    },
+    {
+      "index": 174,
+      "support": 2,
+      "correct": 0,
+      "accuracy": 0.0,
+      "label": "તે"
+    },
+    {
+      "index": 175,
+      "support": 2,
+      "correct": 0,
+      "accuracy": 0.0,
+      "label": "તૈ"
+    },
+    {
+      "index": 176,
+      "support": 2,
+      "correct": 0,
+      "accuracy": 0.0,
+      "label": "તો"
+    },
+    {
+      "index": 177,
+      "support": 2,
+      "correct": 0,
+      "accuracy": 0.0,
+      "label": "તૌ"
+    },
+    {
+      "index": 178,
+      "support": 1,
+      "correct": 0,
+      "accuracy": 0.0,
+      "label": "તં"
+    },
+    {
+      "index": 179,
+      "support": 2,
+      "correct": 0,
+      "accuracy": 0.0,
+      "label": "તઃ"
+    },
+    {
+      "index": 180,
+      "support": 2,
+      "correct": 0,
+      "accuracy": 0.0,
+      "label": "થ"
+    },
+    {
+      "index": 181,
+      "support": 2,
+      "correct": 0,
+      "accuracy": 0.0,
+      "label": "થા"
+    },
+    {
+      "index": 182,
+      "support": 2,
+      "correct": 0,
+      "accuracy": 0.0,
+      "label": "થિ"
+    },
+    {
+      "index": 183,
+      "support": 2,
+      "correct": 0,
+      "accuracy": 0.0,
+      "label": "થી"
+    },
+    {
+      "index": 184,
+      "support": 2,
+      "correct": 1,
+      "accuracy": 0.5,
+      "label": "થુ"
+    },
+    {
+      "index": 185,
+      "support": 1,
+      "correct": 0,
+      "accuracy": 0.0,
+      "label": "થૂ"
+    },
+    {
+      "index": 186,
+      "support": 2,
+      "correct": 0,
+      "accuracy": 0.0,
+      "label": "થે"
+    },
+    {
+      "index": 187,
+      "support": 2,
+      "correct": 0,
+      "accuracy": 0.0,
+      "label": "થૈ"
+    },
+    {
+      "index": 188,
+      "support": 2,
+      "correct": 0,
+      "accuracy": 0.0,
+      "label": "થો"
+    },
+    {
+      "index": 189,
+      "support": 2,
+      "correct": 0,
+      "accuracy": 0.0,
+      "label": "થૌ"
+    },
+    {
+      "index": 190,
+      "support": 1,
+      "correct": 0,
+      "accuracy": 0.0,
+      "label": "થં"
+    },
+    {
+      "index": 191,
+      "support": 2,
+      "correct": 0,
+      "accuracy": 0.0,
+      "label": "થઃ"
+    },
+    {
+      "index": 192,
+      "support": 2,
+      "correct": 0,
+      "accuracy": 0.0,
+      "label": "દ"
+    },
+    {
+      "index": 193,
+      "support": 2,
+      "correct": 0,
+      "accuracy": 0.0,
+      "label": "દા"
+    },
+    {
+      "index": 194,
+      "support": 2,
+      "correct": 0,
+      "accuracy": 0.0,
+      "label": "દિ"
+    },
+    {
+      "index": 195,
+      "support": 2,
+      "correct": 0,
+      "accuracy": 0.0,
+      "label": "દી"
+    },
+    {
+      "index": 196,
+      "support": 2,
+      "correct": 0,
+      "accuracy": 0.0,
+      "label": "દુ"
+    },
+    {
+      "index": 197,
+      "support": 2,
+      "correct": 0,
+      "accuracy": 0.0,
+      "label": "દૂ"
+    },
+    {
+      "index": 198,
+      "support": 2,
+      "correct": 0,
+      "accuracy": 0.0,
+      "label": "દે"
+    },
+    {
+      "index": 199,
+      "support": 1,
+      "correct": 0,
+      "accuracy": 0.0,
+      "label": "દૈ"
+    },
+    {
+      "index": 200,
+      "support": 2,
+      "correct": 0,
+      "accuracy": 0.0,
+      "label": "દો"
+    },
+    {
+      "index": 201,
+      "support": 1,
+      "correct": 0,
+      "accuracy": 0.0,
+      "label": "દૌ"
+    },
+    {
+      "index": 202,
+      "support": 1,
+      "correct": 0,
+      "accuracy": 0.0,
+      "label": "દં"
+    },
+    {
+      "index": 203,
+      "support": 2,
+      "correct": 0,
+      "accuracy": 0.0,
+      "label": "દઃ"
+    },
+    {
+      "index": 204,
+      "support": 2,
+      "correct": 0,
+      "accuracy": 0.0,
+      "label": "ધ"
+    },
+    {
+      "index": 205,
+      "support": 2,
+      "correct": 0,
+      "accuracy": 0.0,
+      "label": "ધા"
+    },
+    {
+      "index": 206,
+      "support": 2,
+      "correct": 0,
+      "accuracy": 0.0,
+      "label": "ધિ"
+    },
+    {
+      "index": 207,
+      "support": 2,
+      "correct": 0,
+      "accuracy": 0.0,
+      "label": "ધી"
+    },
+    {
+      "index": 208,
+      "support": 2,
+      "correct": 0,
+      "accuracy": 0.0,
+      "label": "ધુ"
+    },
+    {
+      "index": 209,
+      "support": 2,
+      "correct": 0,
+      "accuracy": 0.0,
+      "label": "ધૂ"
+    },
+    {
+      "index": 210,
+      "support": 2,
+      "correct": 0,
+      "accuracy": 0.0,
+      "label": "ધે"
+    },
+    {
+      "index": 211,
+      "support": 2,
+      "correct": 0,
+      "accuracy": 0.0,
+      "label": "ધૈ"
+    },
+    {
+      "index": 212,
+      "support": 2,
+      "correct": 0,
+      "accuracy": 0.0,
+      "label": "ધો"
+    },
+    {
+      "index": 213,
+      "support": 1,
+      "correct": 0,
+      "accuracy": 0.0,
+      "label": "ધૌ"
+    },
+    {
+      "index": 214,
+      "support": 1,
+      "correct": 0,
+      "accuracy": 0.0,
+      "label": "ધં"
+    },
+    {
+      "index": 215,
+      "support": 2,
+      "correct": 0,
+      "accuracy": 0.0,
+      "label": "ધઃ"
+    },
+    {
+      "index": 216,
+      "support": 1,
+      "correct": 0,
+      "accuracy": 0.0,
+      "label": "ન"
+    },
+    {
+      "index": 217,
+      "support": 1,
+      "correct": 0,
+      "accuracy": 0.0,
+      "label": "ના"
+    },
+    {
+      "index": 218,
+      "support": 1,
+      "correct": 0,
+      "accuracy": 0.0,
+      "label": "નિ"
+    },
+    {
+      "index": 219,
+      "support": 1,
+      "correct": 1,
+      "accuracy": 1.0,
+      "label": "ની"
+    },
+    {
+      "index": 220,
+      "support": 1,
+      "correct": 0,
+      "accuracy": 0.0,
+      "label": "નુ"
+    },
+    {
+      "index": 221,
+      "support": 2,
+      "correct": 0,
+      "accuracy": 0.0,
+      "label": "નૂ"
+    },
+    {
+      "index": 222,
+      "support": 2,
+      "correct": 0,
+      "accuracy": 0.0,
+      "label": "ને"
+    },
+    {
+      "index": 223,
+      "support": 2,
+      "correct": 0,
+      "accuracy": 0.0,
+      "label": "નૈ"
+    },
+    {
+      "index": 224,
+      "support": 2,
+      "correct": 2,
+      "accuracy": 1.0,
+      "label": "નો"
+    },
+    {
+      "index": 225,
+      "support": 2,
+      "correct": 0,
+      "accuracy": 0.0,
+      "label": "નૌ"
+    },
+    {
+      "index": 226,
+      "support": 2,
+      "correct": 0,
+      "accuracy": 0.0,
+      "label": "નં"
+    },
+    {
+      "index": 227,
+      "support": 2,
+      "correct": 1,
+      "accuracy": 0.5,
+      "label": "નઃ"
+    },
+    {
+      "index": 228,
+      "support": 1,
+      "correct": 0,
+      "accuracy": 0.0,
+      "label": "પ"
+    },
+    {
+      "index": 229,
+      "support": 1,
+      "correct": 0,
+      "accuracy": 0.0,
+      "label": "પા"
+    },
+    {
+      "index": 230,
+      "support": 2,
+      "correct": 1,
+      "accuracy": 0.5,
+      "label": "પિ"
+    },
+    {
+      "index": 231,
+      "support": 2,
+      "correct": 1,
+      "accuracy": 0.5,
+      "label": "પી"
+    },
+    {
+      "index": 232,
+      "support": 1,
+      "correct": 1,
+      "accuracy": 1.0,
+      "label": "પુ"
+    },
+    {
+      "index": 233,
+      "support": 2,
+      "correct": 0,
+      "accuracy": 0.0,
+      "label": "પૂ"
+    },
+    {
+      "index": 234,
+      "support": 2,
+      "correct": 0,
+      "accuracy": 0.0,
+      "label": "પે"
+    },
+    {
+      "index": 235,
+      "support": 2,
+      "correct": 0,
+      "accuracy": 0.0,
+      "label": "પૈ"
+    },
+    {
+      "index": 236,
+      "support": 2,
+      "correct": 0,
+      "accuracy": 0.0,
+      "label": "પો"
+    },
+    {
+      "index": 237,
+      "support": 2,
+      "correct": 0,
+      "accuracy": 0.0,
+      "label": "પૌ"
+    },
+    {
+      "index": 238,
+      "support": 2,
+      "correct": 0,
+      "accuracy": 0.0,
+      "label": "પં"
+    },
+    {
+      "index": 239,
+      "support": 2,
+      "correct": 1,
+      "accuracy": 0.5,
+      "label": "પઃ"
+    },
+    {
+      "index": 240,
+      "support": 1,
+      "correct": 0,
+      "accuracy": 0.0,
+      "label": "ફ"
+    },
+    {
+      "index": 241,
+      "support": 1,
+      "correct": 0,
+      "accuracy": 0.0,
+      "label": "ફા"
+    },
+    {
+      "index": 242,
+      "support": 1,
+      "correct": 0,
+      "accuracy": 0.0,
+      "label": "ફિ"
+    },
+    {
+      "index": 243,
+      "support": 2,
+      "correct": 1,
+      "accuracy": 0.5,
+      "label": "ફી"
+    },
+    {
+      "index": 244,
+      "support": 1,
+      "correct": 0,
+      "accuracy": 0.0,
+      "label": "ફુ"
+    },
+    {
+      "index": 245,
+      "support": 1,
+      "correct": 0,
+      "accuracy": 0.0,
+      "label": "ફૂ"
+    },
+    {
+      "index": 246,
+      "support": 2,
+      "correct": 0,
+      "accuracy": 0.0,
+      "label": "ફે"
+    },
+    {
+      "index": 247,
+      "support": 2,
+      "correct": 0,
+      "accuracy": 0.0,
+      "label": "ફૈ"
+    },
+    {
+      "index": 248,
+      "support": 2,
+      "correct": 0,
+      "accuracy": 0.0,
+      "label": "ફો"
+    },
+    {
+      "index": 249,
+      "support": 2,
+      "correct": 0,
+      "accuracy": 0.0,
+      "label": "ફૌ"
+    },
+    {
+      "index": 250,
+      "support": 2,
+      "correct": 0,
+      "accuracy": 0.0,
+      "label": "ફં"
+    },
+    {
+      "index": 251,
+      "support": 2,
+      "correct": 2,
+      "accuracy": 1.0,
+      "label": "ફઃ"
+    },
+    {
+      "index": 252,
+      "support": 1,
+      "correct": 0,
+      "accuracy": 0.0,
+      "label": "બ"
+    },
+    {
+      "index": 253,
+      "support": 1,
+      "correct": 0,
+      "accuracy": 0.0,
+      "label": "બા"
+    },
+    {
+      "index": 254,
+      "support": 1,
+      "correct": 0,
+      "accuracy": 0.0,
+      "label": "બિ"
+    },
+    {
+      "index": 255,
+      "support": 2,
+      "correct": 0,
+      "accuracy": 0.0,
+      "label": "બી"
+    },
+    {
+      "index": 256,
+      "support": 1,
+      "correct": 0,
+      "accuracy": 0.0,
+      "label": "બુ"
+    },
+    {
+      "index": 257,
+      "support": 2,
+      "correct": 0,
+      "accuracy": 0.0,
+      "label": "બૂ"
+    },
+    {
+      "index": 258,
+      "support": 2,
+      "correct": 0,
+      "accuracy": 0.0,
+      "label": "બે"
+    },
+    {
+      "index": 259,
+      "support": 2,
+      "correct": 1,
+      "accuracy": 0.5,
+      "label": "બૈ"
+    },
+    {
+      "index": 260,
+      "support": 2,
+      "correct": 0,
+      "accuracy": 0.0,
+      "label": "બો"
+    },
+    {
+      "index": 261,
+      "support": 2,
+      "correct": 0,
+      "accuracy": 0.0,
+      "label": "બૌ"
+    },
+    {
+      "index": 262,
+      "support": 2,
+      "correct": 0,
+      "accuracy": 0.0,
+      "label": "બં"
+    },
+    {
+      "index": 263,
+      "support": 2,
+      "correct": 0,
+      "accuracy": 0.0,
+      "label": "બઃ"
+    },
+    {
+      "index": 264,
+      "support": 1,
+      "correct": 0,
+      "accuracy": 0.0,
+      "label": "ભ"
+    },
+    {
+      "index": 265,
+      "support": 2,
+      "correct": 1,
+      "accuracy": 0.5,
+      "label": "ભા"
+    },
+    {
+      "index": 266,
+      "support": 2,
+      "correct": 0,
+      "accuracy": 0.0,
+      "label": "ભિ"
+    },
+    {
+      "index": 267,
+      "support": 2,
+      "correct": 1,
+      "accuracy": 0.5,
+      "label": "ભી"
+    },
+    {
+      "index": 268,
+      "support": 2,
+      "correct": 0,
+      "accuracy": 0.0,
+      "label": "ભુ"
+    },
+    {
+      "index": 269,
+      "support": 2,
+      "correct": 0,
+      "accuracy": 0.0,
+      "label": "ભૂ"
+    },
+    {
+      "index": 270,
+      "support": 1,
+      "correct": 0,
+      "accuracy": 0.0,
+      "label": "ભે"
+    },
+    {
+      "index": 271,
+      "support": 2,
+      "correct": 0,
+      "accuracy": 0.0,
+      "label": "ભૈ"
+    },
+    {
+      "index": 272,
+      "support": 2,
+      "correct": 0,
+      "accuracy": 0.0,
+      "label": "ભો"
+    },
+    {
+      "index": 273,
+      "support": 2,
+      "correct": 0,
+      "accuracy": 0.0,
+      "label": "ભૌ"
+    },
+    {
+      "index": 274,
+      "support": 2,
+      "correct": 0,
+      "accuracy": 0.0,
+      "label": "ભં"
+    },
+    {
+      "index": 275,
+      "support": 2,
+      "correct": 0,
+      "accuracy": 0.0,
+      "label": "ભઃ"
+    },
+    {
+      "index": 276,
+      "support": 1,
+      "correct": 0,
+      "accuracy": 0.0,
+      "label": "મ"
+    },
+    {
+      "index": 277,
+      "support": 2,
+      "correct": 0,
+      "accuracy": 0.0,
+      "label": "મા"
+    },
+    {
+      "index": 278,
+      "support": 2,
+      "correct": 0,
+      "accuracy": 0.0,
+      "label": "મિ"
+    },
+    {
+      "index": 279,
+      "support": 2,
+      "correct": 0,
+      "accuracy": 0.0,
+      "label": "મી"
+    },
+    {
+      "index": 280,
+      "support": 2,
+      "correct": 0,
+      "accuracy": 0.0,
+      "label": "મુ"
+    },
+    {
+      "index": 281,
+      "support": 2,
+      "correct": 0,
+      "accuracy": 0.0,
+      "label": "મૂ"
+    },
+    {
+      "index": 282,
+      "support": 2,
+      "correct": 1,
+      "accuracy": 0.5,
+      "label": "મે"
+    },
+    {
+      "index": 283,
+      "support": 2,
+      "correct": 0,
+      "accuracy": 0.0,
+      "label": "મૈ"
+    },
+    {
+      "index": 284,
+      "support": 2,
+      "correct": 0,
+      "accuracy": 0.0,
+      "label": "મો"
+    },
+    {
+      "index": 285,
+      "support": 2,
+      "correct": 0,
+      "accuracy": 0.0,
+      "label": "મૌ"
+    },
+    {
+      "index": 286,
+      "support": 2,
+      "correct": 0,
+      "accuracy": 0.0,
+      "label": "મં"
+    },
+    {
+      "index": 287,
+      "support": 2,
+      "correct": 0,
+      "accuracy": 0.0,
+      "label": "મઃ"
+    },
+    {
+      "index": 288,
+      "support": 1,
+      "correct": 0,
+      "accuracy": 0.0,
+      "label": "ય"
+    },
+    {
+      "index": 289,
+      "support": 1,
+      "correct": 0,
+      "accuracy": 0.0,
+      "label": "યા"
+    },
+    {
+      "index": 290,
+      "support": 1,
+      "correct": 0,
+      "accuracy": 0.0,
+      "label": "યિ"
+    },
+    {
+      "index": 291,
+      "support": 1,
+      "correct": 0,
+      "accuracy": 0.0,
+      "label": "યી"
+    },
+    {
+      "index": 292,
+      "support": 1,
+      "correct": 0,
+      "accuracy": 0.0,
+      "label": "યુ"
+    },
+    {
+      "index": 293,
+      "support": 1,
+      "correct": 0,
+      "accuracy": 0.0,
+      "label": "યૂ"
+    },
+    {
+      "index": 294,
+      "support": 1,
+      "correct": 0,
+      "accuracy": 0.0,
+      "label": "યે"
+    },
+    {
+      "index": 295,
+      "support": 1,
+      "correct": 0,
+      "accuracy": 0.0,
+      "label": "યૈ"
+    },
+    {
+      "index": 296,
+      "support": 1,
+      "correct": 0,
+      "accuracy": 0.0,
+      "label": "યો"
+    },
+    {
+      "index": 297,
+      "support": 1,
+      "correct": 0,
+      "accuracy": 0.0,
+      "label": "યૌ"
+    },
+    {
+      "index": 298,
+      "support": 1,
+      "correct": 0,
+      "accuracy": 0.0,
+      "label": "યં"
+    },
+    {
+      "index": 299,
+      "support": 1,
+      "correct": 0,
+      "accuracy": 0.0,
+      "label": "યઃ"
+    },
+    {
+      "index": 300,
+      "support": 1,
+      "correct": 0,
+      "accuracy": 0.0,
+      "label": "ર"
+    },
+    {
+      "index": 301,
+      "support": 2,
+      "correct": 0,
+      "accuracy": 0.0,
+      "label": "રા"
+    },
+    {
+      "index": 302,
+      "support": 2,
+      "correct": 0,
+      "accuracy": 0.0,
+      "label": "રિ"
+    },
+    {
+      "index": 303,
+      "support": 2,
+      "correct": 0,
+      "accuracy": 0.0,
+      "label": "રી"
+    },
+    {
+      "index": 304,
+      "support": 2,
+      "correct": 0,
+      "accuracy": 0.0,
+      "label": "રુ"
+    },
+    {
+      "index": 305,
+      "support": 2,
+      "correct": 0,
+      "accuracy": 0.0,
+      "label": "રૂ"
+    },
+    {
+      "index": 306,
+      "support": 2,
+      "correct": 0,
+      "accuracy": 0.0,
+      "label": "રે"
+    },
+    {
+      "index": 307,
+      "support": 1,
+      "correct": 0,
+      "accuracy": 0.0,
+      "label": "રૈ"
+    },
+    {
+      "index": 308,
+      "support": 2,
+      "correct": 0,
+      "accuracy": 0.0,
+      "label": "રો"
+    },
+    {
+      "index": 309,
+      "support": 2,
+      "correct": 0,
+      "accuracy": 0.0,
+      "label": "રૌ"
+    },
+    {
+      "index": 310,
+      "support": 1,
+      "correct": 0,
+      "accuracy": 0.0,
+      "label": "રં"
+    },
+    {
+      "index": 311,
+      "support": 2,
+      "correct": 0,
+      "accuracy": 0.0,
+      "label": "રઃ"
+    },
+    {
+      "index": 312,
+      "support": 2,
+      "correct": 0,
+      "accuracy": 0.0,
+      "label": "લ"
+    },
+    {
+      "index": 313,
+      "support": 2,
+      "correct": 0,
+      "accuracy": 0.0,
+      "label": "લા"
+    },
+    {
+      "index": 314,
+      "support": 2,
+      "correct": 0,
+      "accuracy": 0.0,
+      "label": "લિ"
+    },
+    {
+      "index": 315,
+      "support": 2,
+      "correct": 0,
+      "accuracy": 0.0,
+      "label": "લી"
+    },
+    {
+      "index": 316,
+      "support": 2,
+      "correct": 0,
+      "accuracy": 0.0,
+      "label": "લુ"
+    },
+    {
+      "index": 317,
+      "support": 2,
+      "correct": 1,
+      "accuracy": 0.5,
+      "label": "લૂ"
+    },
+    {
+      "index": 318,
+      "support": 1,
+      "correct": 0,
+      "accuracy": 0.0,
+      "label": "લે"
+    },
+    {
+      "index": 319,
+      "support": 2,
+      "correct": 0,
+      "accuracy": 0.0,
+      "label": "લૈ"
+    },
+    {
+      "index": 320,
+      "support": 2,
+      "correct": 0,
+      "accuracy": 0.0,
+      "label": "લો"
+    },
+    {
+      "index": 321,
+      "support": 2,
+      "correct": 0,
+      "accuracy": 0.0,
+      "label": "લૌ"
+    },
+    {
+      "index": 322,
+      "support": 2,
+      "correct": 0,
+      "accuracy": 0.0,
+      "label": "લં"
+    },
+    {
+      "index": 323,
+      "support": 2,
+      "correct": 0,
+      "accuracy": 0.0,
+      "label": "લઃ"
+    },
+    {
+      "index": 324,
+      "support": 1,
+      "correct": 0,
+      "accuracy": 0.0,
+      "label": "વ"
+    },
+    {
+      "index": 325,
+      "support": 2,
+      "correct": 0,
+      "accuracy": 0.0,
+      "label": "વા"
+    },
+    {
+      "index": 326,
+      "support": 2,
+      "correct": 0,
+      "accuracy": 0.0,
+      "label": "વિ"
+    },
+    {
+      "index": 327,
+      "support": 1,
+      "correct": 0,
+      "accuracy": 0.0,
+      "label": "વી"
+    },
+    {
+      "index": 328,
+      "support": 2,
+      "correct": 1,
+      "accuracy": 0.5,
+      "label": "વુ"
+    },
+    {
+      "index": 329,
+      "support": 2,
+      "correct": 0,
+      "accuracy": 0.0,
+      "label": "વૂ"
+    },
+    {
+      "index": 330,
+      "support": 2,
+      "correct": 0,
+      "accuracy": 0.0,
+      "label": "વે"
+    },
+    {
+      "index": 331,
+      "support": 2,
+      "correct": 0,
+      "accuracy": 0.0,
+      "label": "વૈ"
+    },
+    {
+      "index": 332,
+      "support": 2,
+      "correct": 0,
+      "accuracy": 0.0,
+      "label": "વો"
+    },
+    {
+      "index": 333,
+      "support": 2,
+      "correct": 0,
+      "accuracy": 0.0,
+      "label": "વૌ"
+    },
+    {
+      "index": 334,
+      "support": 2,
+      "correct": 0,
+      "accuracy": 0.0,
+      "label": "વં"
+    },
+    {
+      "index": 335,
+      "support": 2,
+      "correct": 0,
+      "accuracy": 0.0,
+      "label": "વઃ"
+    },
+    {
+      "index": 336,
+      "support": 2,
+      "correct": 0,
+      "accuracy": 0.0,
+      "label": "શ"
+    },
+    {
+      "index": 337,
+      "support": 2,
+      "correct": 0,
+      "accuracy": 0.0,
+      "label": "શા"
+    },
+    {
+      "index": 338,
+      "support": 2,
+      "correct": 0,
+      "accuracy": 0.0,
+      "label": "શિ"
+    },
+    {
+      "index": 339,
+      "support": 2,
+      "correct": 0,
+      "accuracy": 0.0,
+      "label": "શી"
+    },
+    {
+      "index": 340,
+      "support": 2,
+      "correct": 1,
+      "accuracy": 0.5,
+      "label": "શુ"
+    },
+    {
+      "index": 341,
+      "support": 2,
+      "correct": 0,
+      "accuracy": 0.0,
+      "label": "શૂ"
+    },
+    {
+      "index": 342,
+      "support": 2,
+      "correct": 0,
+      "accuracy": 0.0,
+      "label": "શે"
+    },
+    {
+      "index": 343,
+      "support": 2,
+      "correct": 0,
+      "accuracy": 0.0,
+      "label": "શૈ"
+    },
+    {
+      "index": 344,
+      "support": 2,
+      "correct": 0,
+      "accuracy": 0.0,
+      "label": "શો"
+    },
+    {
+      "index": 345,
+      "support": 2,
+      "correct": 0,
+      "accuracy": 0.0,
+      "label": "શૌ"
+    },
+    {
+      "index": 346,
+      "support": 1,
+      "correct": 1,
+      "accuracy": 1.0,
+      "label": "શં"
+    },
+    {
+      "index": 347,
+      "support": 2,
+      "correct": 0,
+      "accuracy": 0.0,
+      "label": "શઃ"
+    },
+    {
+      "index": 348,
+      "support": 2,
+      "correct": 0,
+      "accuracy": 0.0,
+      "label": "ષ"
+    },
+    {
+      "index": 349,
+      "support": 2,
+      "correct": 0,
+      "accuracy": 0.0,
+      "label": "ષા"
+    },
+    {
+      "index": 350,
+      "support": 1,
+      "correct": 0,
+      "accuracy": 0.0,
+      "label": "ષિ"
+    },
+    {
+      "index": 351,
+      "support": 1,
+      "correct": 0,
+      "accuracy": 0.0,
+      "label": "ષી"
+    },
+    {
+      "index": 352,
+      "support": 2,
+      "correct": 0,
+      "accuracy": 0.0,
+      "label": "ષુ"
+    },
+    {
+      "index": 353,
+      "support": 2,
+      "correct": 0,
+      "accuracy": 0.0,
+      "label": "ષૂ"
+    },
+    {
+      "index": 354,
+      "support": 2,
+      "correct": 0,
+      "accuracy": 0.0,
+      "label": "ષે"
+    },
+    {
+      "index": 355,
+      "support": 2,
+      "correct": 0,
+      "accuracy": 0.0,
+      "label": "ષૈ"
+    },
+    {
+      "index": 356,
+      "support": 2,
+      "correct": 0,
+      "accuracy": 0.0,
+      "label": "ષો"
+    },
+    {
+      "index": 357,
+      "support": 2,
+      "correct": 0,
+      "accuracy": 0.0,
+      "label": "ષૌ"
+    },
+    {
+      "index": 358,
+      "support": 1,
+      "correct": 0,
+      "accuracy": 0.0,
+      "label": "ષં"
+    },
+    {
+      "index": 359,
+      "support": 2,
+      "correct": 0,
+      "accuracy": 0.0,
+      "label": "ષઃ"
+    },
+    {
+      "index": 360,
+      "support": 1,
+      "correct": 0,
+      "accuracy": 0.0,
+      "label": "સ"
+    },
+    {
+      "index": 361,
+      "support": 2,
+      "correct": 1,
+      "accuracy": 0.5,
+      "label": "સા"
+    },
+    {
+      "index": 362,
+      "support": 2,
+      "correct": 0,
+      "accuracy": 0.0,
+      "label": "સિ"
+    },
+    {
+      "index": 363,
+      "support": 2,
+      "correct": 0,
+      "accuracy": 0.0,
+      "label": "સી"
+    },
+    {
+      "index": 364,
+      "support": 2,
+      "correct": 0,
+      "accuracy": 0.0,
+      "label": "સુ"
+    },
+    {
+      "index": 365,
+      "support": 2,
+      "correct": 0,
+      "accuracy": 0.0,
+      "label": "સૂ"
+    },
+    {
+      "index": 366,
+      "support": 2,
+      "correct": 1,
+      "accuracy": 0.5,
+      "label": "સે"
+    },
+    {
+      "index": 367,
+      "support": 2,
+      "correct": 0,
+      "accuracy": 0.0,
+      "label": "સૈ"
+    },
+    {
+      "index": 368,
+      "support": 2,
+      "correct": 0,
+      "accuracy": 0.0,
+      "label": "સો"
+    },
+    {
+      "index": 369,
+      "support": 2,
+      "correct": 0,
+      "accuracy": 0.0,
+      "label": "સૌ"
+    },
+    {
+      "index": 370,
+      "support": 2,
+      "correct": 0,
+      "accuracy": 0.0,
+      "label": "સં"
+    },
+    {
+      "index": 371,
+      "support": 2,
+      "correct": 0,
+      "accuracy": 0.0,
+      "label": "સઃ"
+    },
+    {
+      "index": 372,
+      "support": 2,
+      "correct": 0,
+      "accuracy": 0.0,
+      "label": "હ"
+    },
+    {
+      "index": 373,
+      "support": 2,
+      "correct": 0,
+      "accuracy": 0.0,
+      "label": "હા"
+    },
+    {
+      "index": 374,
+      "support": 2,
+      "correct": 0,
+      "accuracy": 0.0,
+      "label": "હિ"
+    },
+    {
+      "index": 375,
+      "support": 2,
+      "correct": 0,
+      "accuracy": 0.0,
+      "label": "હી"
+    },
+    {
+      "index": 376,
+      "support": 2,
+      "correct": 2,
+      "accuracy": 1.0,
+      "label": "હુ"
+    },
+    {
+      "index": 377,
+      "support": 2,
+      "correct": 2,
+      "accuracy": 1.0,
+      "label": "હૂ"
+    },
+    {
+      "index": 378,
+      "support": 2,
+      "correct": 0,
+      "accuracy": 0.0,
+      "label": "હે"
+    },
+    {
+      "index": 379,
+      "support": 1,
+      "correct": 0,
+      "accuracy": 0.0,
+      "label": "હૈ"
+    },
+    {
+      "index": 380,
+      "support": 2,
+      "correct": 0,
+      "accuracy": 0.0,
+      "label": "હો"
+    },
+    {
+      "index": 381,
+      "support": 2,
+      "correct": 0,
+      "accuracy": 0.0,
+      "label": "હૌ"
+    },
+    {
+      "index": 382,
+      "support": 1,
+      "correct": 0,
+      "accuracy": 0.0,
+      "label": "હં"
+    },
+    {
+      "index": 383,
+      "support": 2,
+      "correct": 0,
+      "accuracy": 0.0,
+      "label": "હઃ"
+    },
+    {
+      "index": 384,
+      "support": 2,
+      "correct": 1,
+      "accuracy": 0.5,
+      "label": "ળ"
+    },
+    {
+      "index": 385,
+      "support": 2,
+      "correct": 0,
+      "accuracy": 0.0,
+      "label": "ળા"
+    },
+    {
+      "index": 386,
+      "support": 2,
+      "correct": 0,
+      "accuracy": 0.0,
+      "label": "ળિ"
+    },
+    {
+      "index": 387,
+      "support": 2,
+      "correct": 0,
+      "accuracy": 0.0,
+      "label": "ળી"
+    },
+    {
+      "index": 388,
+      "support": 2,
+      "correct": 0,
+      "accuracy": 0.0,
+      "label": "ળુ"
+    },
+    {
+      "index": 389,
+      "support": 2,
+      "correct": 0,
+      "accuracy": 0.0,
+      "label": "ળૂ"
+    },
+    {
+      "index": 390,
+      "support": 2,
+      "correct": 0,
+      "accuracy": 0.0,
+      "label": "ળે"
+    },
+    {
+      "index": 391,
+      "support": 2,
+      "correct": 0,
+      "accuracy": 0.0,
+      "label": "ળૈ"
+    },
+    {
+      "index": 392,
+      "support": 2,
+      "correct": 0,
+      "accuracy": 0.0,
+      "label": "ળો"
+    },
+    {
+      "index": 393,
+      "support": 1,
+      "correct": 0,
+      "accuracy": 0.0,
+      "label": "ળૌ"
+    },
+    {
+      "index": 394,
+      "support": 1,
+      "correct": 0,
+      "accuracy": 0.0,
+      "label": "ળં"
+    },
+    {
+      "index": 395,
+      "support": 2,
+      "correct": 0,
+      "accuracy": 0.0,
+      "label": "ળઃ"
+    },
+    {
+      "index": 396,
+      "support": 2,
+      "correct": 0,
+      "accuracy": 0.0,
+      "label": "ક્ષ"
+    },
+    {
+      "index": 397,
+      "support": 2,
+      "correct": 1,
+      "accuracy": 0.5,
+      "label": "ક્ષા"
+    },
+    {
+      "index": 398,
+      "support": 2,
+      "correct": 0,
+      "accuracy": 0.0,
+      "label": "ક્ષિ"
+    },
+    {
+      "index": 399,
+      "support": 2,
+      "correct": 1,
+      "accuracy": 0.5,
+      "label": "ક્ષી"
+    },
+    {
+      "index": 400,
+      "support": 2,
+      "correct": 0,
+      "accuracy": 0.0,
+      "label": "ક્ષુ"
+    },
+    {
+      "index": 401,
+      "support": 2,
+      "correct": 0,
+      "accuracy": 0.0,
+      "label": "ક્ષૂ"
+    },
+    {
+      "index": 402,
+      "support": 2,
+      "correct": 0,
+      "accuracy": 0.0,
+      "label": "ક્ષે"
+    },
+    {
+      "index": 403,
+      "support": 2,
+      "correct": 0,
+      "accuracy": 0.0,
+      "label": "ક્ષૈ"
+    },
+    {
+      "index": 404,
+      "support": 1,
+      "correct": 0,
+      "accuracy": 0.0,
+      "label": "ક્ષો"
+    },
+    {
+      "index": 405,
+      "support": 1,
+      "correct": 0,
+      "accuracy": 0.0,
+      "label": "ક્ષૌ"
+    },
+    {
+      "index": 406,
+      "support": 1,
+      "correct": 0,
+      "accuracy": 0.0,
+      "label": "ક્ષં"
+    },
+    {
+      "index": 407,
+      "support": 2,
+      "correct": 1,
+      "accuracy": 0.5,
+      "label": "ક્ષઃ"
+    },
+    {
+      "index": 408,
+      "support": 2,
+      "correct": 0,
+      "accuracy": 0.0,
+      "label": "ત્ર"
+    },
+    {
+      "index": 409,
+      "support": 2,
+      "correct": 0,
+      "accuracy": 0.0,
+      "label": "ત્રા"
+    },
+    {
+      "index": 410,
+      "support": 2,
+      "correct": 0,
+      "accuracy": 0.0,
+      "label": "ત્રિ"
+    },
+    {
+      "index": 411,
+      "support": 2,
+      "correct": 0,
+      "accuracy": 0.0,
+      "label": "ત્રી"
+    },
+    {
+      "index": 412,
+      "support": 2,
+      "correct": 1,
+      "accuracy": 0.5,
+      "label": "ત્રુ"
+    },
+    {
+      "index": 413,
+      "support": 2,
+      "correct": 1,
+      "accuracy": 0.5,
+      "label": "ત્રૂ"
+    },
+    {
+      "index": 414,
+      "support": 2,
+      "correct": 0,
+      "accuracy": 0.0,
+      "label": "ત્રે"
+    },
+    {
+      "index": 415,
+      "support": 2,
+      "correct": 0,
+      "accuracy": 0.0,
+      "label": "ત્રૈ"
+    },
+    {
+      "index": 416,
+      "support": 2,
+      "correct": 0,
+      "accuracy": 0.0,
+      "label": "ત્રો"
+    },
+    {
+      "index": 417,
+      "support": 1,
+      "correct": 0,
+      "accuracy": 0.0,
+      "label": "ત્રૌ"
+    },
+    {
+      "index": 418,
+      "support": 1,
+      "correct": 0,
+      "accuracy": 0.0,
+      "label": "ત્રં"
+    },
+    {
+      "index": 419,
+      "support": 2,
+      "correct": 0,
+      "accuracy": 0.0,
+      "label": "ત્રઃ"
+    },
+    {
+      "index": 420,
+      "support": 2,
+      "correct": 0,
+      "accuracy": 0.0,
+      "label": "જ્ઞ"
+    },
+    {
+      "index": 421,
+      "support": 2,
+      "correct": 0,
+      "accuracy": 0.0,
+      "label": "જ્ઞા"
+    },
+    {
+      "index": 422,
+      "support": 2,
+      "correct": 0,
+      "accuracy": 0.0,
+      "label": "જ્ઞિ"
+    },
+    {
+      "index": 423,
+      "support": 2,
+      "correct": 0,
+      "accuracy": 0.0,
+      "label": "જ્ઞી"
+    },
+    {
+      "index": 424,
+      "support": 2,
+      "correct": 0,
+      "accuracy": 0.0,
+      "label": "જ્ઞુ"
+    },
+    {
+      "index": 425,
+      "support": 2,
+      "correct": 0,
+      "accuracy": 0.0,
+      "label": "જ્ઞૂ"
+    },
+    {
+      "index": 426,
+      "support": 2,
+      "correct": 0,
+      "accuracy": 0.0,
+      "label": "જ્ઞે"
+    },
+    {
+      "index": 427,
+      "support": 1,
+      "correct": 0,
+      "accuracy": 0.0,
+      "label": "જ્ઞૈ"
+    },
+    {
+      "index": 428,
+      "support": 1,
+      "correct": 0,
+      "accuracy": 0.0,
+      "label": "જ્ઞો"
+    },
+    {
+      "index": 429,
+      "support": 1,
+      "correct": 0,
+      "accuracy": 0.0,
+      "label": "જ્ઞૌ"
+    },
+    {
+      "index": 430,
+      "support": 1,
+      "correct": 0,
+      "accuracy": 0.0,
+      "label": "જ્ઞં"
+    },
+    {
+      "index": 431,
+      "support": 2,
+      "correct": 0,
+      "accuracy": 0.0,
+      "label": "જ્ઞઃ"
+    }
+  ]
+}

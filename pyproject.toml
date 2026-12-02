@@ -5,7 +5,7 @@ build-backend = "setuptools.build_meta"
 [project]
 name = "gujarati-seg"
 version = "0.1.0"
-description = "Word-gap segmentation for handwritten Gujarati pages. Not a character recognizer."
+description = "Word-gap segmentation for handwritten Gujarati pages, plus optional digit and akshar CNN baselines."
 readme = "README.md"
 requires-python = ">=3.10"
 license = { text = "MIT" }
@@ -19,6 +19,11 @@ dependencies = [
 dev = [
     "pytest>=8",
     "ruff>=0.6",
+]
+hcr = [
+    "torch>=2.2",
+    "torchvision>=0.17",
+    "pillow>=10",
 ]
 
 [project.scripts]

@@ -45,13 +45,24 @@ Runtime dependencies are `opencv-python-headless` and `numpy`. The library never
 
 `input/neat_one_line.jpg` is one line. `input/neat.jpg` is the same hand on three lines. Tests check that each page yields at least one box, that every box stays inside the image, and that the box count is stable across calls.
 
-## Roadmap
+## Recognition baselines
 
-Recognition is not in this package yet. The intended path, limited to datasets whose terms are clear enough to script:
+Word boxes are not a recognizer. Two small CNNs sit beside the segmenter. They are optional (`pip install -e ".[hcr]"`) and run on CUDA, Apple MPS, or CPU.
 
-1. **Word boxes** (this package), so a later model can see one word at a time.
-2. **Isolated-character data.** [Meet1265 Gujarati Handwritten Characters](https://huggingface.co/datasets/Meet1265/Gujarati-Handwritten-Characters-Dataset) is 432 akshar classes (about 8,230 images) and is published on Kaggle as Apache-2.0. [Goel’s Gujarati handwritten digits](https://github.com/Parth-Goel/gujarati-handwritten-digit-dataset) is a 0–9 set that requires citation and has no SPDX license.
-3. **Tiny classifiers** on those two sets (a digit CNN, then a 432-way akshar CNN), before any full-page recognizer.
-4. **Word-level sets that are not scripted here** until the license is actually known: [IIIT-INDIC-HW-WORDS Gujarati](https://ilocr.iiit.ac.in/dataset/16/) (license not stated on the download page) and the IEEE DataPort Gujarati sets (GHD, PHDIndic_11), which sit behind a login.
+Measured numbers from one CPU run are in [BASELINE_RESULTS.md](BASELINE_RESULTS.md). Licenses, hashes, and the sets that are **not** downloaded are in [DATASETS.md](DATASETS.md).
 
-A follow-up adds fetch scripts, `DATASETS.md`, and those baselines. This README will point at that note once it exists. Dataset images and trained weights stay out of git.
+```bash
+python scripts/fetch_meet1265.py --dest data/meet1265
+python scripts/fetch_goel_digits.py --dest data/goel
+python -m gujarati_hcr.digits --data data/goel/repo --out data/runs/digits
+python -m gujarati_hcr.akshar --data data/meet1265/preprocessed_images --out data/runs/akshar
+```
+
+`data/` and `*.pt` / `*.pth` are gitignored. CI trains on a handful of synthetic images, not on these downloads.
+
+1. **Word boxes** from this package, so a later model can see one word at a time.
+2. **Meet1265 akshars** (Apache-2.0 on the Kaggle page, 432 classes). The Hugging Face viewer says 8,230 rows; the zips we hash contain 3,330. Baseline B is a 432-way CNN with light affine augmentation and reports overall accuracy plus per-class support.
+3. **Goel digits** (0–9, published train/test split). Citation required. No SPDX license. Baseline A is a small CNN on that split.
+4. **Not scripted:** [IIIT-INDIC-HW-WORDS Gujarati](https://ilocr.iiit.ac.in/dataset/16/) (license not stated on the download page) and the IEEE DataPort sets [PHDIndic_11](https://ieee-dataport.org/open-access/phdindic11-page-level-handwritten-document-image-dataset-11-official-indic-scripts) and [GHD](https://ieee-dataport.org/documents/gujarati-handwritten-digit-ghd-dataset), which require a login.
+
+A synthetic renderer can draw one akshar with OFL Noto Sans Gujarati (`python -m gujarati_hcr.synthetic --text ક --out data/synthetic/ka.png --download-font`). Those glyphs are printed type, not handwriting.
