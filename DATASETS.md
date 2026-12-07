@@ -87,4 +87,18 @@ These are documented so the roadmap is explicit. No script downloads them.
 
 ## Synthetic akshars
 
-`python -m gujarati_hcr.synthetic --text ક --out data/synthetic/ka.png --download-font` draws one character with [Noto Sans Gujarati](https://fonts.google.com/noto/specimen/Noto+Sans+Gujarati) from the Google Fonts `ofl/notosansgujarati` sources. The font is under the [SIL Open Font License](https://openfontlicense.org/). The TTF and `OFL.txt` are downloaded into `data/fonts/` and are not committed. Printed Noto glyphs are not handwriting; they are only a stand-in when no handwritten crop exists.
+`python -m gujarati_hcr.pretrain` downloads these OFL families from the Google Fonts `ofl/` tree, draws all 432 Meet1265 labels, and distorts each glyph (elastic warp, erode/dilate, rotation and shear, blur, noise, crop/pad). The TTFs and their `OFL.txt` files land in `data/fonts/`. Generated images land in `data/synthetic_akshar/`. Neither is committed.
+
+| Family | File |
+| --- | --- |
+| Noto Sans Gujarati | `NotoSansGujarati[wdth,wght].ttf` |
+| Noto Serif Gujarati | `NotoSerifGujarati[wght].ttf` |
+| Mukta Vaani | `MuktaVaani-Regular.ttf` |
+| Hind Vadodara | `HindVadodara-Regular.ttf` |
+| Rasa | `Rasa[wght].ttf` |
+| Shrikhand | `Shrikhand-Regular.ttf` |
+| Farsan | `Farsan-Regular.ttf` |
+
+[Kumar One](https://fonts.google.com/specimen/Kumar+One) is also OFL, but this FreeType build raises `execution context too long` for every size tried, so the pretrain run does not use it.
+
+A single glyph is still available: `python -m gujarati_hcr.synthetic --text ક --out data/synthetic/ka.png --download-font --augment`. Printed glyphs are not handwriting until that distortion step.

@@ -138,3 +138,8 @@ data/
 *.pt
 *.pth
 *.ckpt
+
+# Local takeone install and recordings
+videos/node_modules/
+recordings/
+.takeone/

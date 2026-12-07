@@ -143,11 +143,37 @@ def fit(
     num_classes: int,
     config: TrainConfig,
     label_names: Sequence[str] | None = None,
+    model: nn.Module | None = None,
 ) -> dict:
     """Train from ``(path, label)`` lists and return a JSON-ready report.
 
     The headline ``test_accuracy`` is the last epoch, not the best epoch.
-    ``best_test_accuracy`` is recorded beside it.
+    ``best_test_accuracy`` is recorded beside it. Pass ``model`` to keep
+    training an existing network instead of creating a new one.
+    """
+
+    report, _trained = fit_model(
+        train_items,
+        test_items,
+        num_classes,
+        config,
+        label_names=label_names,
+        model=model,
+    )
+    return report
+
+
+def fit_model(
+    train_items: Sequence[tuple[Path, int]],
+    test_items: Sequence[tuple[Path, int]],
+    num_classes: int,
+    config: TrainConfig,
+    label_names: Sequence[str] | None = None,
+    model: nn.Module | None = None,
+) -> tuple[dict, nn.Module]:
+    """Same as :func:`fit`, and also return the trained module.
+
+    The module is not written to disk.
     """
 
     if num_classes < 2:
@@ -173,7 +199,9 @@ def fit(
         shuffle=False,
         num_workers=config.num_workers,
     )
-    model = SmallCNN(num_classes, dropout=config.dropout).to(device)
+    if model is None:
+        model = SmallCNN(num_classes, dropout=config.dropout)
+    model = model.to(device)
     optimizer = torch.optim.Adam(
         model.parameters(),
         lr=config.lr,
@@ -214,7 +242,7 @@ def fit(
     macro = (
         sum(float(row["accuracy"]) for row in supported) / len(supported) if supported else 0.0
     )
-    return {
+    report = {
         "device": device.type,
         "epochs": config.epochs,
         "image_size": config.image_size,
@@ -236,3 +264,4 @@ def fit(
         "history": history,
         "per_class": rows,
     }
+    return report, model

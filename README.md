@@ -56,6 +56,7 @@ python scripts/fetch_meet1265.py --dest data/meet1265
 python scripts/fetch_goel_digits.py --dest data/goel
 python -m gujarati_hcr.digits --data data/goel/repo --out data/runs/digits
 python -m gujarati_hcr.akshar --data data/meet1265/preprocessed_images --out data/runs/akshar
+python -m gujarati_hcr.pretrain --workers 4
 ```
 
 `data/` and `*.pt` / `*.pth` are gitignored. CI trains on a handful of synthetic images, not on these downloads.

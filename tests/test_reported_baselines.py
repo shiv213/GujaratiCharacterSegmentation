@@ -41,3 +41,13 @@ def test_committed_runs_match_the_writeup():
         rows = list(csv.DictReader(handle))
     assert len(rows) == 432
     assert {row["index"] for row in rows} == {str(index) for index in range(432)}
+
+    synthetic = _load("synthetic_pretrain.json")
+    assert synthetic["test_size"] == 782
+    assert synthetic["train_size"] == 2548
+    assert synthetic["zero_shot_correct"] == 21
+    assert synthetic["finetune_correct"] == 61
+    assert synthetic["synthetic_images"] == 6048
+    assert synthetic["seed"] == 0
+    assert f"{synthetic['zero_shot_test_accuracy'] * 100:.2f}%" in text
+    assert f"{synthetic['finetune_test_accuracy'] * 100:.2f}%" in text
