@@ -1,0 +1,24 @@
+{
+  "sources": {
+    "guj_newscrawl_2011_300K": {
+      "lines": 300000,
+      "gujarati_tokens": 4168959
+    },
+    "guj_wikipedia_2021_100K": {
+      "lines": 100000,
+      "gujarati_tokens": 1441203
+    },
+    "IndicCorpV2_gu_first_500MB": {
+      "lines": 772436,
+      "gujarati_tokens": 30681297
+    }
+  },
+  "total_gujarati_tokens": 36291459,
+  "distinct_types": 887101,
+  "words_written": 100000,
+  "min_word_count_in_list": 13,
+  "token_coverage_of_list": 0.9536,
+  "bigrams_written": 200000,
+  "freq_file": "gu_freq.tsv",
+  "bigram_file": "gu_bigrams.tsv"
+}

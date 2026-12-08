@@ -1,0 +1,26 @@
+{
+  "name": "gujhw-collect",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Crowdsourced handwritten Gujarati stroke collection (web)",
+  "type": "module",
+  "engines": {
+    "node": ">=22.18"
+  },
+  "scripts": {
+    "start": "node src/server.ts",
+    "dev": "node --watch src/server.ts",
+    "sync-charset": "cp ../../shared/charset.json charset.json",
+    "test": "node --test test/*.test.ts",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "pg": "^8.13.1"
+  },
+  "devDependencies": {
+    "@types/node": "^24.0.0",
+    "@types/pg": "^8.11.10",
+    "onnxruntime-web": "^1.31.1",
+    "typescript": "^5.7.0"
+  }
+}

@@ -127,3 +127,19 @@ dmypy.json
 
 # Pyre type checker
 .pyre/
+
+# gujhw ML pipeline
+ml/.venv/
+data/raw/
+data/synth/
+data/fonts/
+ml/runs/
+
+# gujarati-hw-scout
+tools/scout/.venv/
+data/scout/cache/
+
+# gujarati wordlist builder
+data/raw/wordlist_src/
+tools/wordlist/.venv/
+data/scout/catalog.sqlite

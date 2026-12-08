@@ -1,0 +1,6528 @@
+{
+ "version": 1,
+ "tier1_count": 81,
+ "tier2_count": 418,
+ "classes": [
+  {
+   "label": "અ",
+   "group": "vowel",
+   "tier": 1,
+   "codepoints": [
+    "U+0A85"
+   ],
+   "names": [
+    "GUJARATI LETTER A"
+   ]
+  },
+  {
+   "label": "આ",
+   "group": "vowel",
+   "tier": 1,
+   "codepoints": [
+    "U+0A86"
+   ],
+   "names": [
+    "GUJARATI LETTER AA"
+   ]
+  },
+  {
+   "label": "ઇ",
+   "group": "vowel",
+   "tier": 1,
+   "codepoints": [
+    "U+0A87"
+   ],
+   "names": [
+    "GUJARATI LETTER I"
+   ]
+  },
+  {
+   "label": "ઈ",
+   "group": "vowel",
+   "tier": 1,
+   "codepoints": [
+    "U+0A88"
+   ],
+   "names": [
+    "GUJARATI LETTER II"
+   ]
+  },
+  {
+   "label": "ઉ",
+   "group": "vowel",
+   "tier": 1,
+   "codepoints": [
+    "U+0A89"
+   ],
+   "names": [
+    "GUJARATI LETTER U"
+   ]
+  },
+  {
+   "label": "ઊ",
+   "group": "vowel",
+   "tier": 1,
+   "codepoints": [
+    "U+0A8A"
+   ],
+   "names": [
+    "GUJARATI LETTER UU"
+   ]
+  },
+  {
+   "label": "ઋ",
+   "group": "vowel",
+   "tier": 1,
+   "codepoints": [
+    "U+0A8B"
+   ],
+   "names": [
+    "GUJARATI LETTER VOCALIC R"
+   ]
+  },
+  {
+   "label": "એ",
+   "group": "vowel",
+   "tier": 1,
+   "codepoints": [
+    "U+0A8F"
+   ],
+   "names": [
+    "GUJARATI LETTER E"
+   ]
+  },
+  {
+   "label": "ઐ",
+   "group": "vowel",
+   "tier": 1,
+   "codepoints": [
+    "U+0A90"
+   ],
+   "names": [
+    "GUJARATI LETTER AI"
+   ]
+  },
+  {
+   "label": "ઓ",
+   "group": "vowel",
+   "tier": 1,
+   "codepoints": [
+    "U+0A93"
+   ],
+   "names": [
+    "GUJARATI LETTER O"
+   ]
+  },
+  {
+   "label": "ઔ",
+   "group": "vowel",
+   "tier": 1,
+   "codepoints": [
+    "U+0A94"
+   ],
+   "names": [
+    "GUJARATI LETTER AU"
+   ]
+  },
+  {
+   "label": "ઍ",
+   "group": "vowel",
+   "tier": 1,
+   "codepoints": [
+    "U+0A8D"
+   ],
+   "names": [
+    "GUJARATI VOWEL CANDRA E"
+   ]
+  },
+  {
+   "label": "ઑ",
+   "group": "vowel",
+   "tier": 1,
+   "codepoints": [
+    "U+0A91"
+   ],
+   "names": [
+    "GUJARATI VOWEL CANDRA O"
+   ]
+  },
+  {
+   "label": "અં",
+   "group": "vowel",
+   "tier": 1,
+   "codepoints": [
+    "U+0A85",
+    "U+0A82"
+   ],
+   "names": [
+    "GUJARATI LETTER A",
+    "GUJARATI SIGN ANUSVARA"
+   ]
+  },
+  {
+   "label": "અઃ",
+   "group": "vowel",
+   "tier": 1,
+   "codepoints": [
+    "U+0A85",
+    "U+0A83"
+   ],
+   "names": [
+    "GUJARATI LETTER A",
+    "GUJARATI SIGN VISARGA"
+   ]
+  },
+  {
+   "label": "ક",
+   "group": "consonant",
+   "tier": 1,
+   "codepoints": [
+    "U+0A95"
+   ],
+   "names": [
+    "GUJARATI LETTER KA"
+   ]
+  },
+  {
+   "label": "ખ",
+   "group": "consonant",
+   "tier": 1,
+   "codepoints": [
+    "U+0A96"
+   ],
+   "names": [
+    "GUJARATI LETTER KHA"
+   ]
+  },
+  {
+   "label": "ગ",
+   "group": "consonant",
+   "tier": 1,
+   "codepoints": [
+    "U+0A97"
+   ],
+   "names": [
+    "GUJARATI LETTER GA"
+   ]
+  },
+  {
+   "label": "ઘ",
+   "group": "consonant",
+   "tier": 1,
+   "codepoints": [
+    "U+0A98"
+   ],
+   "names": [
+    "GUJARATI LETTER GHA"
+   ]
+  },
+  {
+   "label": "ઙ",
+   "group": "consonant",
+   "tier": 1,
+   "codepoints": [
+    "U+0A99"
+   ],
+   "names": [
+    "GUJARATI LETTER NGA"
+   ]
+  },
+  {
+   "label": "ચ",
+   "group": "consonant",
+   "tier": 1,
+   "codepoints": [
+    "U+0A9A"
+   ],
+   "names": [
+    "GUJARATI LETTER CA"
+   ]
+  },
+  {
+   "label": "છ",
+   "group": "consonant",
+   "tier": 1,
+   "codepoints": [
+    "U+0A9B"
+   ],
+   "names": [
+    "GUJARATI LETTER CHA"
+   ]
+  },
+  {
+   "label": "જ",
+   "group": "consonant",
+   "tier": 1,
+   "codepoints": [
+    "U+0A9C"
+   ],
+   "names": [
+    "GUJARATI LETTER JA"
+   ]
+  },
+  {
+   "label": "ઝ",
+   "group": "consonant",
+   "tier": 1,
+   "codepoints": [
+    "U+0A9D"
+   ],
+   "names": [
+    "GUJARATI LETTER JHA"
+   ]
+  },
+  {
+   "label": "ઞ",
+   "group": "consonant",
+   "tier": 1,
+   "codepoints": [
+    "U+0A9E"
+   ],
+   "names": [
+    "GUJARATI LETTER NYA"
+   ]
+  },
+  {
+   "label": "ટ",
+   "group": "consonant",
+   "tier": 1,
+   "codepoints": [
+    "U+0A9F"
+   ],
+   "names": [
+    "GUJARATI LETTER TTA"
+   ]
+  },
+  {
+   "label": "ઠ",
+   "group": "consonant",
+   "tier": 1,
+   "codepoints": [
+    "U+0AA0"
+   ],
+   "names": [
+    "GUJARATI LETTER TTHA"
+   ]
+  },
+  {
+   "label": "ડ",
+   "group": "consonant",
+   "tier": 1,
+   "codepoints": [
+    "U+0AA1"
+   ],
+   "names": [
+    "GUJARATI LETTER DDA"
+   ]
+  },
+  {
+   "label": "ઢ",
+   "group": "consonant",
+   "tier": 1,
+   "codepoints": [
+    "U+0AA2"
+   ],
+   "names": [
+    "GUJARATI LETTER DDHA"
+   ]
+  },
+  {
+   "label": "ણ",
+   "group": "consonant",
+   "tier": 1,
+   "codepoints": [
+    "U+0AA3"
+   ],
+   "names": [
+    "GUJARATI LETTER NNA"
+   ]
+  },
+  {
+   "label": "ત",
+   "group": "consonant",
+   "tier": 1,
+   "codepoints": [
+    "U+0AA4"
+   ],
+   "names": [
+    "GUJARATI LETTER TA"
+   ]
+  },
+  {
+   "label": "થ",
+   "group": "consonant",
+   "tier": 1,
+   "codepoints": [
+    "U+0AA5"
+   ],
+   "names": [
+    "GUJARATI LETTER THA"
+   ]
+  },
+  {
+   "label": "દ",
+   "group": "consonant",
+   "tier": 1,
+   "codepoints": [
+    "U+0AA6"
+   ],
+   "names": [
+    "GUJARATI LETTER DA"
+   ]
+  },
+  {
+   "label": "ધ",
+   "group": "consonant",
+   "tier": 1,
+   "codepoints": [
+    "U+0AA7"
+   ],
+   "names": [
+    "GUJARATI LETTER DHA"
+   ]
+  },
+  {
+   "label": "ન",
+   "group": "consonant",
+   "tier": 1,
+   "codepoints": [
+    "U+0AA8"
+   ],
+   "names": [
+    "GUJARATI LETTER NA"
+   ]
+  },
+  {
+   "label": "પ",
+   "group": "consonant",
+   "tier": 1,
+   "codepoints": [
+    "U+0AAA"
+   ],
+   "names": [
+    "GUJARATI LETTER PA"
+   ]
+  },
+  {
+   "label": "ફ",
+   "group": "consonant",
+   "tier": 1,
+   "codepoints": [
+    "U+0AAB"
+   ],
+   "names": [
+    "GUJARATI LETTER PHA"
+   ]
+  },
+  {
+   "label": "બ",
+   "group": "consonant",
+   "tier": 1,
+   "codepoints": [
+    "U+0AAC"
+   ],
+   "names": [
+    "GUJARATI LETTER BA"
+   ]
+  },
+  {
+   "label": "ભ",
+   "group": "consonant",
+   "tier": 1,
+   "codepoints": [
+    "U+0AAD"
+   ],
+   "names": [
+    "GUJARATI LETTER BHA"
+   ]
+  },
+  {
+   "label": "મ",
+   "group": "consonant",
+   "tier": 1,
+   "codepoints": [
+    "U+0AAE"
+   ],
+   "names": [
+    "GUJARATI LETTER MA"
+   ]
+  },
+  {
+   "label": "ય",
+   "group": "consonant",
+   "tier": 1,
+   "codepoints": [
+    "U+0AAF"
+   ],
+   "names": [
+    "GUJARATI LETTER YA"
+   ]
+  },
+  {
+   "label": "ર",
+   "group": "consonant",
+   "tier": 1,
+   "codepoints": [
+    "U+0AB0"
+   ],
+   "names": [
+    "GUJARATI LETTER RA"
+   ]
+  },
+  {
+   "label": "લ",
+   "group": "consonant",
+   "tier": 1,
+   "codepoints": [
+    "U+0AB2"
+   ],
+   "names": [
+    "GUJARATI LETTER LA"
+   ]
+  },
+  {
+   "label": "વ",
+   "group": "consonant",
+   "tier": 1,
+   "codepoints": [
+    "U+0AB5"
+   ],
+   "names": [
+    "GUJARATI LETTER VA"
+   ]
+  },
+  {
+   "label": "શ",
+   "group": "consonant",
+   "tier": 1,
+   "codepoints": [
+    "U+0AB6"
+   ],
+   "names": [
+    "GUJARATI LETTER SHA"
+   ]
+  },
+  {
+   "label": "ષ",
+   "group": "consonant",
+   "tier": 1,
+   "codepoints": [
+    "U+0AB7"
+   ],
+   "names": [
+    "GUJARATI LETTER SSA"
+   ]
+  },
+  {
+   "label": "સ",
+   "group": "consonant",
+   "tier": 1,
+   "codepoints": [
+    "U+0AB8"
+   ],
+   "names": [
+    "GUJARATI LETTER SA"
+   ]
+  },
+  {
+   "label": "હ",
+   "group": "consonant",
+   "tier": 1,
+   "codepoints": [
+    "U+0AB9"
+   ],
+   "names": [
+    "GUJARATI LETTER HA"
+   ]
+  },
+  {
+   "label": "ળ",
+   "group": "consonant",
+   "tier": 1,
+   "codepoints": [
+    "U+0AB3"
+   ],
+   "names": [
+    "GUJARATI LETTER LLA"
+   ]
+  },
+  {
+   "label": "ક્ષ",
+   "group": "conjunct",
+   "tier": 1,
+   "codepoints": [
+    "U+0A95",
+    "U+0ACD",
+    "U+0AB7"
+   ],
+   "names": [
+    "GUJARATI LETTER KA",
+    "GUJARATI SIGN VIRAMA",
+    "GUJARATI LETTER SSA"
+   ]
+  },
+  {
+   "label": "જ્ઞ",
+   "group": "conjunct",
+   "tier": 1,
+   "codepoints": [
+    "U+0A9C",
+    "U+0ACD",
+    "U+0A9E"
+   ],
+   "names": [
+    "GUJARATI LETTER JA",
+    "GUJARATI SIGN VIRAMA",
+    "GUJARATI LETTER NYA"
+   ]
+  },
+  {
+   "label": "શ્ર",
+   "group": "conjunct",
+   "tier": 1,
+   "codepoints": [
+    "U+0AB6",
+    "U+0ACD",
+    "U+0AB0"
+   ],
+   "names": [
+    "GUJARATI LETTER SHA",
+    "GUJARATI SIGN VIRAMA",
+    "GUJARATI LETTER RA"
+   ]
+  },
+  {
+   "label": "ત્ર",
+   "group": "conjunct",
+   "tier": 1,
+   "codepoints": [
+    "U+0AA4",
+    "U+0ACD",
+    "U+0AB0"
+   ],
+   "names": [
+    "GUJARATI LETTER TA",
+    "GUJARATI SIGN VIRAMA",
+    "GUJARATI LETTER RA"
+   ]
+  },
+  {
+   "label": "૦",
+   "group": "digit",
+   "tier": 1,
+   "codepoints": [
+    "U+0AE6"
+   ],
+   "names": [
+    "GUJARATI DIGIT ZERO"
+   ]
+  },
+  {
+   "label": "૧",
+   "group": "digit",
+   "tier": 1,
+   "codepoints": [
+    "U+0AE7"
+   ],
+   "names": [
+    "GUJARATI DIGIT ONE"
+   ]
+  },
+  {
+   "label": "૨",
+   "group": "digit",
+   "tier": 1,
+   "codepoints": [
+    "U+0AE8"
+   ],
+   "names": [
+    "GUJARATI DIGIT TWO"
+   ]
+  },
+  {
+   "label": "૩",
+   "group": "digit",
+   "tier": 1,
+   "codepoints": [
+    "U+0AE9"
+   ],
+   "names": [
+    "GUJARATI DIGIT THREE"
+   ]
+  },
+  {
+   "label": "૪",
+   "group": "digit",
+   "tier": 1,
+   "codepoints": [
+    "U+0AEA"
+   ],
+   "names": [
+    "GUJARATI DIGIT FOUR"
+   ]
+  },
+  {
+   "label": "૫",
+   "group": "digit",
+   "tier": 1,
+   "codepoints": [
+    "U+0AEB"
+   ],
+   "names": [
+    "GUJARATI DIGIT FIVE"
+   ]
+  },
+  {
+   "label": "૬",
+   "group": "digit",
+   "tier": 1,
+   "codepoints": [
+    "U+0AEC"
+   ],
+   "names": [
+    "GUJARATI DIGIT SIX"
+   ]
+  },
+  {
+   "label": "૭",
+   "group": "digit",
+   "tier": 1,
+   "codepoints": [
+    "U+0AED"
+   ],
+   "names": [
+    "GUJARATI DIGIT SEVEN"
+   ]
+  },
+  {
+   "label": "૮",
+   "group": "digit",
+   "tier": 1,
+   "codepoints": [
+    "U+0AEE"
+   ],
+   "names": [
+    "GUJARATI DIGIT EIGHT"
+   ]
+  },
+  {
+   "label": "૯",
+   "group": "digit",
+   "tier": 1,
+   "codepoints": [
+    "U+0AEF"
+   ],
+   "names": [
+    "GUJARATI DIGIT NINE"
+   ]
+  },
+  {
+   "label": "ા",
+   "group": "sign",
+   "tier": 1,
+   "codepoints": [
+    "U+0ABE"
+   ],
+   "names": [
+    "GUJARATI VOWEL SIGN AA"
+   ]
+  },
+  {
+   "label": "િ",
+   "group": "sign",
+   "tier": 1,
+   "codepoints": [
+    "U+0ABF"
+   ],
+   "names": [
+    "GUJARATI VOWEL SIGN I"
+   ]
+  },
+  {
+   "label": "ી",
+   "group": "sign",
+   "tier": 1,
+   "codepoints": [
+    "U+0AC0"
+   ],
+   "names": [
+    "GUJARATI VOWEL SIGN II"
+   ]
+  },
+  {
+   "label": "ુ",
+   "group": "sign",
+   "tier": 1,
+   "codepoints": [
+    "U+0AC1"
+   ],
+   "names": [
+    "GUJARATI VOWEL SIGN U"
+   ]
+  },
+  {
+   "label": "ૂ",
+   "group": "sign",
+   "tier": 1,
+   "codepoints": [
+    "U+0AC2"
+   ],
+   "names": [
+    "GUJARATI VOWEL SIGN UU"
+   ]
+  },
+  {
+   "label": "ૃ",
+   "group": "sign",
+   "tier": 1,
+   "codepoints": [
+    "U+0AC3"
+   ],
+   "names": [
+    "GUJARATI VOWEL SIGN VOCALIC R"
+   ]
+  },
+  {
+   "label": "ે",
+   "group": "sign",
+   "tier": 1,
+   "codepoints": [
+    "U+0AC7"
+   ],
+   "names": [
+    "GUJARATI VOWEL SIGN E"
+   ]
+  },
+  {
+   "label": "ૈ",
+   "group": "sign",
+   "tier": 1,
+   "codepoints": [
+    "U+0AC8"
+   ],
+   "names": [
+    "GUJARATI VOWEL SIGN AI"
+   ]
+  },
+  {
+   "label": "ો",
+   "group": "sign",
+   "tier": 1,
+   "codepoints": [
+    "U+0ACB"
+   ],
+   "names": [
+    "GUJARATI VOWEL SIGN O"
+   ]
+  },
+  {
+   "label": "ૌ",
+   "group": "sign",
+   "tier": 1,
+   "codepoints": [
+    "U+0ACC"
+   ],
+   "names": [
+    "GUJARATI VOWEL SIGN AU"
+   ]
+  },
+  {
+   "label": "ં",
+   "group": "sign",
+   "tier": 1,
+   "codepoints": [
+    "U+0A82"
+   ],
+   "names": [
+    "GUJARATI SIGN ANUSVARA"
+   ]
+  },
+  {
+   "label": "ઃ",
+   "group": "sign",
+   "tier": 1,
+   "codepoints": [
+    "U+0A83"
+   ],
+   "names": [
+    "GUJARATI SIGN VISARGA"
+   ]
+  },
+  {
+   "label": "્",
+   "group": "sign",
+   "tier": 1,
+   "codepoints": [
+    "U+0ACD"
+   ],
+   "names": [
+    "GUJARATI SIGN VIRAMA"
+   ]
+  },
+  {
+   "label": "ઁ",
+   "group": "sign",
+   "tier": 1,
+   "codepoints": [
+    "U+0A81"
+   ],
+   "names": [
+    "GUJARATI SIGN CANDRABINDU"
+   ]
+  },
+  {
+   "label": "ૅ",
+   "group": "sign",
+   "tier": 1,
+   "codepoints": [
+    "U+0AC5"
+   ],
+   "names": [
+    "GUJARATI VOWEL SIGN CANDRA E"
+   ]
+  },
+  {
+   "label": "ૉ",
+   "group": "sign",
+   "tier": 1,
+   "codepoints": [
+    "U+0AC9"
+   ],
+   "names": [
+    "GUJARATI VOWEL SIGN CANDRA O"
+   ]
+  },
+  {
+   "label": "ૐ",
+   "group": "symbol",
+   "tier": 1,
+   "codepoints": [
+    "U+0AD0"
+   ],
+   "names": [
+    "GUJARATI OM"
+   ]
+  },
+  {
+   "label": "૱",
+   "group": "symbol",
+   "tier": 1,
+   "codepoints": [
+    "U+0AF1"
+   ],
+   "names": [
+    "GUJARATI RUPEE SIGN"
+   ]
+  },
+  {
+   "label": "કા",
+   "group": "barakhadi",
+   "tier": 2,
+   "codepoints": [
+    "U+0A95",
+    "U+0ABE"
+   ],
+   "names": [
+    "GUJARATI LETTER KA",
+    "GUJARATI VOWEL SIGN AA"
+   ]
+  },
+  {
+   "label": "કિ",
+   "group": "barakhadi",
+   "tier": 2,
+   "codepoints": [
+    "U+0A95",
+    "U+0ABF"
+   ],
+   "names": [
+    "GUJARATI LETTER KA",
+    "GUJARATI VOWEL SIGN I"
+   ]
+  },
+  {
+   "label": "કી",
+   "group": "barakhadi",
+   "tier": 2,
+   "codepoints": [
+    "U+0A95",
+    "U+0AC0"
+   ],
+   "names": [
+    "GUJARATI LETTER KA",
+    "GUJARATI VOWEL SIGN II"
+   ]
+  },
+  {
+   "label": "કુ",
+   "group": "barakhadi",
+   "tier": 2,
+   "codepoints": [
+    "U+0A95",
+    "U+0AC1"
+   ],
+   "names": [
+    "GUJARATI LETTER KA",
+    "GUJARATI VOWEL SIGN U"
+   ]
+  },
+  {
+   "label": "કૂ",
+   "group": "barakhadi",
+   "tier": 2,
+   "codepoints": [
+    "U+0A95",
+    "U+0AC2"
+   ],
+   "names": [
+    "GUJARATI LETTER KA",
+    "GUJARATI VOWEL SIGN UU"
+   ]
+  },
+  {
+   "label": "કે",
+   "group": "barakhadi",
+   "tier": 2,
+   "codepoints": [
+    "U+0A95",
+    "U+0AC7"
+   ],
+   "names": [
+    "GUJARATI LETTER KA",
+    "GUJARATI VOWEL SIGN E"
+   ]
+  },
+  {
+   "label": "કૈ",
+   "group": "barakhadi",
+   "tier": 2,
+   "codepoints": [
+    "U+0A95",
+    "U+0AC8"
+   ],
+   "names": [
+    "GUJARATI LETTER KA",
+    "GUJARATI VOWEL SIGN AI"
+   ]
+  },
+  {
+   "label": "કો",
+   "group": "barakhadi",
+   "tier": 2,
+   "codepoints": [
+    "U+0A95",
+    "U+0ACB"
+   ],
+   "names": [
+    "GUJARATI LETTER KA",
+    "GUJARATI VOWEL SIGN O"
+   ]
+  },
+  {
+   "label": "કૌ",
+   "group": "barakhadi",
+   "tier": 2,
+   "codepoints": [
+    "U+0A95",
+    "U+0ACC"
+   ],
+   "names": [
+    "GUJARATI LETTER KA",
+    "GUJARATI VOWEL SIGN AU"
+   ]
+  },
+  {
+   "label": "કં",
+   "group": "barakhadi",
+   "tier": 2,
+   "codepoints": [
+    "U+0A95",
+    "U+0A82"
+   ],
+   "names": [
+    "GUJARATI LETTER KA",
+    "GUJARATI SIGN ANUSVARA"
+   ]
+  },
+  {
+   "label": "કઃ",
+   "group": "barakhadi",
+   "tier": 2,
+   "codepoints": [
+    "U+0A95",
+    "U+0A83"
+   ],
+   "names": [
+    "GUJARATI LETTER KA",
+    "GUJARATI SIGN VISARGA"
+   ]
+  },
+  {
+   "label": "ખા",
+   "group": "barakhadi",
+   "tier": 2,
+   "codepoints": [
+    "U+0A96",
+    "U+0ABE"
+   ],
+   "names": [
+    "GUJARATI LETTER KHA",
+    "GUJARATI VOWEL SIGN AA"
+   ]
+  },
+  {
+   "label": "ખિ",
+   "group": "barakhadi",
+   "tier": 2,
+   "codepoints": [
+    "U+0A96",
+    "U+0ABF"
+   ],
+   "names": [
+    "GUJARATI LETTER KHA",
+    "GUJARATI VOWEL SIGN I"
+   ]
+  },
+  {
+   "label": "ખી",
+   "group": "barakhadi",
+   "tier": 2,
+   "codepoints": [
+    "U+0A96",
+    "U+0AC0"
+   ],
+   "names": [
+    "GUJARATI LETTER KHA",
+    "GUJARATI VOWEL SIGN II"
+   ]
+  },
+  {
+   "label": "ખુ",
+   "group": "barakhadi",
+   "tier": 2,
+   "codepoints": [
+    "U+0A96",
+    "U+0AC1"
+   ],
+   "names": [
+    "GUJARATI LETTER KHA",
+    "GUJARATI VOWEL SIGN U"
+   ]
+  },
+  {
+   "label": "ખૂ",
+   "group": "barakhadi",
+   "tier": 2,
+   "codepoints": [
+    "U+0A96",
+    "U+0AC2"
+   ],
+   "names": [
+    "GUJARATI LETTER KHA",
+    "GUJARATI VOWEL SIGN UU"
+   ]
+  },
+  {
+   "label": "ખે",
+   "group": "barakhadi",
+   "tier": 2,
+   "codepoints": [
+    "U+0A96",
+    "U+0AC7"
+   ],
+   "names": [
+    "GUJARATI LETTER KHA",
+    "GUJARATI VOWEL SIGN E"
+   ]
+  },
+  {
+   "label": "ખૈ",
+   "group": "barakhadi",
+   "tier": 2,
+   "codepoints": [
+    "U+0A96",
+    "U+0AC8"
+   ],
+   "names": [
+    "GUJARATI LETTER KHA",
+    "GUJARATI VOWEL SIGN AI"
+   ]
+  },
+  {
+   "label": "ખો",
+   "group": "barakhadi",
+   "tier": 2,
+   "codepoints": [
+    "U+0A96",
+    "U+0ACB"
+   ],
+   "names": [
+    "GUJARATI LETTER KHA",
+    "GUJARATI VOWEL SIGN O"
+   ]
+  },
+  {
+   "label": "ખૌ",
+   "group": "barakhadi",
+   "tier": 2,
+   "codepoints": [
+    "U+0A96",
+    "U+0ACC"
+   ],
+   "names": [
+    "GUJARATI LETTER KHA",
+    "GUJARATI VOWEL SIGN AU"
+   ]
+  },
+  {
+   "label": "ખં",
+   "group": "barakhadi",
+   "tier": 2,
+   "codepoints": [
+    "U+0A96",
+    "U+0A82"
+   ],
+   "names": [
+    "GUJARATI LETTER KHA",
+    "GUJARATI SIGN ANUSVARA"
+   ]
+  },
+  {
+   "label": "ખઃ",
+   "group": "barakhadi",
+   "tier": 2,
+   "codepoints": [
+    "U+0A96",
+    "U+0A83"
+   ],
+   "names": [
+    "GUJARATI LETTER KHA",
+    "GUJARATI SIGN VISARGA"
+   ]
+  },
+  {
+   "label": "ગા",
+   "group": "barakhadi",
+   "tier": 2,
+   "codepoints": [
+    "U+0A97",
+    "U+0ABE"
+   ],
+   "names": [
+    "GUJARATI LETTER GA",
+    "GUJARATI VOWEL SIGN AA"
+   ]
+  },
+  {
+   "label": "ગિ",
+   "group": "barakhadi",
+   "tier": 2,
+   "codepoints": [
+    "U+0A97",
+    "U+0ABF"
+   ],
+   "names": [
+    "GUJARATI LETTER GA",
+    "GUJARATI VOWEL SIGN I"
+   ]
+  },
+  {
+   "label": "ગી",
+   "group": "barakhadi",
+   "tier": 2,
+   "codepoints": [
+    "U+0A97",
+    "U+0AC0"
+   ],
+   "names": [
+    "GUJARATI LETTER GA",
+    "GUJARATI VOWEL SIGN II"
+   ]
+  },
+  {
+   "label": "ગુ",
+   "group": "barakhadi",
+   "tier": 2,
+   "codepoints": [
+    "U+0A97",
+    "U+0AC1"
+   ],
+   "names": [
+    "GUJARATI LETTER GA",
+    "GUJARATI VOWEL SIGN U"
+   ]
+  },
+  {
+   "label": "ગૂ",
+   "group": "barakhadi",
+   "tier": 2,
+   "codepoints": [
+    "U+0A97",
+    "U+0AC2"
+   ],
+   "names": [
+    "GUJARATI LETTER GA",
+    "GUJARATI VOWEL SIGN UU"
+   ]
+  },
+  {
+   "label": "ગે",
+   "group": "barakhadi",
+   "tier": 2,
+   "codepoints": [
+    "U+0A97",
+    "U+0AC7"
+   ],
+   "names": [
+    "GUJARATI LETTER GA",
+    "GUJARATI VOWEL SIGN E"
+   ]
+  },
+  {
+   "label": "ગૈ",
+   "group": "barakhadi",
+   "tier": 2,
+   "codepoints": [
+    "U+0A97",
+    "U+0AC8"
+   ],
+   "names": [
+    "GUJARATI LETTER GA",
+    "GUJARATI VOWEL SIGN AI"
+   ]
+  },
+  {
+   "label": "ગો",
+   "group": "barakhadi",
+   "tier": 2,
+   "codepoints": [
+    "U+0A97",
+    "U+0ACB"
+   ],
+   "names": [
+    "GUJARATI LETTER GA",
+    "GUJARATI VOWEL SIGN O"
+   ]
+  },
+  {
+   "label": "ગૌ",
+   "group": "barakhadi",
+   "tier": 2,
+   "codepoints": [
+    "U+0A97",
+    "U+0ACC"
+   ],
+   "names": [
+    "GUJARATI LETTER GA",
+    "GUJARATI VOWEL SIGN AU"
+   ]
+  },
+  {
+   "label": "ગં",
+   "group": "barakhadi",
+   "tier": 2,
+   "codepoints": [
+    "U+0A97",
+    "U+0A82"
+   ],
+   "names": [
+    "GUJARATI LETTER GA",
+    "GUJARATI SIGN ANUSVARA"
+   ]
+  },
+  {
+   "label": "ગઃ",
+   "group": "barakhadi",
+   "tier": 2,
+   "codepoints": [
+    "U+0A97",
+    "U+0A83"
+   ],
+   "names": [
+    "GUJARATI LETTER GA",
+    "GUJARATI SIGN VISARGA"
+   ]
+  },
+  {
+   "label": "ઘા",
+   "group": "barakhadi",
+   "tier": 2,
+   "codepoints": [
+    "U+0A98",
+    "U+0ABE"
+   ],
+   "names": [
+    "GUJARATI LETTER GHA",
+    "GUJARATI VOWEL SIGN AA"
+   ]
+  },
+  {
+   "label": "ઘિ",
+   "group": "barakhadi",
+   "tier": 2,
+   "codepoints": [
+    "U+0A98",
+    "U+0ABF"
+   ],
+   "names": [
+    "GUJARATI LETTER GHA",
+    "GUJARATI VOWEL SIGN I"
+   ]
+  },
+  {
+   "label": "ઘી",
+   "group": "barakhadi",
+   "tier": 2,
+   "codepoints": [
+    "U+0A98",
+    "U+0AC0"
+   ],
+   "names": [
+    "GUJARATI LETTER GHA",
+    "GUJARATI VOWEL SIGN II"
+   ]
+  },
+  {
+   "label": "ઘુ",
+   "group": "barakhadi",
+   "tier": 2,
+   "codepoints": [
+    "U+0A98",
+    "U+0AC1"
+   ],
+   "names": [
+    "GUJARATI LETTER GHA",
+    "GUJARATI VOWEL SIGN U"
+   ]
+  },
+  {
+   "label": "ઘૂ",
+   "group": "barakhadi",
+   "tier": 2,
+   "codepoints": [
+    "U+0A98",
+    "U+0AC2"
+   ],
+   "names": [
+    "GUJARATI LETTER GHA",
+    "GUJARATI VOWEL SIGN UU"
+   ]
+  },
+  {
+   "label": "ઘે",
+   "group": "barakhadi",
+   "tier": 2,
+   "codepoints": [
+    "U+0A98",
+    "U+0AC7"
+   ],
+   "names": [
+    "GUJARATI LETTER GHA",
+    "GUJARATI VOWEL SIGN E"
+   ]
+  },
+  {
+   "label": "ઘૈ",
+   "group": "barakhadi",
+   "tier": 2,
+   "codepoints": [
+    "U+0A98",
+    "U+0AC8"
+   ],
+   "names": [
+    "GUJARATI LETTER GHA",
+    "GUJARATI VOWEL SIGN AI"
+   ]
+  },
+  {
+   "label": "ઘો",
+   "group": "barakhadi",
+   "tier": 2,
+   "codepoints": [
+    "U+0A98",
+    "U+0ACB"
+   ],
+   "names": [
+    "GUJARATI LETTER GHA",
+    "GUJARATI VOWEL SIGN O"
+   ]
+  },
+  {
+   "label": "ઘૌ",
+   "group": "barakhadi",
+   "tier": 2,
+   "codepoints": [
+    "U+0A98",
+    "U+0ACC"
+   ],
+   "names": [
+    "GUJARATI LETTER GHA",
+    "GUJARATI VOWEL SIGN AU"
+   ]
+  },
+  {
+   "label": "ઘં",
+   "group": "barakhadi",
+   "tier": 2,
+   "codepoints": [
+    "U+0A98",
+    "U+0A82"
+   ],
+   "names": [
+    "GUJARATI LETTER GHA",
+    "GUJARATI SIGN ANUSVARA"
+   ]
+  },
+  {
+   "label": "ઘઃ",
+   "group": "barakhadi",
+   "tier": 2,
+   "codepoints": [
+    "U+0A98",
+    "U+0A83"
+   ],
+   "names": [
+    "GUJARATI LETTER GHA",
+    "GUJARATI SIGN VISARGA"
+   ]
+  },
+  {
+   "label": "ઙા",
+   "group": "barakhadi",
+   "tier": 2,
+   "codepoints": [
+    "U+0A99",
+    "U+0ABE"
+   ],
+   "names": [
+    "GUJARATI LETTER NGA",
+    "GUJARATI VOWEL SIGN AA"
+   ]
+  },
+  {
+   "label": "ઙિ",
+   "group": "barakhadi",
+   "tier": 2,
+   "codepoints": [
+    "U+0A99",
+    "U+0ABF"
+   ],
+   "names": [
+    "GUJARATI LETTER NGA",
+    "GUJARATI VOWEL SIGN I"
+   ]
+  },
+  {
+   "label": "ઙી",
+   "group": "barakhadi",
+   "tier": 2,
+   "codepoints": [
+    "U+0A99",
+    "U+0AC0"
+   ],
+   "names": [
+    "GUJARATI LETTER NGA",
+    "GUJARATI VOWEL SIGN II"
+   ]
+  },
+  {
+   "label": "ઙુ",
+   "group": "barakhadi",
+   "tier": 2,
+   "codepoints": [
+    "U+0A99",
+    "U+0AC1"
+   ],
+   "names": [
+    "GUJARATI LETTER NGA",
+    "GUJARATI VOWEL SIGN U"
+   ]
+  },
+  {
+   "label": "ઙૂ",
+   "group": "barakhadi",
+   "tier": 2,
+   "codepoints": [
+    "U+0A99",
+    "U+0AC2"
+   ],
+   "names": [
+    "GUJARATI LETTER NGA",
+    "GUJARATI VOWEL SIGN UU"
+   ]
+  },
+  {
+   "label": "ઙે",
+   "group": "barakhadi",
+   "tier": 2,
+   "codepoints": [
+    "U+0A99",
+    "U+0AC7"
+   ],
+   "names": [
+    "GUJARATI LETTER NGA",
+    "GUJARATI VOWEL SIGN E"
+   ]
+  },
+  {
+   "label": "ઙૈ",
+   "group": "barakhadi",
+   "tier": 2,
+   "codepoints": [
+    "U+0A99",
+    "U+0AC8"
+   ],
+   "names": [
+    "GUJARATI LETTER NGA",
+    "GUJARATI VOWEL SIGN AI"
+   ]
+  },
+  {
+   "label": "ઙો",
+   "group": "barakhadi",
+   "tier": 2,
+   "codepoints": [
+    "U+0A99",
+    "U+0ACB"
+   ],
+   "names": [
+    "GUJARATI LETTER NGA",
+    "GUJARATI VOWEL SIGN O"
+   ]
+  },
+  {
+   "label": "ઙૌ",
+   "group": "barakhadi",
+   "tier": 2,
+   "codepoints": [
+    "U+0A99",
+    "U+0ACC"
+   ],
+   "names": [
+    "GUJARATI LETTER NGA",
+    "GUJARATI VOWEL SIGN AU"
+   ]
+  },
+  {
+   "label": "ઙં",
+   "group": "barakhadi",
+   "tier": 2,
+   "codepoints": [
+    "U+0A99",
+    "U+0A82"
+   ],
+   "names": [
+    "GUJARATI LETTER NGA",
+    "GUJARATI SIGN ANUSVARA"
+   ]
+  },
+  {
+   "label": "ઙઃ",
+   "group": "barakhadi",
+   "tier": 2,
+   "codepoints": [
+    "U+0A99",
+    "U+0A83"
+   ],
+   "names": [
+    "GUJARATI LETTER NGA",
+    "GUJARATI SIGN VISARGA"
+   ]
+  },
+  {
+   "label": "ચા",
+   "group": "barakhadi",
+   "tier": 2,
+   "codepoints": [
+    "U+0A9A",
+    "U+0ABE"
+   ],
+   "names": [
+    "GUJARATI LETTER CA",
+    "GUJARATI VOWEL SIGN AA"
+   ]
+  },
+  {
+   "label": "ચિ",
+   "group": "barakhadi",
+   "tier": 2,
+   "codepoints": [
+    "U+0A9A",
+    "U+0ABF"
+   ],
+   "names": [
+    "GUJARATI LETTER CA",
+    "GUJARATI VOWEL SIGN I"
+   ]
+  },
+  {
+   "label": "ચી",
+   "group": "barakhadi",
+   "tier": 2,
+   "codepoints": [
+    "U+0A9A",
+    "U+0AC0"
+   ],
+   "names": [
+    "GUJARATI LETTER CA",
+    "GUJARATI VOWEL SIGN II"
+   ]
+  },
+  {
+   "label": "ચુ",
+   "group": "barakhadi",
+   "tier": 2,
+   "codepoints": [
+    "U+0A9A",
+    "U+0AC1"
+   ],
+   "names": [
+    "GUJARATI LETTER CA",
+    "GUJARATI VOWEL SIGN U"
+   ]
+  },
+  {
+   "label": "ચૂ",
+   "group": "barakhadi",
+   "tier": 2,
+   "codepoints": [
+    "U+0A9A",
+    "U+0AC2"
+   ],
+   "names": [
+    "GUJARATI LETTER CA",
+    "GUJARATI VOWEL SIGN UU"
+   ]
+  },
+  {
+   "label": "ચે",
+   "group": "barakhadi",
+   "tier": 2,
+   "codepoints": [
+    "U+0A9A",
+    "U+0AC7"
+   ],
+   "names": [
+    "GUJARATI LETTER CA",
+    "GUJARATI VOWEL SIGN E"
+   ]
+  },
+  {
+   "label": "ચૈ",
+   "group": "barakhadi",
+   "tier": 2,
+   "codepoints": [
+    "U+0A9A",
+    "U+0AC8"
+   ],
+   "names": [
+    "GUJARATI LETTER CA",
+    "GUJARATI VOWEL SIGN AI"
+   ]
+  },
+  {
+   "label": "ચો",
+   "group": "barakhadi",
+   "tier": 2,
+   "codepoints": [
+    "U+0A9A",
+    "U+0ACB"
+   ],
+   "names": [
+    "GUJARATI LETTER CA",
+    "GUJARATI VOWEL SIGN O"
+   ]
+  },
+  {
+   "label": "ચૌ",
+   "group": "barakhadi",
+   "tier": 2,
+   "codepoints": [
+    "U+0A9A",
+    "U+0ACC"
+   ],
+   "names": [
+    "GUJARATI LETTER CA",
+    "GUJARATI VOWEL SIGN AU"
+   ]
+  },
+  {
+   "label": "ચં",
+   "group": "barakhadi",
+   "tier": 2,
+   "codepoints": [
+    "U+0A9A",
+    "U+0A82"
+   ],
+   "names": [
+    "GUJARATI LETTER CA",
+    "GUJARATI SIGN ANUSVARA"
+   ]
+  },
+  {
+   "label": "ચઃ",
+   "group": "barakhadi",
+   "tier": 2,
+   "codepoints": [
+    "U+0A9A",
+    "U+0A83"
+   ],
+   "names": [
+    "GUJARATI LETTER CA",
+    "GUJARATI SIGN VISARGA"
+   ]
+  },
+  {
+   "label": "છા",
+   "group": "barakhadi",
+   "tier": 2,
+   "codepoints": [
+    "U+0A9B",
+    "U+0ABE"
+   ],
+   "names": [
+    "GUJARATI LETTER CHA",
+    "GUJARATI VOWEL SIGN AA"
+   ]
+  },
+  {
+   "label": "છિ",
+   "group": "barakhadi",
+   "tier": 2,
+   "codepoints": [
+    "U+0A9B",
+    "U+0ABF"
+   ],
+   "names": [
+    "GUJARATI LETTER CHA",
+    "GUJARATI VOWEL SIGN I"
+   ]
+  },
+  {
+   "label": "છી",
+   "group": "barakhadi",
+   "tier": 2,
+   "codepoints": [
+    "U+0A9B",
+    "U+0AC0"
+   ],
+   "names": [
+    "GUJARATI LETTER CHA",
+    "GUJARATI VOWEL SIGN II"
+   ]
+  },
+  {
+   "label": "છુ",
+   "group": "barakhadi",
+   "tier": 2,
+   "codepoints": [
+    "U+0A9B",
+    "U+0AC1"
+   ],
+   "names": [
+    "GUJARATI LETTER CHA",
+    "GUJARATI VOWEL SIGN U"
+   ]
+  },
+  {
+   "label": "છૂ",
+   "group": "barakhadi",
+   "tier": 2,
+   "codepoints": [
+    "U+0A9B",
+    "U+0AC2"
+   ],
+   "names": [
+    "GUJARATI LETTER CHA",
+    "GUJARATI VOWEL SIGN UU"
+   ]
+  },
+  {
+   "label": "છે",
+   "group": "barakhadi",
+   "tier": 2,
+   "codepoints": [
+    "U+0A9B",
+    "U+0AC7"
+   ],
+   "names": [
+    "GUJARATI LETTER CHA",
+    "GUJARATI VOWEL SIGN E"
+   ]
+  },
+  {
+   "label": "છૈ",
+   "group": "barakhadi",
+   "tier": 2,
+   "codepoints": [
+    "U+0A9B",
+    "U+0AC8"
+   ],
+   "names": [
+    "GUJARATI LETTER CHA",
+    "GUJARATI VOWEL SIGN AI"
+   ]
+  },
+  {
+   "label": "છો",
+   "group": "barakhadi",
+   "tier": 2,
+   "codepoints": [
+    "U+0A9B",
+    "U+0ACB"
+   ],
+   "names": [
+    "GUJARATI LETTER CHA",
+    "GUJARATI VOWEL SIGN O"
+   ]
+  },
+  {
+   "label": "છૌ",
+   "group": "barakhadi",
+   "tier": 2,
+   "codepoints": [
+    "U+0A9B",
+    "U+0ACC"
+   ],
+   "names": [
+    "GUJARATI LETTER CHA",
+    "GUJARATI VOWEL SIGN AU"
+   ]
+  },
+  {
+   "label": "છં",
+   "group": "barakhadi",
+   "tier": 2,
+   "codepoints": [
+    "U+0A9B",
+    "U+0A82"
+   ],
+   "names": [
+    "GUJARATI LETTER CHA",
+    "GUJARATI SIGN ANUSVARA"
+   ]
+  },
+  {
+   "label": "છઃ",
+   "group": "barakhadi",
+   "tier": 2,
+   "codepoints": [
+    "U+0A9B",
+    "U+0A83"
+   ],
+   "names": [
+    "GUJARATI LETTER CHA",
+    "GUJARATI SIGN VISARGA"
+   ]
+  },
+  {
+   "label": "જા",
+   "group": "barakhadi",
+   "tier": 2,
+   "codepoints": [
+    "U+0A9C",
+    "U+0ABE"
+   ],
+   "names": [
+    "GUJARATI LETTER JA",
+    "GUJARATI VOWEL SIGN AA"
+   ]
+  },
+  {
+   "label": "જિ",
+   "group": "barakhadi",
+   "tier": 2,
+   "codepoints": [
+    "U+0A9C",
+    "U+0ABF"
+   ],
+   "names": [
+    "GUJARATI LETTER JA",
+    "GUJARATI VOWEL SIGN I"
+   ]
+  },
+  {
+   "label": "જી",
+   "group": "barakhadi",
+   "tier": 2,
+   "codepoints": [
+    "U+0A9C",
+    "U+0AC0"
+   ],
+   "names": [
+    "GUJARATI LETTER JA",
+    "GUJARATI VOWEL SIGN II"
+   ]
+  },
+  {
+   "label": "જુ",
+   "group": "barakhadi",
+   "tier": 2,
+   "codepoints": [
+    "U+0A9C",
+    "U+0AC1"
+   ],
+   "names": [
+    "GUJARATI LETTER JA",
+    "GUJARATI VOWEL SIGN U"
+   ]
+  },
+  {
+   "label": "જૂ",
+   "group": "barakhadi",
+   "tier": 2,
+   "codepoints": [
+    "U+0A9C",
+    "U+0AC2"
+   ],
+   "names": [
+    "GUJARATI LETTER JA",
+    "GUJARATI VOWEL SIGN UU"
+   ]
+  },
+  {
+   "label": "જે",
+   "group": "barakhadi",
+   "tier": 2,
+   "codepoints": [
+    "U+0A9C",
+    "U+0AC7"
+   ],
+   "names": [
+    "GUJARATI LETTER JA",
+    "GUJARATI VOWEL SIGN E"
+   ]
+  },
+  {
+   "label": "જૈ",
+   "group": "barakhadi",
+   "tier": 2,
+   "codepoints": [
+    "U+0A9C",
+    "U+0AC8"
+   ],
+   "names": [
+    "GUJARATI LETTER JA",
+    "GUJARATI VOWEL SIGN AI"
+   ]
+  },
+  {
+   "label": "જો",
+   "group": "barakhadi",
+   "tier": 2,
+   "codepoints": [
+    "U+0A9C",
+    "U+0ACB"
+   ],
+   "names": [
+    "GUJARATI LETTER JA",
+    "GUJARATI VOWEL SIGN O"
+   ]
+  },
+  {
+   "label": "જૌ",
+   "group": "barakhadi",
+   "tier": 2,
+   "codepoints": [
+    "U+0A9C",
+    "U+0ACC"
+   ],
+   "names": [
+    "GUJARATI LETTER JA",
+    "GUJARATI VOWEL SIGN AU"
+   ]
+  },
+  {
+   "label": "જં",
+   "group": "barakhadi",
+   "tier": 2,
+   "codepoints": [
+    "U+0A9C",
+    "U+0A82"
+   ],
+   "names": [
+    "GUJARATI LETTER JA",
+    "GUJARATI SIGN ANUSVARA"
+   ]
+  },
+  {
+   "label": "જઃ",
+   "group": "barakhadi",
+   "tier": 2,
+   "codepoints": [
+    "U+0A9C",
+    "U+0A83"
+   ],
+   "names": [
+    "GUJARATI LETTER JA",
+    "GUJARATI SIGN VISARGA"
+   ]
+  },
+  {
+   "label": "ઝા",
+   "group": "barakhadi",
+   "tier": 2,
+   "codepoints": [
+    "U+0A9D",
+    "U+0ABE"
+   ],
+   "names": [
+    "GUJARATI LETTER JHA",
+    "GUJARATI VOWEL SIGN AA"
+   ]
+  },
+  {
+   "label": "ઝિ",
+   "group": "barakhadi",
+   "tier": 2,
+   "codepoints": [
+    "U+0A9D",
+    "U+0ABF"
+   ],
+   "names": [
+    "GUJARATI LETTER JHA",
+    "GUJARATI VOWEL SIGN I"
+   ]
+  },
+  {
+   "label": "ઝી",
+   "group": "barakhadi",
+   "tier": 2,
+   "codepoints": [
+    "U+0A9D",
+    "U+0AC0"
+   ],
+   "names": [
+    "GUJARATI LETTER JHA",
+    "GUJARATI VOWEL SIGN II"
+   ]
+  },
+  {
+   "label": "ઝુ",
+   "group": "barakhadi",
+   "tier": 2,
+   "codepoints": [
+    "U+0A9D",
+    "U+0AC1"
+   ],
+   "names": [
+    "GUJARATI LETTER JHA",
+    "GUJARATI VOWEL SIGN U"
+   ]
+  },
+  {
+   "label": "ઝૂ",
+   "group": "barakhadi",
+   "tier": 2,
+   "codepoints": [
+    "U+0A9D",
+    "U+0AC2"
+   ],
+   "names": [
+    "GUJARATI LETTER JHA",
+    "GUJARATI VOWEL SIGN UU"
+   ]
+  },
+  {
+   "label": "ઝે",
+   "group": "barakhadi",
+   "tier": 2,
+   "codepoints": [
+    "U+0A9D",
+    "U+0AC7"
+   ],
+   "names": [
+    "GUJARATI LETTER JHA",
+    "GUJARATI VOWEL SIGN E"
+   ]
+  },
+  {
+   "label": "ઝૈ",
+   "group": "barakhadi",
+   "tier": 2,
+   "codepoints": [
+    "U+0A9D",
+    "U+0AC8"
+   ],
+   "names": [
+    "GUJARATI LETTER JHA",
+    "GUJARATI VOWEL SIGN AI"
+   ]
+  },
+  {
+   "label": "ઝો",
+   "group": "barakhadi",
+   "tier": 2,
+   "codepoints": [
+    "U+0A9D",
+    "U+0ACB"
+   ],
+   "names": [
+    "GUJARATI LETTER JHA",
+    "GUJARATI VOWEL SIGN O"
+   ]
+  },
+  {
+   "label": "ઝૌ",
+   "group": "barakhadi",
+   "tier": 2,
+   "codepoints": [
+    "U+0A9D",
+    "U+0ACC"
+   ],
+   "names": [
+    "GUJARATI LETTER JHA",
+    "GUJARATI VOWEL SIGN AU"
+   ]
+  },
+  {
+   "label": "ઝં",
+   "group": "barakhadi",
+   "tier": 2,
+   "codepoints": [
+    "U+0A9D",
+    "U+0A82"
+   ],
+   "names": [
+    "GUJARATI LETTER JHA",
+    "GUJARATI SIGN ANUSVARA"
+   ]
+  },
+  {
+   "label": "ઝઃ",
+   "group": "barakhadi",
+   "tier": 2,
+   "codepoints": [
+    "U+0A9D",
+    "U+0A83"
+   ],
+   "names": [
+    "GUJARATI LETTER JHA",
+    "GUJARATI SIGN VISARGA"
+   ]
+  },
+  {
+   "label": "ઞા",
+   "group": "barakhadi",
+   "tier": 2,
+   "codepoints": [
+    "U+0A9E",
+    "U+0ABE"
+   ],
+   "names": [
+    "GUJARATI LETTER NYA",
+    "GUJARATI VOWEL SIGN AA"
+   ]
+  },
+  {
+   "label": "ઞિ",
+   "group": "barakhadi",
+   "tier": 2,
+   "codepoints": [
+    "U+0A9E",
+    "U+0ABF"
+   ],
+   "names": [
+    "GUJARATI LETTER NYA",
+    "GUJARATI VOWEL SIGN I"
+   ]
+  },
+  {
+   "label": "ઞી",
+   "group": "barakhadi",
+   "tier": 2,
+   "codepoints": [
+    "U+0A9E",
+    "U+0AC0"
+   ],
+   "names": [
+    "GUJARATI LETTER NYA",
+    "GUJARATI VOWEL SIGN II"
+   ]
+  },
+  {
+   "label": "ઞુ",
+   "group": "barakhadi",
+   "tier": 2,
+   "codepoints": [
+    "U+0A9E",
+    "U+0AC1"
+   ],
+   "names": [
+    "GUJARATI LETTER NYA",
+    "GUJARATI VOWEL SIGN U"
+   ]
+  },
+  {
+   "label": "ઞૂ",
+   "group": "barakhadi",
+   "tier": 2,
+   "codepoints": [
+    "U+0A9E",
+    "U+0AC2"
+   ],
+   "names": [
+    "GUJARATI LETTER NYA",
+    "GUJARATI VOWEL SIGN UU"
+   ]
+  },
+  {
+   "label": "ઞે",
+   "group": "barakhadi",
+   "tier": 2,
+   "codepoints": [
+    "U+0A9E",
+    "U+0AC7"
+   ],
+   "names": [
+    "GUJARATI LETTER NYA",
+    "GUJARATI VOWEL SIGN E"
+   ]
+  },
+  {
+   "label": "ઞૈ",
+   "group": "barakhadi",
+   "tier": 2,
+   "codepoints": [
+    "U+0A9E",
+    "U+0AC8"
+   ],
+   "names": [
+    "GUJARATI LETTER NYA",
+    "GUJARATI VOWEL SIGN AI"
+   ]
+  },
+  {
+   "label": "ઞો",
+   "group": "barakhadi",
+   "tier": 2,
+   "codepoints": [
+    "U+0A9E",
+    "U+0ACB"
+   ],
+   "names": [
+    "GUJARATI LETTER NYA",
+    "GUJARATI VOWEL SIGN O"
+   ]
+  },
+  {
+   "label": "ઞૌ",
+   "group": "barakhadi",
+   "tier": 2,
+   "codepoints": [
+    "U+0A9E",
+    "U+0ACC"
+   ],
+   "names": [
+    "GUJARATI LETTER NYA",
+    "GUJARATI VOWEL SIGN AU"
+   ]
+  },
+  {
+   "label": "ઞં",
+   "group": "barakhadi",
+   "tier": 2,
+   "codepoints": [
+    "U+0A9E",
+    "U+0A82"
+   ],
+   "names": [
+    "GUJARATI LETTER NYA",
+    "GUJARATI SIGN ANUSVARA"
+   ]
+  },
+  {
+   "label": "ઞઃ",
+   "group": "barakhadi",
+   "tier": 2,
+   "codepoints": [
+    "U+0A9E",
+    "U+0A83"
+   ],
+   "names": [
+    "GUJARATI LETTER NYA",
+    "GUJARATI SIGN VISARGA"
+   ]
+  },
+  {
+   "label": "ટા",
+   "group": "barakhadi",
+   "tier": 2,
+   "codepoints": [
+    "U+0A9F",
+    "U+0ABE"
+   ],
+   "names": [
+    "GUJARATI LETTER TTA",
+    "GUJARATI VOWEL SIGN AA"
+   ]
+  },
+  {
+   "label": "ટિ",
+   "group": "barakhadi",
+   "tier": 2,
+   "codepoints": [
+    "U+0A9F",
+    "U+0ABF"
+   ],
+   "names": [
+    "GUJARATI LETTER TTA",
+    "GUJARATI VOWEL SIGN I"
+   ]
+  },
+  {
+   "label": "ટી",
+   "group": "barakhadi",
+   "tier": 2,
+   "codepoints": [
+    "U+0A9F",
+    "U+0AC0"
+   ],
+   "names": [
+    "GUJARATI LETTER TTA",
+    "GUJARATI VOWEL SIGN II"
+   ]
+  },
+  {
+   "label": "ટુ",
+   "group": "barakhadi",
+   "tier": 2,
+   "codepoints": [
+    "U+0A9F",
+    "U+0AC1"
+   ],
+   "names": [
+    "GUJARATI LETTER TTA",
+    "GUJARATI VOWEL SIGN U"
+   ]
+  },
+  {
+   "label": "ટૂ",
+   "group": "barakhadi",
+   "tier": 2,
+   "codepoints": [
+    "U+0A9F",
+    "U+0AC2"
+   ],
+   "names": [
+    "GUJARATI LETTER TTA",
+    "GUJARATI VOWEL SIGN UU"
+   ]
+  },
+  {
+   "label": "ટે",
+   "group": "barakhadi",
+   "tier": 2,
+   "codepoints": [
+    "U+0A9F",
+    "U+0AC7"
+   ],
+   "names": [
+    "GUJARATI LETTER TTA",
+    "GUJARATI VOWEL SIGN E"
+   ]
+  },
+  {
+   "label": "ટૈ",
+   "group": "barakhadi",
+   "tier": 2,
+   "codepoints": [
+    "U+0A9F",
+    "U+0AC8"
+   ],
+   "names": [
+    "GUJARATI LETTER TTA",
+    "GUJARATI VOWEL SIGN AI"
+   ]
+  },
+  {
+   "label": "ટો",
+   "group": "barakhadi",
+   "tier": 2,
+   "codepoints": [
+    "U+0A9F",
+    "U+0ACB"
+   ],
+   "names": [
+    "GUJARATI LETTER TTA",
+    "GUJARATI VOWEL SIGN O"
+   ]
+  },
+  {
+   "label": "ટૌ",
+   "group": "barakhadi",
+   "tier": 2,
+   "codepoints": [
+    "U+0A9F",
+    "U+0ACC"
+   ],
+   "names": [
+    "GUJARATI LETTER TTA",
+    "GUJARATI VOWEL SIGN AU"
+   ]
+  },
+  {
+   "label": "ટં",
+   "group": "barakhadi",
+   "tier": 2,
+   "codepoints": [
+    "U+0A9F",
+    "U+0A82"
+   ],
+   "names": [
+    "GUJARATI LETTER TTA",
+    "GUJARATI SIGN ANUSVARA"
+   ]
+  },
+  {
+   "label": "ટઃ",
+   "group": "barakhadi",
+   "tier": 2,
+   "codepoints": [
+    "U+0A9F",
+    "U+0A83"
+   ],
+   "names": [
+    "GUJARATI LETTER TTA",
+    "GUJARATI SIGN VISARGA"
+   ]
+  },
+  {
+   "label": "ઠા",
+   "group": "barakhadi",
+   "tier": 2,
+   "codepoints": [
+    "U+0AA0",
+    "U+0ABE"
+   ],
+   "names": [
+    "GUJARATI LETTER TTHA",
+    "GUJARATI VOWEL SIGN AA"
+   ]
+  },
+  {
+   "label": "ઠિ",
+   "group": "barakhadi",
+   "tier": 2,
+   "codepoints": [
+    "U+0AA0",
+    "U+0ABF"
+   ],
+   "names": [
+    "GUJARATI LETTER TTHA",
+    "GUJARATI VOWEL SIGN I"
+   ]
+  },
+  {
+   "label": "ઠી",
+   "group": "barakhadi",
+   "tier": 2,
+   "codepoints": [
+    "U+0AA0",
+    "U+0AC0"
+   ],
+   "names": [
+    "GUJARATI LETTER TTHA",
+    "GUJARATI VOWEL SIGN II"
+   ]
+  },
+  {
+   "label": "ઠુ",
+   "group": "barakhadi",
+   "tier": 2,
+   "codepoints": [
+    "U+0AA0",
+    "U+0AC1"
+   ],
+   "names": [
+    "GUJARATI LETTER TTHA",
+    "GUJARATI VOWEL SIGN U"
+   ]
+  },
+  {
+   "label": "ઠૂ",
+   "group": "barakhadi",
+   "tier": 2,
+   "codepoints": [
+    "U+0AA0",
+    "U+0AC2"
+   ],
+   "names": [
+    "GUJARATI LETTER TTHA",
+    "GUJARATI VOWEL SIGN UU"
+   ]
+  },
+  {
+   "label": "ઠે",
+   "group": "barakhadi",
+   "tier": 2,
+   "codepoints": [
+    "U+0AA0",
+    "U+0AC7"
+   ],
+   "names": [
+    "GUJARATI LETTER TTHA",
+    "GUJARATI VOWEL SIGN E"
+   ]
+  },
+  {
+   "label": "ઠૈ",
+   "group": "barakhadi",
+   "tier": 2,
+   "codepoints": [
+    "U+0AA0",
+    "U+0AC8"
+   ],
+   "names": [
+    "GUJARATI LETTER TTHA",
+    "GUJARATI VOWEL SIGN AI"
+   ]
+  },
+  {
+   "label": "ઠો",
+   "group": "barakhadi",
+   "tier": 2,
+   "codepoints": [
+    "U+0AA0",
+    "U+0ACB"
+   ],
+   "names": [
+    "GUJARATI LETTER TTHA",
+    "GUJARATI VOWEL SIGN O"
+   ]
+  },
+  {
+   "label": "ઠૌ",
+   "group": "barakhadi",
+   "tier": 2,
+   "codepoints": [
+    "U+0AA0",
+    "U+0ACC"
+   ],
+   "names": [
+    "GUJARATI LETTER TTHA",
+    "GUJARATI VOWEL SIGN AU"
+   ]
+  },
+  {
+   "label": "ઠં",
+   "group": "barakhadi",
+   "tier": 2,
+   "codepoints": [
+    "U+0AA0",
+    "U+0A82"
+   ],
+   "names": [
+    "GUJARATI LETTER TTHA",
+    "GUJARATI SIGN ANUSVARA"
+   ]
+  },
+  {
+   "label": "ઠઃ",
+   "group": "barakhadi",
+   "tier": 2,
+   "codepoints": [
+    "U+0AA0",
+    "U+0A83"
+   ],
+   "names": [
+    "GUJARATI LETTER TTHA",
+    "GUJARATI SIGN VISARGA"
+   ]
+  },
+  {
+   "label": "ડા",
+   "group": "barakhadi",
+   "tier": 2,
+   "codepoints": [
+    "U+0AA1",
+    "U+0ABE"
+   ],
+   "names": [
+    "GUJARATI LETTER DDA",
+    "GUJARATI VOWEL SIGN AA"
+   ]
+  },
+  {
+   "label": "ડિ",
+   "group": "barakhadi",
+   "tier": 2,
+   "codepoints": [
+    "U+0AA1",
+    "U+0ABF"
+   ],
+   "names": [
+    "GUJARATI LETTER DDA",
+    "GUJARATI VOWEL SIGN I"
+   ]
+  },
+  {
+   "label": "ડી",
+   "group": "barakhadi",
+   "tier": 2,
+   "codepoints": [
+    "U+0AA1",
+    "U+0AC0"
+   ],
+   "names": [
+    "GUJARATI LETTER DDA",
+    "GUJARATI VOWEL SIGN II"
+   ]
+  },
+  {
+   "label": "ડુ",
+   "group": "barakhadi",
+   "tier": 2,
+   "codepoints": [
+    "U+0AA1",
+    "U+0AC1"
+   ],
+   "names": [
+    "GUJARATI LETTER DDA",
+    "GUJARATI VOWEL SIGN U"
+   ]
+  },
+  {
+   "label": "ડૂ",
+   "group": "barakhadi",
+   "tier": 2,
+   "codepoints": [
+    "U+0AA1",
+    "U+0AC2"
+   ],
+   "names": [
+    "GUJARATI LETTER DDA",
+    "GUJARATI VOWEL SIGN UU"
+   ]
+  },
+  {
+   "label": "ડે",
+   "group": "barakhadi",
+   "tier": 2,
+   "codepoints": [
+    "U+0AA1",
+    "U+0AC7"
+   ],
+   "names": [
+    "GUJARATI LETTER DDA",
+    "GUJARATI VOWEL SIGN E"
+   ]
+  },
+  {
+   "label": "ડૈ",
+   "group": "barakhadi",
+   "tier": 2,
+   "codepoints": [
+    "U+0AA1",
+    "U+0AC8"
+   ],
+   "names": [
+    "GUJARATI LETTER DDA",
+    "GUJARATI VOWEL SIGN AI"
+   ]
+  },
+  {
+   "label": "ડો",
+   "group": "barakhadi",
+   "tier": 2,
+   "codepoints": [
+    "U+0AA1",
+    "U+0ACB"
+   ],
+   "names": [
+    "GUJARATI LETTER DDA",
+    "GUJARATI VOWEL SIGN O"
+   ]
+  },
+  {
+   "label": "ડૌ",
+   "group": "barakhadi",
+   "tier": 2,
+   "codepoints": [
+    "U+0AA1",
+    "U+0ACC"
+   ],
+   "names": [
+    "GUJARATI LETTER DDA",
+    "GUJARATI VOWEL SIGN AU"
+   ]
+  },
+  {
+   "label": "ડં",
+   "group": "barakhadi",
+   "tier": 2,
+   "codepoints": [
+    "U+0AA1",
+    "U+0A82"
+   ],
+   "names": [
+    "GUJARATI LETTER DDA",
+    "GUJARATI SIGN ANUSVARA"
+   ]
+  },
+  {
+   "label": "ડઃ",
+   "group": "barakhadi",
+   "tier": 2,
+   "codepoints": [
+    "U+0AA1",
+    "U+0A83"
+   ],
+   "names": [
+    "GUJARATI LETTER DDA",
+    "GUJARATI SIGN VISARGA"
+   ]
+  },
+  {
+   "label": "ઢા",
+   "group": "barakhadi",
+   "tier": 2,
+   "codepoints": [
+    "U+0AA2",
+    "U+0ABE"
+   ],
+   "names": [
+    "GUJARATI LETTER DDHA",
+    "GUJARATI VOWEL SIGN AA"
+   ]
+  },
+  {
+   "label": "ઢિ",
+   "group": "barakhadi",
+   "tier": 2,
+   "codepoints": [
+    "U+0AA2",
+    "U+0ABF"
+   ],
+   "names": [
+    "GUJARATI LETTER DDHA",
+    "GUJARATI VOWEL SIGN I"
+   ]
+  },
+  {
+   "label": "ઢી",
+   "group": "barakhadi",
+   "tier": 2,
+   "codepoints": [
+    "U+0AA2",
+    "U+0AC0"
+   ],
+   "names": [
+    "GUJARATI LETTER DDHA",
+    "GUJARATI VOWEL SIGN II"
+   ]
+  },
+  {
+   "label": "ઢુ",
+   "group": "barakhadi",
+   "tier": 2,
+   "codepoints": [
+    "U+0AA2",
+    "U+0AC1"
+   ],
+   "names": [
+    "GUJARATI LETTER DDHA",
+    "GUJARATI VOWEL SIGN U"
+   ]
+  },
+  {
+   "label": "ઢૂ",
+   "group": "barakhadi",
+   "tier": 2,
+   "codepoints": [
+    "U+0AA2",
+    "U+0AC2"
+   ],
+   "names": [
+    "GUJARATI LETTER DDHA",
+    "GUJARATI VOWEL SIGN UU"
+   ]
+  },
+  {
+   "label": "ઢે",
+   "group": "barakhadi",
+   "tier": 2,
+   "codepoints": [
+    "U+0AA2",
+    "U+0AC7"
+   ],
+   "names": [
+    "GUJARATI LETTER DDHA",
+    "GUJARATI VOWEL SIGN E"
+   ]
+  },
+  {
+   "label": "ઢૈ",
+   "group": "barakhadi",
+   "tier": 2,
+   "codepoints": [
+    "U+0AA2",
+    "U+0AC8"
+   ],
+   "names": [
+    "GUJARATI LETTER DDHA",
+    "GUJARATI VOWEL SIGN AI"
+   ]
+  },
+  {
+   "label": "ઢો",
+   "group": "barakhadi",
+   "tier": 2,
+   "codepoints": [
+    "U+0AA2",
+    "U+0ACB"
+   ],
+   "names": [
+    "GUJARATI LETTER DDHA",
+    "GUJARATI VOWEL SIGN O"
+   ]
+  },
+  {
+   "label": "ઢૌ",
+   "group": "barakhadi",
+   "tier": 2,
+   "codepoints": [
+    "U+0AA2",
+    "U+0ACC"
+   ],
+   "names": [
+    "GUJARATI LETTER DDHA",
+    "GUJARATI VOWEL SIGN AU"
+   ]
+  },
+  {
+   "label": "ઢં",
+   "group": "barakhadi",
+   "tier": 2,
+   "codepoints": [
+    "U+0AA2",
+    "U+0A82"
+   ],
+   "names": [
+    "GUJARATI LETTER DDHA",
+    "GUJARATI SIGN ANUSVARA"
+   ]
+  },
+  {
+   "label": "ઢઃ",
+   "group": "barakhadi",
+   "tier": 2,
+   "codepoints": [
+    "U+0AA2",
+    "U+0A83"
+   ],
+   "names": [
+    "GUJARATI LETTER DDHA",
+    "GUJARATI SIGN VISARGA"
+   ]
+  },
+  {
+   "label": "ણા",
+   "group": "barakhadi",
+   "tier": 2,
+   "codepoints": [
+    "U+0AA3",
+    "U+0ABE"
+   ],
+   "names": [
+    "GUJARATI LETTER NNA",
+    "GUJARATI VOWEL SIGN AA"
+   ]
+  },
+  {
+   "label": "ણિ",
+   "group": "barakhadi",
+   "tier": 2,
+   "codepoints": [
+    "U+0AA3",
+    "U+0ABF"
+   ],
+   "names": [
+    "GUJARATI LETTER NNA",
+    "GUJARATI VOWEL SIGN I"
+   ]
+  },
+  {
+   "label": "ણી",
+   "group": "barakhadi",
+   "tier": 2,
+   "codepoints": [
+    "U+0AA3",
+    "U+0AC0"
+   ],
+   "names": [
+    "GUJARATI LETTER NNA",
+    "GUJARATI VOWEL SIGN II"
+   ]
+  },
+  {
+   "label": "ણુ",
+   "group": "barakhadi",
+   "tier": 2,
+   "codepoints": [
+    "U+0AA3",
+    "U+0AC1"
+   ],
+   "names": [
+    "GUJARATI LETTER NNA",
+    "GUJARATI VOWEL SIGN U"
+   ]
+  },
+  {
+   "label": "ણૂ",
+   "group": "barakhadi",
+   "tier": 2,
+   "codepoints": [
+    "U+0AA3",
+    "U+0AC2"
+   ],
+   "names": [
+    "GUJARATI LETTER NNA",
+    "GUJARATI VOWEL SIGN UU"
+   ]
+  },
+  {
+   "label": "ણે",
+   "group": "barakhadi",
+   "tier": 2,
+   "codepoints": [
+    "U+0AA3",
+    "U+0AC7"
+   ],
+   "names": [
+    "GUJARATI LETTER NNA",
+    "GUJARATI VOWEL SIGN E"
+   ]
+  },
+  {
+   "label": "ણૈ",
+   "group": "barakhadi",
+   "tier": 2,
+   "codepoints": [
+    "U+0AA3",
+    "U+0AC8"
+   ],
+   "names": [
+    "GUJARATI LETTER NNA",
+    "GUJARATI VOWEL SIGN AI"
+   ]
+  },
+  {
+   "label": "ણો",
+   "group": "barakhadi",
+   "tier": 2,
+   "codepoints": [
+    "U+0AA3",
+    "U+0ACB"
+   ],
+   "names": [
+    "GUJARATI LETTER NNA",
+    "GUJARATI VOWEL SIGN O"
+   ]
+  },
+  {
+   "label": "ણૌ",
+   "group": "barakhadi",
+   "tier": 2,
+   "codepoints": [
+    "U+0AA3",
+    "U+0ACC"
+   ],
+   "names": [
+    "GUJARATI LETTER NNA",
+    "GUJARATI VOWEL SIGN AU"
+   ]
+  },
+  {
+   "label": "ણં",
+   "group": "barakhadi",
+   "tier": 2,
+   "codepoints": [
+    "U+0AA3",
+    "U+0A82"
+   ],
+   "names": [
+    "GUJARATI LETTER NNA",
+    "GUJARATI SIGN ANUSVARA"
+   ]
+  },
+  {
+   "label": "ણઃ",
+   "group": "barakhadi",
+   "tier": 2,
+   "codepoints": [
+    "U+0AA3",
+    "U+0A83"
+   ],
+   "names": [
+    "GUJARATI LETTER NNA",
+    "GUJARATI SIGN VISARGA"
+   ]
+  },
+  {
+   "label": "તા",
+   "group": "barakhadi",
+   "tier": 2,
+   "codepoints": [
+    "U+0AA4",
+    "U+0ABE"
+   ],
+   "names": [
+    "GUJARATI LETTER TA",
+    "GUJARATI VOWEL SIGN AA"
+   ]
+  },
+  {
+   "label": "તિ",
+   "group": "barakhadi",
+   "tier": 2,
+   "codepoints": [
+    "U+0AA4",
+    "U+0ABF"
+   ],
+   "names": [
+    "GUJARATI LETTER TA",
+    "GUJARATI VOWEL SIGN I"
+   ]
+  },
+  {
+   "label": "તી",
+   "group": "barakhadi",
+   "tier": 2,
+   "codepoints": [
+    "U+0AA4",
+    "U+0AC0"
+   ],
+   "names": [
+    "GUJARATI LETTER TA",
+    "GUJARATI VOWEL SIGN II"
+   ]
+  },
+  {
+   "label": "તુ",
+   "group": "barakhadi",
+   "tier": 2,
+   "codepoints": [
+    "U+0AA4",
+    "U+0AC1"
+   ],
+   "names": [
+    "GUJARATI LETTER TA",
+    "GUJARATI VOWEL SIGN U"
+   ]
+  },
+  {
+   "label": "તૂ",
+   "group": "barakhadi",
+   "tier": 2,
+   "codepoints": [
+    "U+0AA4",
+    "U+0AC2"
+   ],
+   "names": [
+    "GUJARATI LETTER TA",
+    "GUJARATI VOWEL SIGN UU"
+   ]
+  },
+  {
+   "label": "તે",
+   "group": "barakhadi",
+   "tier": 2,
+   "codepoints": [
+    "U+0AA4",
+    "U+0AC7"
+   ],
+   "names": [
+    "GUJARATI LETTER TA",
+    "GUJARATI VOWEL SIGN E"
+   ]
+  },
+  {
+   "label": "તૈ",
+   "group": "barakhadi",
+   "tier": 2,
+   "codepoints": [
+    "U+0AA4",
+    "U+0AC8"
+   ],
+   "names": [
+    "GUJARATI LETTER TA",
+    "GUJARATI VOWEL SIGN AI"
+   ]
+  },
+  {
+   "label": "તો",
+   "group": "barakhadi",
+   "tier": 2,
+   "codepoints": [
+    "U+0AA4",
+    "U+0ACB"
+   ],
+   "names": [
+    "GUJARATI LETTER TA",
+    "GUJARATI VOWEL SIGN O"
+   ]
+  },
+  {
+   "label": "તૌ",
+   "group": "barakhadi",
+   "tier": 2,
+   "codepoints": [
+    "U+0AA4",
+    "U+0ACC"
+   ],
+   "names": [
+    "GUJARATI LETTER TA",
+    "GUJARATI VOWEL SIGN AU"
+   ]
+  },
+  {
+   "label": "તં",
+   "group": "barakhadi",
+   "tier": 2,
+   "codepoints": [
+    "U+0AA4",
+    "U+0A82"
+   ],
+   "names": [
+    "GUJARATI LETTER TA",
+    "GUJARATI SIGN ANUSVARA"
+   ]
+  },
+  {
+   "label": "તઃ",
+   "group": "barakhadi",
+   "tier": 2,
+   "codepoints": [
+    "U+0AA4",
+    "U+0A83"
+   ],
+   "names": [
+    "GUJARATI LETTER TA",
+    "GUJARATI SIGN VISARGA"
+   ]
+  },
+  {
+   "label": "થા",
+   "group": "barakhadi",
+   "tier": 2,
+   "codepoints": [
+    "U+0AA5",
+    "U+0ABE"
+   ],
+   "names": [
+    "GUJARATI LETTER THA",
+    "GUJARATI VOWEL SIGN AA"
+   ]
+  },
+  {
+   "label": "થિ",
+   "group": "barakhadi",
+   "tier": 2,
+   "codepoints": [
+    "U+0AA5",
+    "U+0ABF"
+   ],
+   "names": [
+    "GUJARATI LETTER THA",
+    "GUJARATI VOWEL SIGN I"
+   ]
+  },
+  {
+   "label": "થી",
+   "group": "barakhadi",
+   "tier": 2,
+   "codepoints": [
+    "U+0AA5",
+    "U+0AC0"
+   ],
+   "names": [
+    "GUJARATI LETTER THA",
+    "GUJARATI VOWEL SIGN II"
+   ]
+  },
+  {
+   "label": "થુ",
+   "group": "barakhadi",
+   "tier": 2,
+   "codepoints": [
+    "U+0AA5",
+    "U+0AC1"
+   ],
+   "names": [
+    "GUJARATI LETTER THA",
+    "GUJARATI VOWEL SIGN U"
+   ]
+  },
+  {
+   "label": "થૂ",
+   "group": "barakhadi",
+   "tier": 2,
+   "codepoints": [
+    "U+0AA5",
+    "U+0AC2"
+   ],
+   "names": [
+    "GUJARATI LETTER THA",
+    "GUJARATI VOWEL SIGN UU"
+   ]
+  },
+  {
+   "label": "થે",
+   "group": "barakhadi",
+   "tier": 2,
+   "codepoints": [
+    "U+0AA5",
+    "U+0AC7"
+   ],
+   "names": [
+    "GUJARATI LETTER THA",
+    "GUJARATI VOWEL SIGN E"
+   ]
+  },
+  {
+   "label": "થૈ",
+   "group": "barakhadi",
+   "tier": 2,
+   "codepoints": [
+    "U+0AA5",
+    "U+0AC8"
+   ],
+   "names": [
+    "GUJARATI LETTER THA",
+    "GUJARATI VOWEL SIGN AI"
+   ]
+  },
+  {
+   "label": "થો",
+   "group": "barakhadi",
+   "tier": 2,
+   "codepoints": [
+    "U+0AA5",
+    "U+0ACB"
+   ],
+   "names": [
+    "GUJARATI LETTER THA",
+    "GUJARATI VOWEL SIGN O"
+   ]
+  },
+  {
+   "label": "થૌ",
+   "group": "barakhadi",
+   "tier": 2,
+   "codepoints": [
+    "U+0AA5",
+    "U+0ACC"
+   ],
+   "names": [
+    "GUJARATI LETTER THA",
+    "GUJARATI VOWEL SIGN AU"
+   ]
+  },
+  {
+   "label": "થં",
+   "group": "barakhadi",
+   "tier": 2,
+   "codepoints": [
+    "U+0AA5",
+    "U+0A82"
+   ],
+   "names": [
+    "GUJARATI LETTER THA",
+    "GUJARATI SIGN ANUSVARA"
+   ]
+  },
+  {
+   "label": "થઃ",
+   "group": "barakhadi",
+   "tier": 2,
+   "codepoints": [
+    "U+0AA5",
+    "U+0A83"
+   ],
+   "names": [
+    "GUJARATI LETTER THA",
+    "GUJARATI SIGN VISARGA"
+   ]
+  },
+  {
+   "label": "દા",
+   "group": "barakhadi",
+   "tier": 2,
+   "codepoints": [
+    "U+0AA6",
+    "U+0ABE"
+   ],
+   "names": [
+    "GUJARATI LETTER DA",
+    "GUJARATI VOWEL SIGN AA"
+   ]
+  },
+  {
+   "label": "દિ",
+   "group": "barakhadi",
+   "tier": 2,
+   "codepoints": [
+    "U+0AA6",
+    "U+0ABF"
+   ],
+   "names": [
+    "GUJARATI LETTER DA",
+    "GUJARATI VOWEL SIGN I"
+   ]
+  },
+  {
+   "label": "દી",
+   "group": "barakhadi",
+   "tier": 2,
+   "codepoints": [
+    "U+0AA6",
+    "U+0AC0"
+   ],
+   "names": [
+    "GUJARATI LETTER DA",
+    "GUJARATI VOWEL SIGN II"
+   ]
+  },
+  {
+   "label": "દુ",
+   "group": "barakhadi",
+   "tier": 2,
+   "codepoints": [
+    "U+0AA6",
+    "U+0AC1"
+   ],
+   "names": [
+    "GUJARATI LETTER DA",
+    "GUJARATI VOWEL SIGN U"
+   ]
+  },
+  {
+   "label": "દૂ",
+   "group": "barakhadi",
+   "tier": 2,
+   "codepoints": [
+    "U+0AA6",
+    "U+0AC2"
+   ],
+   "names": [
+    "GUJARATI LETTER DA",
+    "GUJARATI VOWEL SIGN UU"
+   ]
+  },
+  {
+   "label": "દે",
+   "group": "barakhadi",
+   "tier": 2,
+   "codepoints": [
+    "U+0AA6",
+    "U+0AC7"
+   ],
+   "names": [
+    "GUJARATI LETTER DA",
+    "GUJARATI VOWEL SIGN E"
+   ]
+  },
+  {
+   "label": "દૈ",
+   "group": "barakhadi",
+   "tier": 2,
+   "codepoints": [
+    "U+0AA6",
+    "U+0AC8"
+   ],
+   "names": [
+    "GUJARATI LETTER DA",
+    "GUJARATI VOWEL SIGN AI"
+   ]
+  },
+  {
+   "label": "દો",
+   "group": "barakhadi",
+   "tier": 2,
+   "codepoints": [
+    "U+0AA6",
+    "U+0ACB"
+   ],
+   "names": [
+    "GUJARATI LETTER DA",
+    "GUJARATI VOWEL SIGN O"
+   ]
+  },
+  {
+   "label": "દૌ",
+   "group": "barakhadi",
+   "tier": 2,
+   "codepoints": [
+    "U+0AA6",
+    "U+0ACC"
+   ],
+   "names": [
+    "GUJARATI LETTER DA",
+    "GUJARATI VOWEL SIGN AU"
+   ]
+  },
+  {
+   "label": "દં",
+   "group": "barakhadi",
+   "tier": 2,
+   "codepoints": [
+    "U+0AA6",
+    "U+0A82"
+   ],
+   "names": [
+    "GUJARATI LETTER DA",
+    "GUJARATI SIGN ANUSVARA"
+   ]
+  },
+  {
+   "label": "દઃ",
+   "group": "barakhadi",
+   "tier": 2,
+   "codepoints": [
+    "U+0AA6",
+    "U+0A83"
+   ],
+   "names": [
+    "GUJARATI LETTER DA",
+    "GUJARATI SIGN VISARGA"
+   ]
+  },
+  {
+   "label": "ધા",
+   "group": "barakhadi",
+   "tier": 2,
+   "codepoints": [
+    "U+0AA7",
+    "U+0ABE"
+   ],
+   "names": [
+    "GUJARATI LETTER DHA",
+    "GUJARATI VOWEL SIGN AA"
+   ]
+  },
+  {
+   "label": "ધિ",
+   "group": "barakhadi",
+   "tier": 2,
+   "codepoints": [
+    "U+0AA7",
+    "U+0ABF"
+   ],
+   "names": [
+    "GUJARATI LETTER DHA",
+    "GUJARATI VOWEL SIGN I"
+   ]
+  },
+  {
+   "label": "ધી",
+   "group": "barakhadi",
+   "tier": 2,
+   "codepoints": [
+    "U+0AA7",
+    "U+0AC0"
+   ],
+   "names": [
+    "GUJARATI LETTER DHA",
+    "GUJARATI VOWEL SIGN II"
+   ]
+  },
+  {
+   "label": "ધુ",
+   "group": "barakhadi",
+   "tier": 2,
+   "codepoints": [
+    "U+0AA7",
+    "U+0AC1"
+   ],
+   "names": [
+    "GUJARATI LETTER DHA",
+    "GUJARATI VOWEL SIGN U"
+   ]
+  },
+  {
+   "label": "ધૂ",
+   "group": "barakhadi",
+   "tier": 2,
+   "codepoints": [
+    "U+0AA7",
+    "U+0AC2"
+   ],
+   "names": [
+    "GUJARATI LETTER DHA",
+    "GUJARATI VOWEL SIGN UU"
+   ]
+  },
+  {
+   "label": "ધે",
+   "group": "barakhadi",
+   "tier": 2,
+   "codepoints": [
+    "U+0AA7",
+    "U+0AC7"
+   ],
+   "names": [
+    "GUJARATI LETTER DHA",
+    "GUJARATI VOWEL SIGN E"
+   ]
+  },
+  {
+   "label": "ધૈ",
+   "group": "barakhadi",
+   "tier": 2,
+   "codepoints": [
+    "U+0AA7",
+    "U+0AC8"
+   ],
+   "names": [
+    "GUJARATI LETTER DHA",
+    "GUJARATI VOWEL SIGN AI"
+   ]
+  },
+  {
+   "label": "ધો",
+   "group": "barakhadi",
+   "tier": 2,
+   "codepoints": [
+    "U+0AA7",
+    "U+0ACB"
+   ],
+   "names": [
+    "GUJARATI LETTER DHA",
+    "GUJARATI VOWEL SIGN O"
+   ]
+  },
+  {
+   "label": "ધૌ",
+   "group": "barakhadi",
+   "tier": 2,
+   "codepoints": [
+    "U+0AA7",
+    "U+0ACC"
+   ],
+   "names": [
+    "GUJARATI LETTER DHA",
+    "GUJARATI VOWEL SIGN AU"
+   ]
+  },
+  {
+   "label": "ધં",
+   "group": "barakhadi",
+   "tier": 2,
+   "codepoints": [
+    "U+0AA7",
+    "U+0A82"
+   ],
+   "names": [
+    "GUJARATI LETTER DHA",
+    "GUJARATI SIGN ANUSVARA"
+   ]
+  },
+  {
+   "label": "ધઃ",
+   "group": "barakhadi",
+   "tier": 2,
+   "codepoints": [
+    "U+0AA7",
+    "U+0A83"
+   ],
+   "names": [
+    "GUJARATI LETTER DHA",
+    "GUJARATI SIGN VISARGA"
+   ]
+  },
+  {
+   "label": "ના",
+   "group": "barakhadi",
+   "tier": 2,
+   "codepoints": [
+    "U+0AA8",
+    "U+0ABE"
+   ],
+   "names": [
+    "GUJARATI LETTER NA",
+    "GUJARATI VOWEL SIGN AA"
+   ]
+  },
+  {
+   "label": "નિ",
+   "group": "barakhadi",
+   "tier": 2,
+   "codepoints": [
+    "U+0AA8",
+    "U+0ABF"
+   ],
+   "names": [
+    "GUJARATI LETTER NA",
+    "GUJARATI VOWEL SIGN I"
+   ]
+  },
+  {
+   "label": "ની",
+   "group": "barakhadi",
+   "tier": 2,
+   "codepoints": [
+    "U+0AA8",
+    "U+0AC0"
+   ],
+   "names": [
+    "GUJARATI LETTER NA",
+    "GUJARATI VOWEL SIGN II"
+   ]
+  },
+  {
+   "label": "નુ",
+   "group": "barakhadi",
+   "tier": 2,
+   "codepoints": [
+    "U+0AA8",
+    "U+0AC1"
+   ],
+   "names": [
+    "GUJARATI LETTER NA",
+    "GUJARATI VOWEL SIGN U"
+   ]
+  },
+  {
+   "label": "નૂ",
+   "group": "barakhadi",
+   "tier": 2,
+   "codepoints": [
+    "U+0AA8",
+    "U+0AC2"
+   ],
+   "names": [
+    "GUJARATI LETTER NA",
+    "GUJARATI VOWEL SIGN UU"
+   ]
+  },
+  {
+   "label": "ને",
+   "group": "barakhadi",
+   "tier": 2,
+   "codepoints": [
+    "U+0AA8",
+    "U+0AC7"
+   ],
+   "names": [
+    "GUJARATI LETTER NA",
+    "GUJARATI VOWEL SIGN E"
+   ]
+  },
+  {
+   "label": "નૈ",
+   "group": "barakhadi",
+   "tier": 2,
+   "codepoints": [
+    "U+0AA8",
+    "U+0AC8"
+   ],
+   "names": [
+    "GUJARATI LETTER NA",
+    "GUJARATI VOWEL SIGN AI"
+   ]
+  },
+  {
+   "label": "નો",
+   "group": "barakhadi",
+   "tier": 2,
+   "codepoints": [
+    "U+0AA8",
+    "U+0ACB"
+   ],
+   "names": [
+    "GUJARATI LETTER NA",
+    "GUJARATI VOWEL SIGN O"
+   ]
+  },
+  {
+   "label": "નૌ",
+   "group": "barakhadi",
+   "tier": 2,
+   "codepoints": [
+    "U+0AA8",
+    "U+0ACC"
+   ],
+   "names": [
+    "GUJARATI LETTER NA",
+    "GUJARATI VOWEL SIGN AU"
+   ]
+  },
+  {
+   "label": "નં",
+   "group": "barakhadi",
+   "tier": 2,
+   "codepoints": [
+    "U+0AA8",
+    "U+0A82"
+   ],
+   "names": [
+    "GUJARATI LETTER NA",
+    "GUJARATI SIGN ANUSVARA"
+   ]
+  },
+  {
+   "label": "નઃ",
+   "group": "barakhadi",
+   "tier": 2,
+   "codepoints": [
+    "U+0AA8",
+    "U+0A83"
+   ],
+   "names": [
+    "GUJARATI LETTER NA",
+    "GUJARATI SIGN VISARGA"
+   ]
+  },
+  {
+   "label": "પા",
+   "group": "barakhadi",
+   "tier": 2,
+   "codepoints": [
+    "U+0AAA",
+    "U+0ABE"
+   ],
+   "names": [
+    "GUJARATI LETTER PA",
+    "GUJARATI VOWEL SIGN AA"
+   ]
+  },
+  {
+   "label": "પિ",
+   "group": "barakhadi",
+   "tier": 2,
+   "codepoints": [
+    "U+0AAA",
+    "U+0ABF"
+   ],
+   "names": [
+    "GUJARATI LETTER PA",
+    "GUJARATI VOWEL SIGN I"
+   ]
+  },
+  {
+   "label": "પી",
+   "group": "barakhadi",
+   "tier": 2,
+   "codepoints": [
+    "U+0AAA",
+    "U+0AC0"
+   ],
+   "names": [
+    "GUJARATI LETTER PA",
+    "GUJARATI VOWEL SIGN II"
+   ]
+  },
+  {
+   "label": "પુ",
+   "group": "barakhadi",
+   "tier": 2,
+   "codepoints": [
+    "U+0AAA",
+    "U+0AC1"
+   ],
+   "names": [
+    "GUJARATI LETTER PA",
+    "GUJARATI VOWEL SIGN U"
+   ]
+  },
+  {
+   "label": "પૂ",
+   "group": "barakhadi",
+   "tier": 2,
+   "codepoints": [
+    "U+0AAA",
+    "U+0AC2"
+   ],
+   "names": [
+    "GUJARATI LETTER PA",
+    "GUJARATI VOWEL SIGN UU"
+   ]
+  },
+  {
+   "label": "પે",
+   "group": "barakhadi",
+   "tier": 2,
+   "codepoints": [
+    "U+0AAA",
+    "U+0AC7"
+   ],
+   "names": [
+    "GUJARATI LETTER PA",
+    "GUJARATI VOWEL SIGN E"
+   ]
+  },
+  {
+   "label": "પૈ",
+   "group": "barakhadi",
+   "tier": 2,
+   "codepoints": [
+    "U+0AAA",
+    "U+0AC8"
+   ],
+   "names": [
+    "GUJARATI LETTER PA",
+    "GUJARATI VOWEL SIGN AI"
+   ]
+  },
+  {
+   "label": "પો",
+   "group": "barakhadi",
+   "tier": 2,
+   "codepoints": [
+    "U+0AAA",
+    "U+0ACB"
+   ],
+   "names": [
+    "GUJARATI LETTER PA",
+    "GUJARATI VOWEL SIGN O"
+   ]
+  },
+  {
+   "label": "પૌ",
+   "group": "barakhadi",
+   "tier": 2,
+   "codepoints": [
+    "U+0AAA",
+    "U+0ACC"
+   ],
+   "names": [
+    "GUJARATI LETTER PA",
+    "GUJARATI VOWEL SIGN AU"
+   ]
+  },
+  {
+   "label": "પં",
+   "group": "barakhadi",
+   "tier": 2,
+   "codepoints": [
+    "U+0AAA",
+    "U+0A82"
+   ],
+   "names": [
+    "GUJARATI LETTER PA",
+    "GUJARATI SIGN ANUSVARA"
+   ]
+  },
+  {
+   "label": "પઃ",
+   "group": "barakhadi",
+   "tier": 2,
+   "codepoints": [
+    "U+0AAA",
+    "U+0A83"
+   ],
+   "names": [
+    "GUJARATI LETTER PA",
+    "GUJARATI SIGN VISARGA"
+   ]
+  },
+  {
+   "label": "ફા",
+   "group": "barakhadi",
+   "tier": 2,
+   "codepoints": [
+    "U+0AAB",
+    "U+0ABE"
+   ],
+   "names": [
+    "GUJARATI LETTER PHA",
+    "GUJARATI VOWEL SIGN AA"
+   ]
+  },
+  {
+   "label": "ફિ",
+   "group": "barakhadi",
+   "tier": 2,
+   "codepoints": [
+    "U+0AAB",
+    "U+0ABF"
+   ],
+   "names": [
+    "GUJARATI LETTER PHA",
+    "GUJARATI VOWEL SIGN I"
+   ]
+  },
+  {
+   "label": "ફી",
+   "group": "barakhadi",
+   "tier": 2,
+   "codepoints": [
+    "U+0AAB",
+    "U+0AC0"
+   ],
+   "names": [
+    "GUJARATI LETTER PHA",
+    "GUJARATI VOWEL SIGN II"
+   ]
+  },
+  {
+   "label": "ફુ",
+   "group": "barakhadi",
+   "tier": 2,
+   "codepoints": [
+    "U+0AAB",
+    "U+0AC1"
+   ],
+   "names": [
+    "GUJARATI LETTER PHA",
+    "GUJARATI VOWEL SIGN U"
+   ]
+  },
+  {
+   "label": "ફૂ",
+   "group": "barakhadi",
+   "tier": 2,
+   "codepoints": [
+    "U+0AAB",
+    "U+0AC2"
+   ],
+   "names": [
+    "GUJARATI LETTER PHA",
+    "GUJARATI VOWEL SIGN UU"
+   ]
+  },
+  {
+   "label": "ફે",
+   "group": "barakhadi",
+   "tier": 2,
+   "codepoints": [
+    "U+0AAB",
+    "U+0AC7"
+   ],
+   "names": [
+    "GUJARATI LETTER PHA",
+    "GUJARATI VOWEL SIGN E"
+   ]
+  },
+  {
+   "label": "ફૈ",
+   "group": "barakhadi",
+   "tier": 2,
+   "codepoints": [
+    "U+0AAB",
+    "U+0AC8"
+   ],
+   "names": [
+    "GUJARATI LETTER PHA",
+    "GUJARATI VOWEL SIGN AI"
+   ]
+  },
+  {
+   "label": "ફો",
+   "group": "barakhadi",
+   "tier": 2,
+   "codepoints": [
+    "U+0AAB",
+    "U+0ACB"
+   ],
+   "names": [
+    "GUJARATI LETTER PHA",
+    "GUJARATI VOWEL SIGN O"
+   ]
+  },
+  {
+   "label": "ફૌ",
+   "group": "barakhadi",
+   "tier": 2,
+   "codepoints": [
+    "U+0AAB",
+    "U+0ACC"
+   ],
+   "names": [
+    "GUJARATI LETTER PHA",
+    "GUJARATI VOWEL SIGN AU"
+   ]
+  },
+  {
+   "label": "ફં",
+   "group": "barakhadi",
+   "tier": 2,
+   "codepoints": [
+    "U+0AAB",
+    "U+0A82"
+   ],
+   "names": [
+    "GUJARATI LETTER PHA",
+    "GUJARATI SIGN ANUSVARA"
+   ]
+  },
+  {
+   "label": "ફઃ",
+   "group": "barakhadi",
+   "tier": 2,
+   "codepoints": [
+    "U+0AAB",
+    "U+0A83"
+   ],
+   "names": [
+    "GUJARATI LETTER PHA",
+    "GUJARATI SIGN VISARGA"
+   ]
+  },
+  {
+   "label": "બા",
+   "group": "barakhadi",
+   "tier": 2,
+   "codepoints": [
+    "U+0AAC",
+    "U+0ABE"
+   ],
+   "names": [
+    "GUJARATI LETTER BA",
+    "GUJARATI VOWEL SIGN AA"
+   ]
+  },
+  {
+   "label": "બિ",
+   "group": "barakhadi",
+   "tier": 2,
+   "codepoints": [
+    "U+0AAC",
+    "U+0ABF"
+   ],
+   "names": [
+    "GUJARATI LETTER BA",
+    "GUJARATI VOWEL SIGN I"
+   ]
+  },
+  {
+   "label": "બી",
+   "group": "barakhadi",
+   "tier": 2,
+   "codepoints": [
+    "U+0AAC",
+    "U+0AC0"
+   ],
+   "names": [
+    "GUJARATI LETTER BA",
+    "GUJARATI VOWEL SIGN II"
+   ]
+  },
+  {
+   "label": "બુ",
+   "group": "barakhadi",
+   "tier": 2,
+   "codepoints": [
+    "U+0AAC",
+    "U+0AC1"
+   ],
+   "names": [
+    "GUJARATI LETTER BA",
+    "GUJARATI VOWEL SIGN U"
+   ]
+  },
+  {
+   "label": "બૂ",
+   "group": "barakhadi",
+   "tier": 2,
+   "codepoints": [
+    "U+0AAC",
+    "U+0AC2"
+   ],
+   "names": [
+    "GUJARATI LETTER BA",
+    "GUJARATI VOWEL SIGN UU"
+   ]
+  },
+  {
+   "label": "બે",
+   "group": "barakhadi",
+   "tier": 2,
+   "codepoints": [
+    "U+0AAC",
+    "U+0AC7"
+   ],
+   "names": [
+    "GUJARATI LETTER BA",
+    "GUJARATI VOWEL SIGN E"
+   ]
+  },
+  {
+   "label": "બૈ",
+   "group": "barakhadi",
+   "tier": 2,
+   "codepoints": [
+    "U+0AAC",
+    "U+0AC8"
+   ],
+   "names": [
+    "GUJARATI LETTER BA",
+    "GUJARATI VOWEL SIGN AI"
+   ]
+  },
+  {
+   "label": "બો",
+   "group": "barakhadi",
+   "tier": 2,
+   "codepoints": [
+    "U+0AAC",
+    "U+0ACB"
+   ],
+   "names": [
+    "GUJARATI LETTER BA",
+    "GUJARATI VOWEL SIGN O"
+   ]
+  },
+  {
+   "label": "બૌ",
+   "group": "barakhadi",
+   "tier": 2,
+   "codepoints": [
+    "U+0AAC",
+    "U+0ACC"
+   ],
+   "names": [
+    "GUJARATI LETTER BA",
+    "GUJARATI VOWEL SIGN AU"
+   ]
+  },
+  {
+   "label": "બં",
+   "group": "barakhadi",
+   "tier": 2,
+   "codepoints": [
+    "U+0AAC",
+    "U+0A82"
+   ],
+   "names": [
+    "GUJARATI LETTER BA",
+    "GUJARATI SIGN ANUSVARA"
+   ]
+  },
+  {
+   "label": "બઃ",
+   "group": "barakhadi",
+   "tier": 2,
+   "codepoints": [
+    "U+0AAC",
+    "U+0A83"
+   ],
+   "names": [
+    "GUJARATI LETTER BA",
+    "GUJARATI SIGN VISARGA"
+   ]
+  },
+  {
+   "label": "ભા",
+   "group": "barakhadi",
+   "tier": 2,
+   "codepoints": [
+    "U+0AAD",
+    "U+0ABE"
+   ],
+   "names": [
+    "GUJARATI LETTER BHA",
+    "GUJARATI VOWEL SIGN AA"
+   ]
+  },
+  {
+   "label": "ભિ",
+   "group": "barakhadi",
+   "tier": 2,
+   "codepoints": [
+    "U+0AAD",
+    "U+0ABF"
+   ],
+   "names": [
+    "GUJARATI LETTER BHA",
+    "GUJARATI VOWEL SIGN I"
+   ]
+  },
+  {
+   "label": "ભી",
+   "group": "barakhadi",
+   "tier": 2,
+   "codepoints": [
+    "U+0AAD",
+    "U+0AC0"
+   ],
+   "names": [
+    "GUJARATI LETTER BHA",
+    "GUJARATI VOWEL SIGN II"
+   ]
+  },
+  {
+   "label": "ભુ",
+   "group": "barakhadi",
+   "tier": 2,
+   "codepoints": [
+    "U+0AAD",
+    "U+0AC1"
+   ],
+   "names": [
+    "GUJARATI LETTER BHA",
+    "GUJARATI VOWEL SIGN U"
+   ]
+  },
+  {
+   "label": "ભૂ",
+   "group": "barakhadi",
+   "tier": 2,
+   "codepoints": [
+    "U+0AAD",
+    "U+0AC2"
+   ],
+   "names": [
+    "GUJARATI LETTER BHA",
+    "GUJARATI VOWEL SIGN UU"
+   ]
+  },
+  {
+   "label": "ભે",
+   "group": "barakhadi",
+   "tier": 2,
+   "codepoints": [
+    "U+0AAD",
+    "U+0AC7"
+   ],
+   "names": [
+    "GUJARATI LETTER BHA",
+    "GUJARATI VOWEL SIGN E"
+   ]
+  },
+  {
+   "label": "ભૈ",
+   "group": "barakhadi",
+   "tier": 2,
+   "codepoints": [
+    "U+0AAD",
+    "U+0AC8"
+   ],
+   "names": [
+    "GUJARATI LETTER BHA",
+    "GUJARATI VOWEL SIGN AI"
+   ]
+  },
+  {
+   "label": "ભો",
+   "group": "barakhadi",
+   "tier": 2,
+   "codepoints": [
+    "U+0AAD",
+    "U+0ACB"
+   ],
+   "names": [
+    "GUJARATI LETTER BHA",
+    "GUJARATI VOWEL SIGN O"
+   ]
+  },
+  {
+   "label": "ભૌ",
+   "group": "barakhadi",
+   "tier": 2,
+   "codepoints": [
+    "U+0AAD",
+    "U+0ACC"
+   ],
+   "names": [
+    "GUJARATI LETTER BHA",
+    "GUJARATI VOWEL SIGN AU"
+   ]
+  },
+  {
+   "label": "ભં",
+   "group": "barakhadi",
+   "tier": 2,
+   "codepoints": [
+    "U+0AAD",
+    "U+0A82"
+   ],
+   "names": [
+    "GUJARATI LETTER BHA",
+    "GUJARATI SIGN ANUSVARA"
+   ]
+  },
+  {
+   "label": "ભઃ",
+   "group": "barakhadi",
+   "tier": 2,
+   "codepoints": [
+    "U+0AAD",
+    "U+0A83"
+   ],
+   "names": [
+    "GUJARATI LETTER BHA",
+    "GUJARATI SIGN VISARGA"
+   ]
+  },
+  {
+   "label": "મા",
+   "group": "barakhadi",
+   "tier": 2,
+   "codepoints": [
+    "U+0AAE",
+    "U+0ABE"
+   ],
+   "names": [
+    "GUJARATI LETTER MA",
+    "GUJARATI VOWEL SIGN AA"
+   ]
+  },
+  {
+   "label": "મિ",
+   "group": "barakhadi",
+   "tier": 2,
+   "codepoints": [
+    "U+0AAE",
+    "U+0ABF"
+   ],
+   "names": [
+    "GUJARATI LETTER MA",
+    "GUJARATI VOWEL SIGN I"
+   ]
+  },
+  {
+   "label": "મી",
+   "group": "barakhadi",
+   "tier": 2,
+   "codepoints": [
+    "U+0AAE",
+    "U+0AC0"
+   ],
+   "names": [
+    "GUJARATI LETTER MA",
+    "GUJARATI VOWEL SIGN II"
+   ]
+  },
+  {
+   "label": "મુ",
+   "group": "barakhadi",
+   "tier": 2,
+   "codepoints": [
+    "U+0AAE",
+    "U+0AC1"
+   ],
+   "names": [
+    "GUJARATI LETTER MA",
+    "GUJARATI VOWEL SIGN U"
+   ]
+  },
+  {
+   "label": "મૂ",
+   "group": "barakhadi",
+   "tier": 2,
+   "codepoints": [
+    "U+0AAE",
+    "U+0AC2"
+   ],
+   "names": [
+    "GUJARATI LETTER MA",
+    "GUJARATI VOWEL SIGN UU"
+   ]
+  },
+  {
+   "label": "મે",
+   "group": "barakhadi",
+   "tier": 2,
+   "codepoints": [
+    "U+0AAE",
+    "U+0AC7"
+   ],
+   "names": [
+    "GUJARATI LETTER MA",
+    "GUJARATI VOWEL SIGN E"
+   ]
+  },
+  {
+   "label": "મૈ",
+   "group": "barakhadi",
+   "tier": 2,
+   "codepoints": [
+    "U+0AAE",
+    "U+0AC8"
+   ],
+   "names": [
+    "GUJARATI LETTER MA",
+    "GUJARATI VOWEL SIGN AI"
+   ]
+  },
+  {
+   "label": "મો",
+   "group": "barakhadi",
+   "tier": 2,
+   "codepoints": [
+    "U+0AAE",
+    "U+0ACB"
+   ],
+   "names": [
+    "GUJARATI LETTER MA",
+    "GUJARATI VOWEL SIGN O"
+   ]
+  },
+  {
+   "label": "મૌ",
+   "group": "barakhadi",
+   "tier": 2,
+   "codepoints": [
+    "U+0AAE",
+    "U+0ACC"
+   ],
+   "names": [
+    "GUJARATI LETTER MA",
+    "GUJARATI VOWEL SIGN AU"
+   ]
+  },
+  {
+   "label": "મં",
+   "group": "barakhadi",
+   "tier": 2,
+   "codepoints": [
+    "U+0AAE",
+    "U+0A82"
+   ],
+   "names": [
+    "GUJARATI LETTER MA",
+    "GUJARATI SIGN ANUSVARA"
+   ]
+  },
+  {
+   "label": "મઃ",
+   "group": "barakhadi",
+   "tier": 2,
+   "codepoints": [
+    "U+0AAE",
+    "U+0A83"
+   ],
+   "names": [
+    "GUJARATI LETTER MA",
+    "GUJARATI SIGN VISARGA"
+   ]
+  },
+  {
+   "label": "યા",
+   "group": "barakhadi",
+   "tier": 2,
+   "codepoints": [
+    "U+0AAF",
+    "U+0ABE"
+   ],
+   "names": [
+    "GUJARATI LETTER YA",
+    "GUJARATI VOWEL SIGN AA"
+   ]
+  },
+  {
+   "label": "યિ",
+   "group": "barakhadi",
+   "tier": 2,
+   "codepoints": [
+    "U+0AAF",
+    "U+0ABF"
+   ],
+   "names": [
+    "GUJARATI LETTER YA",
+    "GUJARATI VOWEL SIGN I"
+   ]
+  },
+  {
+   "label": "યી",
+   "group": "barakhadi",
+   "tier": 2,
+   "codepoints": [
+    "U+0AAF",
+    "U+0AC0"
+   ],
+   "names": [
+    "GUJARATI LETTER YA",
+    "GUJARATI VOWEL SIGN II"
+   ]
+  },
+  {
+   "label": "યુ",
+   "group": "barakhadi",
+   "tier": 2,
+   "codepoints": [
+    "U+0AAF",
+    "U+0AC1"
+   ],
+   "names": [
+    "GUJARATI LETTER YA",
+    "GUJARATI VOWEL SIGN U"
+   ]
+  },
+  {
+   "label": "યૂ",
+   "group": "barakhadi",
+   "tier": 2,
+   "codepoints": [
+    "U+0AAF",
+    "U+0AC2"
+   ],
+   "names": [
+    "GUJARATI LETTER YA",
+    "GUJARATI VOWEL SIGN UU"
+   ]
+  },
+  {
+   "label": "યે",
+   "group": "barakhadi",
+   "tier": 2,
+   "codepoints": [
+    "U+0AAF",
+    "U+0AC7"
+   ],
+   "names": [
+    "GUJARATI LETTER YA",
+    "GUJARATI VOWEL SIGN E"
+   ]
+  },
+  {
+   "label": "યૈ",
+   "group": "barakhadi",
+   "tier": 2,
+   "codepoints": [
+    "U+0AAF",
+    "U+0AC8"
+   ],
+   "names": [
+    "GUJARATI LETTER YA",
+    "GUJARATI VOWEL SIGN AI"
+   ]
+  },
+  {
+   "label": "યો",
+   "group": "barakhadi",
+   "tier": 2,
+   "codepoints": [
+    "U+0AAF",
+    "U+0ACB"
+   ],
+   "names": [
+    "GUJARATI LETTER YA",
+    "GUJARATI VOWEL SIGN O"
+   ]
+  },
+  {
+   "label": "યૌ",
+   "group": "barakhadi",
+   "tier": 2,
+   "codepoints": [
+    "U+0AAF",
+    "U+0ACC"
+   ],
+   "names": [
+    "GUJARATI LETTER YA",
+    "GUJARATI VOWEL SIGN AU"
+   ]
+  },
+  {
+   "label": "યં",
+   "group": "barakhadi",
+   "tier": 2,
+   "codepoints": [
+    "U+0AAF",
+    "U+0A82"
+   ],
+   "names": [
+    "GUJARATI LETTER YA",
+    "GUJARATI SIGN ANUSVARA"
+   ]
+  },
+  {
+   "label": "યઃ",
+   "group": "barakhadi",
+   "tier": 2,
+   "codepoints": [
+    "U+0AAF",
+    "U+0A83"
+   ],
+   "names": [
+    "GUJARATI LETTER YA",
+    "GUJARATI SIGN VISARGA"
+   ]
+  },
+  {
+   "label": "રા",
+   "group": "barakhadi",
+   "tier": 2,
+   "codepoints": [
+    "U+0AB0",
+    "U+0ABE"
+   ],
+   "names": [
+    "GUJARATI LETTER RA",
+    "GUJARATI VOWEL SIGN AA"
+   ]
+  },
+  {
+   "label": "રિ",
+   "group": "barakhadi",
+   "tier": 2,
+   "codepoints": [
+    "U+0AB0",
+    "U+0ABF"
+   ],
+   "names": [
+    "GUJARATI LETTER RA",
+    "GUJARATI VOWEL SIGN I"
+   ]
+  },
+  {
+   "label": "રી",
+   "group": "barakhadi",
+   "tier": 2,
+   "codepoints": [
+    "U+0AB0",
+    "U+0AC0"
+   ],
+   "names": [
+    "GUJARATI LETTER RA",
+    "GUJARATI VOWEL SIGN II"
+   ]
+  },
+  {
+   "label": "રુ",
+   "group": "barakhadi",
+   "tier": 2,
+   "codepoints": [
+    "U+0AB0",
+    "U+0AC1"
+   ],
+   "names": [
+    "GUJARATI LETTER RA",
+    "GUJARATI VOWEL SIGN U"
+   ]
+  },
+  {
+   "label": "રૂ",
+   "group": "barakhadi",
+   "tier": 2,
+   "codepoints": [
+    "U+0AB0",
+    "U+0AC2"
+   ],
+   "names": [
+    "GUJARATI LETTER RA",
+    "GUJARATI VOWEL SIGN UU"
+   ]
+  },
+  {
+   "label": "રે",
+   "group": "barakhadi",
+   "tier": 2,
+   "codepoints": [
+    "U+0AB0",
+    "U+0AC7"
+   ],
+   "names": [
+    "GUJARATI LETTER RA",
+    "GUJARATI VOWEL SIGN E"
+   ]
+  },
+  {
+   "label": "રૈ",
+   "group": "barakhadi",
+   "tier": 2,
+   "codepoints": [
+    "U+0AB0",
+    "U+0AC8"
+   ],
+   "names": [
+    "GUJARATI LETTER RA",
+    "GUJARATI VOWEL SIGN AI"
+   ]
+  },
+  {
+   "label": "રો",
+   "group": "barakhadi",
+   "tier": 2,
+   "codepoints": [
+    "U+0AB0",
+    "U+0ACB"
+   ],
+   "names": [
+    "GUJARATI LETTER RA",
+    "GUJARATI VOWEL SIGN O"
+   ]
+  },
+  {
+   "label": "રૌ",
+   "group": "barakhadi",
+   "tier": 2,
+   "codepoints": [
+    "U+0AB0",
+    "U+0ACC"
+   ],
+   "names": [
+    "GUJARATI LETTER RA",
+    "GUJARATI VOWEL SIGN AU"
+   ]
+  },
+  {
+   "label": "રં",
+   "group": "barakhadi",
+   "tier": 2,
+   "codepoints": [
+    "U+0AB0",
+    "U+0A82"
+   ],
+   "names": [
+    "GUJARATI LETTER RA",
+    "GUJARATI SIGN ANUSVARA"
+   ]
+  },
+  {
+   "label": "રઃ",
+   "group": "barakhadi",
+   "tier": 2,
+   "codepoints": [
+    "U+0AB0",
+    "U+0A83"
+   ],
+   "names": [
+    "GUJARATI LETTER RA",
+    "GUJARATI SIGN VISARGA"
+   ]
+  },
+  {
+   "label": "લા",
+   "group": "barakhadi",
+   "tier": 2,
+   "codepoints": [
+    "U+0AB2",
+    "U+0ABE"
+   ],
+   "names": [
+    "GUJARATI LETTER LA",
+    "GUJARATI VOWEL SIGN AA"
+   ]
+  },
+  {
+   "label": "લિ",
+   "group": "barakhadi",
+   "tier": 2,
+   "codepoints": [
+    "U+0AB2",
+    "U+0ABF"
+   ],
+   "names": [
+    "GUJARATI LETTER LA",
+    "GUJARATI VOWEL SIGN I"
+   ]
+  },
+  {
+   "label": "લી",
+   "group": "barakhadi",
+   "tier": 2,
+   "codepoints": [
+    "U+0AB2",
+    "U+0AC0"
+   ],
+   "names": [
+    "GUJARATI LETTER LA",
+    "GUJARATI VOWEL SIGN II"
+   ]
+  },
+  {
+   "label": "લુ",
+   "group": "barakhadi",
+   "tier": 2,
+   "codepoints": [
+    "U+0AB2",
+    "U+0AC1"
+   ],
+   "names": [
+    "GUJARATI LETTER LA",
+    "GUJARATI VOWEL SIGN U"
+   ]
+  },
+  {
+   "label": "લૂ",
+   "group": "barakhadi",
+   "tier": 2,
+   "codepoints": [
+    "U+0AB2",
+    "U+0AC2"
+   ],
+   "names": [
+    "GUJARATI LETTER LA",
+    "GUJARATI VOWEL SIGN UU"
+   ]
+  },
+  {
+   "label": "લે",
+   "group": "barakhadi",
+   "tier": 2,
+   "codepoints": [
+    "U+0AB2",
+    "U+0AC7"
+   ],
+   "names": [
+    "GUJARATI LETTER LA",
+    "GUJARATI VOWEL SIGN E"
+   ]
+  },
+  {
+   "label": "લૈ",
+   "group": "barakhadi",
+   "tier": 2,
+   "codepoints": [
+    "U+0AB2",
+    "U+0AC8"
+   ],
+   "names": [
+    "GUJARATI LETTER LA",
+    "GUJARATI VOWEL SIGN AI"
+   ]
+  },
+  {
+   "label": "લો",
+   "group": "barakhadi",
+   "tier": 2,
+   "codepoints": [
+    "U+0AB2",
+    "U+0ACB"
+   ],
+   "names": [
+    "GUJARATI LETTER LA",
+    "GUJARATI VOWEL SIGN O"
+   ]
+  },
+  {
+   "label": "લૌ",
+   "group": "barakhadi",
+   "tier": 2,
+   "codepoints": [
+    "U+0AB2",
+    "U+0ACC"
+   ],
+   "names": [
+    "GUJARATI LETTER LA",
+    "GUJARATI VOWEL SIGN AU"
+   ]
+  },
+  {
+   "label": "લં",
+   "group": "barakhadi",
+   "tier": 2,
+   "codepoints": [
+    "U+0AB2",
+    "U+0A82"
+   ],
+   "names": [
+    "GUJARATI LETTER LA",
+    "GUJARATI SIGN ANUSVARA"
+   ]
+  },
+  {
+   "label": "લઃ",
+   "group": "barakhadi",
+   "tier": 2,
+   "codepoints": [
+    "U+0AB2",
+    "U+0A83"
+   ],
+   "names": [
+    "GUJARATI LETTER LA",
+    "GUJARATI SIGN VISARGA"
+   ]
+  },
+  {
+   "label": "વા",
+   "group": "barakhadi",
+   "tier": 2,
+   "codepoints": [
+    "U+0AB5",
+    "U+0ABE"
+   ],
+   "names": [
+    "GUJARATI LETTER VA",
+    "GUJARATI VOWEL SIGN AA"
+   ]
+  },
+  {
+   "label": "વિ",
+   "group": "barakhadi",
+   "tier": 2,
+   "codepoints": [
+    "U+0AB5",
+    "U+0ABF"
+   ],
+   "names": [
+    "GUJARATI LETTER VA",
+    "GUJARATI VOWEL SIGN I"
+   ]
+  },
+  {
+   "label": "વી",
+   "group": "barakhadi",
+   "tier": 2,
+   "codepoints": [
+    "U+0AB5",
+    "U+0AC0"
+   ],
+   "names": [
+    "GUJARATI LETTER VA",
+    "GUJARATI VOWEL SIGN II"
+   ]
+  },
+  {
+   "label": "વુ",
+   "group": "barakhadi",
+   "tier": 2,
+   "codepoints": [
+    "U+0AB5",
+    "U+0AC1"
+   ],
+   "names": [
+    "GUJARATI LETTER VA",
+    "GUJARATI VOWEL SIGN U"
+   ]
+  },
+  {
+   "label": "વૂ",
+   "group": "barakhadi",
+   "tier": 2,
+   "codepoints": [
+    "U+0AB5",
+    "U+0AC2"
+   ],
+   "names": [
+    "GUJARATI LETTER VA",
+    "GUJARATI VOWEL SIGN UU"
+   ]
+  },
+  {
+   "label": "વે",
+   "group": "barakhadi",
+   "tier": 2,
+   "codepoints": [
+    "U+0AB5",
+    "U+0AC7"
+   ],
+   "names": [
+    "GUJARATI LETTER VA",
+    "GUJARATI VOWEL SIGN E"
+   ]
+  },
+  {
+   "label": "વૈ",
+   "group": "barakhadi",
+   "tier": 2,
+   "codepoints": [
+    "U+0AB5",
+    "U+0AC8"
+   ],
+   "names": [
+    "GUJARATI LETTER VA",
+    "GUJARATI VOWEL SIGN AI"
+   ]
+  },
+  {
+   "label": "વો",
+   "group": "barakhadi",
+   "tier": 2,
+   "codepoints": [
+    "U+0AB5",
+    "U+0ACB"
+   ],
+   "names": [
+    "GUJARATI LETTER VA",
+    "GUJARATI VOWEL SIGN O"
+   ]
+  },
+  {
+   "label": "વૌ",
+   "group": "barakhadi",
+   "tier": 2,
+   "codepoints": [
+    "U+0AB5",
+    "U+0ACC"
+   ],
+   "names": [
+    "GUJARATI LETTER VA",
+    "GUJARATI VOWEL SIGN AU"
+   ]
+  },
+  {
+   "label": "વં",
+   "group": "barakhadi",
+   "tier": 2,
+   "codepoints": [
+    "U+0AB5",
+    "U+0A82"
+   ],
+   "names": [
+    "GUJARATI LETTER VA",
+    "GUJARATI SIGN ANUSVARA"
+   ]
+  },
+  {
+   "label": "વઃ",
+   "group": "barakhadi",
+   "tier": 2,
+   "codepoints": [
+    "U+0AB5",
+    "U+0A83"
+   ],
+   "names": [
+    "GUJARATI LETTER VA",
+    "GUJARATI SIGN VISARGA"
+   ]
+  },
+  {
+   "label": "શા",
+   "group": "barakhadi",
+   "tier": 2,
+   "codepoints": [
+    "U+0AB6",
+    "U+0ABE"
+   ],
+   "names": [
+    "GUJARATI LETTER SHA",
+    "GUJARATI VOWEL SIGN AA"
+   ]
+  },
+  {
+   "label": "શિ",
+   "group": "barakhadi",
+   "tier": 2,
+   "codepoints": [
+    "U+0AB6",
+    "U+0ABF"
+   ],
+   "names": [
+    "GUJARATI LETTER SHA",
+    "GUJARATI VOWEL SIGN I"
+   ]
+  },
+  {
+   "label": "શી",
+   "group": "barakhadi",
+   "tier": 2,
+   "codepoints": [
+    "U+0AB6",
+    "U+0AC0"
+   ],
+   "names": [
+    "GUJARATI LETTER SHA",
+    "GUJARATI VOWEL SIGN II"
+   ]
+  },
+  {
+   "label": "શુ",
+   "group": "barakhadi",
+   "tier": 2,
+   "codepoints": [
+    "U+0AB6",
+    "U+0AC1"
+   ],
+   "names": [
+    "GUJARATI LETTER SHA",
+    "GUJARATI VOWEL SIGN U"
+   ]
+  },
+  {
+   "label": "શૂ",
+   "group": "barakhadi",
+   "tier": 2,
+   "codepoints": [
+    "U+0AB6",
+    "U+0AC2"
+   ],
+   "names": [
+    "GUJARATI LETTER SHA",
+    "GUJARATI VOWEL SIGN UU"
+   ]
+  },
+  {
+   "label": "શે",
+   "group": "barakhadi",
+   "tier": 2,
+   "codepoints": [
+    "U+0AB6",
+    "U+0AC7"
+   ],
+   "names": [
+    "GUJARATI LETTER SHA",
+    "GUJARATI VOWEL SIGN E"
+   ]
+  },
+  {
+   "label": "શૈ",
+   "group": "barakhadi",
+   "tier": 2,
+   "codepoints": [
+    "U+0AB6",
+    "U+0AC8"
+   ],
+   "names": [
+    "GUJARATI LETTER SHA",
+    "GUJARATI VOWEL SIGN AI"
+   ]
+  },
+  {
+   "label": "શો",
+   "group": "barakhadi",
+   "tier": 2,
+   "codepoints": [
+    "U+0AB6",
+    "U+0ACB"
+   ],
+   "names": [
+    "GUJARATI LETTER SHA",
+    "GUJARATI VOWEL SIGN O"
+   ]
+  },
+  {
+   "label": "શૌ",
+   "group": "barakhadi",
+   "tier": 2,
+   "codepoints": [
+    "U+0AB6",
+    "U+0ACC"
+   ],
+   "names": [
+    "GUJARATI LETTER SHA",
+    "GUJARATI VOWEL SIGN AU"
+   ]
+  },
+  {
+   "label": "શં",
+   "group": "barakhadi",
+   "tier": 2,
+   "codepoints": [
+    "U+0AB6",
+    "U+0A82"
+   ],
+   "names": [
+    "GUJARATI LETTER SHA",
+    "GUJARATI SIGN ANUSVARA"
+   ]
+  },
+  {
+   "label": "શઃ",
+   "group": "barakhadi",
+   "tier": 2,
+   "codepoints": [
+    "U+0AB6",
+    "U+0A83"
+   ],
+   "names": [
+    "GUJARATI LETTER SHA",
+    "GUJARATI SIGN VISARGA"
+   ]
+  },
+  {
+   "label": "ષા",
+   "group": "barakhadi",
+   "tier": 2,
+   "codepoints": [
+    "U+0AB7",
+    "U+0ABE"
+   ],
+   "names": [
+    "GUJARATI LETTER SSA",
+    "GUJARATI VOWEL SIGN AA"
+   ]
+  },
+  {
+   "label": "ષિ",
+   "group": "barakhadi",
+   "tier": 2,
+   "codepoints": [
+    "U+0AB7",
+    "U+0ABF"
+   ],
+   "names": [
+    "GUJARATI LETTER SSA",
+    "GUJARATI VOWEL SIGN I"
+   ]
+  },
+  {
+   "label": "ષી",
+   "group": "barakhadi",
+   "tier": 2,
+   "codepoints": [
+    "U+0AB7",
+    "U+0AC0"
+   ],
+   "names": [
+    "GUJARATI LETTER SSA",
+    "GUJARATI VOWEL SIGN II"
+   ]
+  },
+  {
+   "label": "ષુ",
+   "group": "barakhadi",
+   "tier": 2,
+   "codepoints": [
+    "U+0AB7",
+    "U+0AC1"
+   ],
+   "names": [
+    "GUJARATI LETTER SSA",
+    "GUJARATI VOWEL SIGN U"
+   ]
+  },
+  {
+   "label": "ષૂ",
+   "group": "barakhadi",
+   "tier": 2,
+   "codepoints": [
+    "U+0AB7",
+    "U+0AC2"
+   ],
+   "names": [
+    "GUJARATI LETTER SSA",
+    "GUJARATI VOWEL SIGN UU"
+   ]
+  },
+  {
+   "label": "ષે",
+   "group": "barakhadi",
+   "tier": 2,
+   "codepoints": [
+    "U+0AB7",
+    "U+0AC7"
+   ],
+   "names": [
+    "GUJARATI LETTER SSA",
+    "GUJARATI VOWEL SIGN E"
+   ]
+  },
+  {
+   "label": "ષૈ",
+   "group": "barakhadi",
+   "tier": 2,
+   "codepoints": [
+    "U+0AB7",
+    "U+0AC8"
+   ],
+   "names": [
+    "GUJARATI LETTER SSA",
+    "GUJARATI VOWEL SIGN AI"
+   ]
+  },
+  {
+   "label": "ષો",
+   "group": "barakhadi",
+   "tier": 2,
+   "codepoints": [
+    "U+0AB7",
+    "U+0ACB"
+   ],
+   "names": [
+    "GUJARATI LETTER SSA",
+    "GUJARATI VOWEL SIGN O"
+   ]
+  },
+  {
+   "label": "ષૌ",
+   "group": "barakhadi",
+   "tier": 2,
+   "codepoints": [
+    "U+0AB7",
+    "U+0ACC"
+   ],
+   "names": [
+    "GUJARATI LETTER SSA",
+    "GUJARATI VOWEL SIGN AU"
+   ]
+  },
+  {
+   "label": "ષં",
+   "group": "barakhadi",
+   "tier": 2,
+   "codepoints": [
+    "U+0AB7",
+    "U+0A82"
+   ],
+   "names": [
+    "GUJARATI LETTER SSA",
+    "GUJARATI SIGN ANUSVARA"
+   ]
+  },
+  {
+   "label": "ષઃ",
+   "group": "barakhadi",
+   "tier": 2,
+   "codepoints": [
+    "U+0AB7",
+    "U+0A83"
+   ],
+   "names": [
+    "GUJARATI LETTER SSA",
+    "GUJARATI SIGN VISARGA"
+   ]
+  },
+  {
+   "label": "સા",
+   "group": "barakhadi",
+   "tier": 2,
+   "codepoints": [
+    "U+0AB8",
+    "U+0ABE"
+   ],
+   "names": [
+    "GUJARATI LETTER SA",
+    "GUJARATI VOWEL SIGN AA"
+   ]
+  },
+  {
+   "label": "સિ",
+   "group": "barakhadi",
+   "tier": 2,
+   "codepoints": [
+    "U+0AB8",
+    "U+0ABF"
+   ],
+   "names": [
+    "GUJARATI LETTER SA",
+    "GUJARATI VOWEL SIGN I"
+   ]
+  },
+  {
+   "label": "સી",
+   "group": "barakhadi",
+   "tier": 2,
+   "codepoints": [
+    "U+0AB8",
+    "U+0AC0"
+   ],
+   "names": [
+    "GUJARATI LETTER SA",
+    "GUJARATI VOWEL SIGN II"
+   ]
+  },
+  {
+   "label": "સુ",
+   "group": "barakhadi",
+   "tier": 2,
+   "codepoints": [
+    "U+0AB8",
+    "U+0AC1"
+   ],
+   "names": [
+    "GUJARATI LETTER SA",
+    "GUJARATI VOWEL SIGN U"
+   ]
+  },
+  {
+   "label": "સૂ",
+   "group": "barakhadi",
+   "tier": 2,
+   "codepoints": [
+    "U+0AB8",
+    "U+0AC2"
+   ],
+   "names": [
+    "GUJARATI LETTER SA",
+    "GUJARATI VOWEL SIGN UU"
+   ]
+  },
+  {
+   "label": "સે",
+   "group": "barakhadi",
+   "tier": 2,
+   "codepoints": [
+    "U+0AB8",
+    "U+0AC7"
+   ],
+   "names": [
+    "GUJARATI LETTER SA",
+    "GUJARATI VOWEL SIGN E"
+   ]
+  },
+  {
+   "label": "સૈ",
+   "group": "barakhadi",
+   "tier": 2,
+   "codepoints": [
+    "U+0AB8",
+    "U+0AC8"
+   ],
+   "names": [
+    "GUJARATI LETTER SA",
+    "GUJARATI VOWEL SIGN AI"
+   ]
+  },
+  {
+   "label": "સો",
+   "group": "barakhadi",
+   "tier": 2,
+   "codepoints": [
+    "U+0AB8",
+    "U+0ACB"
+   ],
+   "names": [
+    "GUJARATI LETTER SA",
+    "GUJARATI VOWEL SIGN O"
+   ]
+  },
+  {
+   "label": "સૌ",
+   "group": "barakhadi",
+   "tier": 2,
+   "codepoints": [
+    "U+0AB8",
+    "U+0ACC"
+   ],
+   "names": [
+    "GUJARATI LETTER SA",
+    "GUJARATI VOWEL SIGN AU"
+   ]
+  },
+  {
+   "label": "સં",
+   "group": "barakhadi",
+   "tier": 2,
+   "codepoints": [
+    "U+0AB8",
+    "U+0A82"
+   ],
+   "names": [
+    "GUJARATI LETTER SA",
+    "GUJARATI SIGN ANUSVARA"
+   ]
+  },
+  {
+   "label": "સઃ",
+   "group": "barakhadi",
+   "tier": 2,
+   "codepoints": [
+    "U+0AB8",
+    "U+0A83"
+   ],
+   "names": [
+    "GUJARATI LETTER SA",
+    "GUJARATI SIGN VISARGA"
+   ]
+  },
+  {
+   "label": "હા",
+   "group": "barakhadi",
+   "tier": 2,
+   "codepoints": [
+    "U+0AB9",
+    "U+0ABE"
+   ],
+   "names": [
+    "GUJARATI LETTER HA",
+    "GUJARATI VOWEL SIGN AA"
+   ]
+  },
+  {
+   "label": "હિ",
+   "group": "barakhadi",
+   "tier": 2,
+   "codepoints": [
+    "U+0AB9",
+    "U+0ABF"
+   ],
+   "names": [
+    "GUJARATI LETTER HA",
+    "GUJARATI VOWEL SIGN I"
+   ]
+  },
+  {
+   "label": "હી",
+   "group": "barakhadi",
+   "tier": 2,
+   "codepoints": [
+    "U+0AB9",
+    "U+0AC0"
+   ],
+   "names": [
+    "GUJARATI LETTER HA",
+    "GUJARATI VOWEL SIGN II"
+   ]
+  },
+  {
+   "label": "હુ",
+   "group": "barakhadi",
+   "tier": 2,
+   "codepoints": [
+    "U+0AB9",
+    "U+0AC1"
+   ],
+   "names": [
+    "GUJARATI LETTER HA",
+    "GUJARATI VOWEL SIGN U"
+   ]
+  },
+  {
+   "label": "હૂ",
+   "group": "barakhadi",
+   "tier": 2,
+   "codepoints": [
+    "U+0AB9",
+    "U+0AC2"
+   ],
+   "names": [
+    "GUJARATI LETTER HA",
+    "GUJARATI VOWEL SIGN UU"
+   ]
+  },
+  {
+   "label": "હે",
+   "group": "barakhadi",
+   "tier": 2,
+   "codepoints": [
+    "U+0AB9",
+    "U+0AC7"
+   ],
+   "names": [
+    "GUJARATI LETTER HA",
+    "GUJARATI VOWEL SIGN E"
+   ]
+  },
+  {
+   "label": "હૈ",
+   "group": "barakhadi",
+   "tier": 2,
+   "codepoints": [
+    "U+0AB9",
+    "U+0AC8"
+   ],
+   "names": [
+    "GUJARATI LETTER HA",
+    "GUJARATI VOWEL SIGN AI"
+   ]
+  },
+  {
+   "label": "હો",
+   "group": "barakhadi",
+   "tier": 2,
+   "codepoints": [
+    "U+0AB9",
+    "U+0ACB"
+   ],
+   "names": [
+    "GUJARATI LETTER HA",
+    "GUJARATI VOWEL SIGN O"
+   ]
+  },
+  {
+   "label": "હૌ",
+   "group": "barakhadi",
+   "tier": 2,
+   "codepoints": [
+    "U+0AB9",
+    "U+0ACC"
+   ],
+   "names": [
+    "GUJARATI LETTER HA",
+    "GUJARATI VOWEL SIGN AU"
+   ]
+  },
+  {
+   "label": "હં",
+   "group": "barakhadi",
+   "tier": 2,
+   "codepoints": [
+    "U+0AB9",
+    "U+0A82"
+   ],
+   "names": [
+    "GUJARATI LETTER HA",
+    "GUJARATI SIGN ANUSVARA"
+   ]
+  },
+  {
+   "label": "હઃ",
+   "group": "barakhadi",
+   "tier": 2,
+   "codepoints": [
+    "U+0AB9",
+    "U+0A83"
+   ],
+   "names": [
+    "GUJARATI LETTER HA",
+    "GUJARATI SIGN VISARGA"
+   ]
+  },
+  {
+   "label": "ળા",
+   "group": "barakhadi",
+   "tier": 2,
+   "codepoints": [
+    "U+0AB3",
+    "U+0ABE"
+   ],
+   "names": [
+    "GUJARATI LETTER LLA",
+    "GUJARATI VOWEL SIGN AA"
+   ]
+  },
+  {
+   "label": "ળિ",
+   "group": "barakhadi",
+   "tier": 2,
+   "codepoints": [
+    "U+0AB3",
+    "U+0ABF"
+   ],
+   "names": [
+    "GUJARATI LETTER LLA",
+    "GUJARATI VOWEL SIGN I"
+   ]
+  },
+  {
+   "label": "ળી",
+   "group": "barakhadi",
+   "tier": 2,
+   "codepoints": [
+    "U+0AB3",
+    "U+0AC0"
+   ],
+   "names": [
+    "GUJARATI LETTER LLA",
+    "GUJARATI VOWEL SIGN II"
+   ]
+  },
+  {
+   "label": "ળુ",
+   "group": "barakhadi",
+   "tier": 2,
+   "codepoints": [
+    "U+0AB3",
+    "U+0AC1"
+   ],
+   "names": [
+    "GUJARATI LETTER LLA",
+    "GUJARATI VOWEL SIGN U"
+   ]
+  },
+  {
+   "label": "ળૂ",
+   "group": "barakhadi",
+   "tier": 2,
+   "codepoints": [
+    "U+0AB3",
+    "U+0AC2"
+   ],
+   "names": [
+    "GUJARATI LETTER LLA",
+    "GUJARATI VOWEL SIGN UU"
+   ]
+  },
+  {
+   "label": "ળે",
+   "group": "barakhadi",
+   "tier": 2,
+   "codepoints": [
+    "U+0AB3",
+    "U+0AC7"
+   ],
+   "names": [
+    "GUJARATI LETTER LLA",
+    "GUJARATI VOWEL SIGN E"
+   ]
+  },
+  {
+   "label": "ળૈ",
+   "group": "barakhadi",
+   "tier": 2,
+   "codepoints": [
+    "U+0AB3",
+    "U+0AC8"
+   ],
+   "names": [
+    "GUJARATI LETTER LLA",
+    "GUJARATI VOWEL SIGN AI"
+   ]
+  },
+  {
+   "label": "ળો",
+   "group": "barakhadi",
+   "tier": 2,
+   "codepoints": [
+    "U+0AB3",
+    "U+0ACB"
+   ],
+   "names": [
+    "GUJARATI LETTER LLA",
+    "GUJARATI VOWEL SIGN O"
+   ]
+  },
+  {
+   "label": "ળૌ",
+   "group": "barakhadi",
+   "tier": 2,
+   "codepoints": [
+    "U+0AB3",
+    "U+0ACC"
+   ],
+   "names": [
+    "GUJARATI LETTER LLA",
+    "GUJARATI VOWEL SIGN AU"
+   ]
+  },
+  {
+   "label": "ળં",
+   "group": "barakhadi",
+   "tier": 2,
+   "codepoints": [
+    "U+0AB3",
+    "U+0A82"
+   ],
+   "names": [
+    "GUJARATI LETTER LLA",
+    "GUJARATI SIGN ANUSVARA"
+   ]
+  },
+  {
+   "label": "ળઃ",
+   "group": "barakhadi",
+   "tier": 2,
+   "codepoints": [
+    "U+0AB3",
+    "U+0A83"
+   ],
+   "names": [
+    "GUJARATI LETTER LLA",
+    "GUJARATI SIGN VISARGA"
+   ]
+  },
+  {
+   "label": "ક્ષા",
+   "group": "barakhadi",
+   "tier": 2,
+   "codepoints": [
+    "U+0A95",
+    "U+0ACD",
+    "U+0AB7",
+    "U+0ABE"
+   ],
+   "names": [
+    "GUJARATI LETTER KA",
+    "GUJARATI SIGN VIRAMA",
+    "GUJARATI LETTER SSA",
+    "GUJARATI VOWEL SIGN AA"
+   ]
+  },
+  {
+   "label": "ક્ષિ",
+   "group": "barakhadi",
+   "tier": 2,
+   "codepoints": [
+    "U+0A95",
+    "U+0ACD",
+    "U+0AB7",
+    "U+0ABF"
+   ],
+   "names": [
+    "GUJARATI LETTER KA",
+    "GUJARATI SIGN VIRAMA",
+    "GUJARATI LETTER SSA",
+    "GUJARATI VOWEL SIGN I"
+   ]
+  },
+  {
+   "label": "ક્ષી",
+   "group": "barakhadi",
+   "tier": 2,
+   "codepoints": [
+    "U+0A95",
+    "U+0ACD",
+    "U+0AB7",
+    "U+0AC0"
+   ],
+   "names": [
+    "GUJARATI LETTER KA",
+    "GUJARATI SIGN VIRAMA",
+    "GUJARATI LETTER SSA",
+    "GUJARATI VOWEL SIGN II"
+   ]
+  },
+  {
+   "label": "ક્ષુ",
+   "group": "barakhadi",
+   "tier": 2,
+   "codepoints": [
+    "U+0A95",
+    "U+0ACD",
+    "U+0AB7",
+    "U+0AC1"
+   ],
+   "names": [
+    "GUJARATI LETTER KA",
+    "GUJARATI SIGN VIRAMA",
+    "GUJARATI LETTER SSA",
+    "GUJARATI VOWEL SIGN U"
+   ]
+  },
+  {
+   "label": "ક્ષૂ",
+   "group": "barakhadi",
+   "tier": 2,
+   "codepoints": [
+    "U+0A95",
+    "U+0ACD",
+    "U+0AB7",
+    "U+0AC2"
+   ],
+   "names": [
+    "GUJARATI LETTER KA",
+    "GUJARATI SIGN VIRAMA",
+    "GUJARATI LETTER SSA",
+    "GUJARATI VOWEL SIGN UU"
+   ]
+  },
+  {
+   "label": "ક્ષે",
+   "group": "barakhadi",
+   "tier": 2,
+   "codepoints": [
+    "U+0A95",
+    "U+0ACD",
+    "U+0AB7",
+    "U+0AC7"
+   ],
+   "names": [
+    "GUJARATI LETTER KA",
+    "GUJARATI SIGN VIRAMA",
+    "GUJARATI LETTER SSA",
+    "GUJARATI VOWEL SIGN E"
+   ]
+  },
+  {
+   "label": "ક્ષૈ",
+   "group": "barakhadi",
+   "tier": 2,
+   "codepoints": [
+    "U+0A95",
+    "U+0ACD",
+    "U+0AB7",
+    "U+0AC8"
+   ],
+   "names": [
+    "GUJARATI LETTER KA",
+    "GUJARATI SIGN VIRAMA",
+    "GUJARATI LETTER SSA",
+    "GUJARATI VOWEL SIGN AI"
+   ]
+  },
+  {
+   "label": "ક્ષો",
+   "group": "barakhadi",
+   "tier": 2,
+   "codepoints": [
+    "U+0A95",
+    "U+0ACD",
+    "U+0AB7",
+    "U+0ACB"
+   ],
+   "names": [
+    "GUJARATI LETTER KA",
+    "GUJARATI SIGN VIRAMA",
+    "GUJARATI LETTER SSA",
+    "GUJARATI VOWEL SIGN O"
+   ]
+  },
+  {
+   "label": "ક્ષૌ",
+   "group": "barakhadi",
+   "tier": 2,
+   "codepoints": [
+    "U+0A95",
+    "U+0ACD",
+    "U+0AB7",
+    "U+0ACC"
+   ],
+   "names": [
+    "GUJARATI LETTER KA",
+    "GUJARATI SIGN VIRAMA",
+    "GUJARATI LETTER SSA",
+    "GUJARATI VOWEL SIGN AU"
+   ]
+  },
+  {
+   "label": "ક્ષં",
+   "group": "barakhadi",
+   "tier": 2,
+   "codepoints": [
+    "U+0A95",
+    "U+0ACD",
+    "U+0AB7",
+    "U+0A82"
+   ],
+   "names": [
+    "GUJARATI LETTER KA",
+    "GUJARATI SIGN VIRAMA",
+    "GUJARATI LETTER SSA",
+    "GUJARATI SIGN ANUSVARA"
+   ]
+  },
+  {
+   "label": "ક્ષઃ",
+   "group": "barakhadi",
+   "tier": 2,
+   "codepoints": [
+    "U+0A95",
+    "U+0ACD",
+    "U+0AB7",
+    "U+0A83"
+   ],
+   "names": [
+    "GUJARATI LETTER KA",
+    "GUJARATI SIGN VIRAMA",
+    "GUJARATI LETTER SSA",
+    "GUJARATI SIGN VISARGA"
+   ]
+  },
+  {
+   "label": "જ્ઞા",
+   "group": "barakhadi",
+   "tier": 2,
+   "codepoints": [
+    "U+0A9C",
+    "U+0ACD",
+    "U+0A9E",
+    "U+0ABE"
+   ],
+   "names": [
+    "GUJARATI LETTER JA",
+    "GUJARATI SIGN VIRAMA",
+    "GUJARATI LETTER NYA",
+    "GUJARATI VOWEL SIGN AA"
+   ]
+  },
+  {
+   "label": "જ્ઞિ",
+   "group": "barakhadi",
+   "tier": 2,
+   "codepoints": [
+    "U+0A9C",
+    "U+0ACD",
+    "U+0A9E",
+    "U+0ABF"
+   ],
+   "names": [
+    "GUJARATI LETTER JA",
+    "GUJARATI SIGN VIRAMA",
+    "GUJARATI LETTER NYA",
+    "GUJARATI VOWEL SIGN I"
+   ]
+  },
+  {
+   "label": "જ્ઞી",
+   "group": "barakhadi",
+   "tier": 2,
+   "codepoints": [
+    "U+0A9C",
+    "U+0ACD",
+    "U+0A9E",
+    "U+0AC0"
+   ],
+   "names": [
+    "GUJARATI LETTER JA",
+    "GUJARATI SIGN VIRAMA",
+    "GUJARATI LETTER NYA",
+    "GUJARATI VOWEL SIGN II"
+   ]
+  },
+  {
+   "label": "જ્ઞુ",
+   "group": "barakhadi",
+   "tier": 2,
+   "codepoints": [
+    "U+0A9C",
+    "U+0ACD",
+    "U+0A9E",
+    "U+0AC1"
+   ],
+   "names": [
+    "GUJARATI LETTER JA",
+    "GUJARATI SIGN VIRAMA",
+    "GUJARATI LETTER NYA",
+    "GUJARATI VOWEL SIGN U"
+   ]
+  },
+  {
+   "label": "જ્ઞૂ",
+   "group": "barakhadi",
+   "tier": 2,
+   "codepoints": [
+    "U+0A9C",
+    "U+0ACD",
+    "U+0A9E",
+    "U+0AC2"
+   ],
+   "names": [
+    "GUJARATI LETTER JA",
+    "GUJARATI SIGN VIRAMA",
+    "GUJARATI LETTER NYA",
+    "GUJARATI VOWEL SIGN UU"
+   ]
+  },
+  {
+   "label": "જ્ઞે",
+   "group": "barakhadi",
+   "tier": 2,
+   "codepoints": [
+    "U+0A9C",
+    "U+0ACD",
+    "U+0A9E",
+    "U+0AC7"
+   ],
+   "names": [
+    "GUJARATI LETTER JA",
+    "GUJARATI SIGN VIRAMA",
+    "GUJARATI LETTER NYA",
+    "GUJARATI VOWEL SIGN E"
+   ]
+  },
+  {
+   "label": "જ્ઞૈ",
+   "group": "barakhadi",
+   "tier": 2,
+   "codepoints": [
+    "U+0A9C",
+    "U+0ACD",
+    "U+0A9E",
+    "U+0AC8"
+   ],
+   "names": [
+    "GUJARATI LETTER JA",
+    "GUJARATI SIGN VIRAMA",
+    "GUJARATI LETTER NYA",
+    "GUJARATI VOWEL SIGN AI"
+   ]
+  },
+  {
+   "label": "જ્ઞો",
+   "group": "barakhadi",
+   "tier": 2,
+   "codepoints": [
+    "U+0A9C",
+    "U+0ACD",
+    "U+0A9E",
+    "U+0ACB"
+   ],
+   "names": [
+    "GUJARATI LETTER JA",
+    "GUJARATI SIGN VIRAMA",
+    "GUJARATI LETTER NYA",
+    "GUJARATI VOWEL SIGN O"
+   ]
+  },
+  {
+   "label": "જ્ઞૌ",
+   "group": "barakhadi",
+   "tier": 2,
+   "codepoints": [
+    "U+0A9C",
+    "U+0ACD",
+    "U+0A9E",
+    "U+0ACC"
+   ],
+   "names": [
+    "GUJARATI LETTER JA",
+    "GUJARATI SIGN VIRAMA",
+    "GUJARATI LETTER NYA",
+    "GUJARATI VOWEL SIGN AU"
+   ]
+  },
+  {
+   "label": "જ્ઞં",
+   "group": "barakhadi",
+   "tier": 2,
+   "codepoints": [
+    "U+0A9C",
+    "U+0ACD",
+    "U+0A9E",
+    "U+0A82"
+   ],
+   "names": [
+    "GUJARATI LETTER JA",
+    "GUJARATI SIGN VIRAMA",
+    "GUJARATI LETTER NYA",
+    "GUJARATI SIGN ANUSVARA"
+   ]
+  },
+  {
+   "label": "જ્ઞઃ",
+   "group": "barakhadi",
+   "tier": 2,
+   "codepoints": [
+    "U+0A9C",
+    "U+0ACD",
+    "U+0A9E",
+    "U+0A83"
+   ],
+   "names": [
+    "GUJARATI LETTER JA",
+    "GUJARATI SIGN VIRAMA",
+    "GUJARATI LETTER NYA",
+    "GUJARATI SIGN VISARGA"
+   ]
+  },
+  {
+   "label": "શ્રા",
+   "group": "barakhadi",
+   "tier": 2,
+   "codepoints": [
+    "U+0AB6",
+    "U+0ACD",
+    "U+0AB0",
+    "U+0ABE"
+   ],
+   "names": [
+    "GUJARATI LETTER SHA",
+    "GUJARATI SIGN VIRAMA",
+    "GUJARATI LETTER RA",
+    "GUJARATI VOWEL SIGN AA"
+   ]
+  },
+  {
+   "label": "શ્રિ",
+   "group": "barakhadi",
+   "tier": 2,
+   "codepoints": [
+    "U+0AB6",
+    "U+0ACD",
+    "U+0AB0",
+    "U+0ABF"
+   ],
+   "names": [
+    "GUJARATI LETTER SHA",
+    "GUJARATI SIGN VIRAMA",
+    "GUJARATI LETTER RA",
+    "GUJARATI VOWEL SIGN I"
+   ]
+  },
+  {
+   "label": "શ્રી",
+   "group": "barakhadi",
+   "tier": 2,
+   "codepoints": [
+    "U+0AB6",
+    "U+0ACD",
+    "U+0AB0",
+    "U+0AC0"
+   ],
+   "names": [
+    "GUJARATI LETTER SHA",
+    "GUJARATI SIGN VIRAMA",
+    "GUJARATI LETTER RA",
+    "GUJARATI VOWEL SIGN II"
+   ]
+  },
+  {
+   "label": "શ્રુ",
+   "group": "barakhadi",
+   "tier": 2,
+   "codepoints": [
+    "U+0AB6",
+    "U+0ACD",
+    "U+0AB0",
+    "U+0AC1"
+   ],
+   "names": [
+    "GUJARATI LETTER SHA",
+    "GUJARATI SIGN VIRAMA",
+    "GUJARATI LETTER RA",
+    "GUJARATI VOWEL SIGN U"
+   ]
+  },
+  {
+   "label": "શ્રૂ",
+   "group": "barakhadi",
+   "tier": 2,
+   "codepoints": [
+    "U+0AB6",
+    "U+0ACD",
+    "U+0AB0",
+    "U+0AC2"
+   ],
+   "names": [
+    "GUJARATI LETTER SHA",
+    "GUJARATI SIGN VIRAMA",
+    "GUJARATI LETTER RA",
+    "GUJARATI VOWEL SIGN UU"
+   ]
+  },
+  {
+   "label": "શ્રે",
+   "group": "barakhadi",
+   "tier": 2,
+   "codepoints": [
+    "U+0AB6",
+    "U+0ACD",
+    "U+0AB0",
+    "U+0AC7"
+   ],
+   "names": [
+    "GUJARATI LETTER SHA",
+    "GUJARATI SIGN VIRAMA",
+    "GUJARATI LETTER RA",
+    "GUJARATI VOWEL SIGN E"
+   ]
+  },
+  {
+   "label": "શ્રૈ",
+   "group": "barakhadi",
+   "tier": 2,
+   "codepoints": [
+    "U+0AB6",
+    "U+0ACD",
+    "U+0AB0",
+    "U+0AC8"
+   ],
+   "names": [
+    "GUJARATI LETTER SHA",
+    "GUJARATI SIGN VIRAMA",
+    "GUJARATI LETTER RA",
+    "GUJARATI VOWEL SIGN AI"
+   ]
+  },
+  {
+   "label": "શ્રો",
+   "group": "barakhadi",
+   "tier": 2,
+   "codepoints": [
+    "U+0AB6",
+    "U+0ACD",
+    "U+0AB0",
+    "U+0ACB"
+   ],
+   "names": [
+    "GUJARATI LETTER SHA",
+    "GUJARATI SIGN VIRAMA",
+    "GUJARATI LETTER RA",
+    "GUJARATI VOWEL SIGN O"
+   ]
+  },
+  {
+   "label": "શ્રૌ",
+   "group": "barakhadi",
+   "tier": 2,
+   "codepoints": [
+    "U+0AB6",
+    "U+0ACD",
+    "U+0AB0",
+    "U+0ACC"
+   ],
+   "names": [
+    "GUJARATI LETTER SHA",
+    "GUJARATI SIGN VIRAMA",
+    "GUJARATI LETTER RA",
+    "GUJARATI VOWEL SIGN AU"
+   ]
+  },
+  {
+   "label": "શ્રં",
+   "group": "barakhadi",
+   "tier": 2,
+   "codepoints": [
+    "U+0AB6",
+    "U+0ACD",
+    "U+0AB0",
+    "U+0A82"
+   ],
+   "names": [
+    "GUJARATI LETTER SHA",
+    "GUJARATI SIGN VIRAMA",
+    "GUJARATI LETTER RA",
+    "GUJARATI SIGN ANUSVARA"
+   ]
+  },
+  {
+   "label": "શ્રઃ",
+   "group": "barakhadi",
+   "tier": 2,
+   "codepoints": [
+    "U+0AB6",
+    "U+0ACD",
+    "U+0AB0",
+    "U+0A83"
+   ],
+   "names": [
+    "GUJARATI LETTER SHA",
+    "GUJARATI SIGN VIRAMA",
+    "GUJARATI LETTER RA",
+    "GUJARATI SIGN VISARGA"
+   ]
+  },
+  {
+   "label": "ત્રા",
+   "group": "barakhadi",
+   "tier": 2,
+   "codepoints": [
+    "U+0AA4",
+    "U+0ACD",
+    "U+0AB0",
+    "U+0ABE"
+   ],
+   "names": [
+    "GUJARATI LETTER TA",
+    "GUJARATI SIGN VIRAMA",
+    "GUJARATI LETTER RA",
+    "GUJARATI VOWEL SIGN AA"
+   ]
+  },
+  {
+   "label": "ત્રિ",
+   "group": "barakhadi",
+   "tier": 2,
+   "codepoints": [
+    "U+0AA4",
+    "U+0ACD",
+    "U+0AB0",
+    "U+0ABF"
+   ],
+   "names": [
+    "GUJARATI LETTER TA",
+    "GUJARATI SIGN VIRAMA",
+    "GUJARATI LETTER RA",
+    "GUJARATI VOWEL SIGN I"
+   ]
+  },
+  {
+   "label": "ત્રી",
+   "group": "barakhadi",
+   "tier": 2,
+   "codepoints": [
+    "U+0AA4",
+    "U+0ACD",
+    "U+0AB0",
+    "U+0AC0"
+   ],
+   "names": [
+    "GUJARATI LETTER TA",
+    "GUJARATI SIGN VIRAMA",
+    "GUJARATI LETTER RA",
+    "GUJARATI VOWEL SIGN II"
+   ]
+  },
+  {
+   "label": "ત્રુ",
+   "group": "barakhadi",
+   "tier": 2,
+   "codepoints": [
+    "U+0AA4",
+    "U+0ACD",
+    "U+0AB0",
+    "U+0AC1"
+   ],
+   "names": [
+    "GUJARATI LETTER TA",
+    "GUJARATI SIGN VIRAMA",
+    "GUJARATI LETTER RA",
+    "GUJARATI VOWEL SIGN U"
+   ]
+  },
+  {
+   "label": "ત્રૂ",
+   "group": "barakhadi",
+   "tier": 2,
+   "codepoints": [
+    "U+0AA4",
+    "U+0ACD",
+    "U+0AB0",
+    "U+0AC2"
+   ],
+   "names": [
+    "GUJARATI LETTER TA",
+    "GUJARATI SIGN VIRAMA",
+    "GUJARATI LETTER RA",
+    "GUJARATI VOWEL SIGN UU"
+   ]
+  },
+  {
+   "label": "ત્રે",
+   "group": "barakhadi",
+   "tier": 2,
+   "codepoints": [
+    "U+0AA4",
+    "U+0ACD",
+    "U+0AB0",
+    "U+0AC7"
+   ],
+   "names": [
+    "GUJARATI LETTER TA",
+    "GUJARATI SIGN VIRAMA",
+    "GUJARATI LETTER RA",
+    "GUJARATI VOWEL SIGN E"
+   ]
+  },
+  {
+   "label": "ત્રૈ",
+   "group": "barakhadi",
+   "tier": 2,
+   "codepoints": [
+    "U+0AA4",
+    "U+0ACD",
+    "U+0AB0",
+    "U+0AC8"
+   ],
+   "names": [
+    "GUJARATI LETTER TA",
+    "GUJARATI SIGN VIRAMA",
+    "GUJARATI LETTER RA",
+    "GUJARATI VOWEL SIGN AI"
+   ]
+  },
+  {
+   "label": "ત્રો",
+   "group": "barakhadi",
+   "tier": 2,
+   "codepoints": [
+    "U+0AA4",
+    "U+0ACD",
+    "U+0AB0",
+    "U+0ACB"
+   ],
+   "names": [
+    "GUJARATI LETTER TA",
+    "GUJARATI SIGN VIRAMA",
+    "GUJARATI LETTER RA",
+    "GUJARATI VOWEL SIGN O"
+   ]
+  },
+  {
+   "label": "ત્રૌ",
+   "group": "barakhadi",
+   "tier": 2,
+   "codepoints": [
+    "U+0AA4",
+    "U+0ACD",
+    "U+0AB0",
+    "U+0ACC"
+   ],
+   "names": [
+    "GUJARATI LETTER TA",
+    "GUJARATI SIGN VIRAMA",
+    "GUJARATI LETTER RA",
+    "GUJARATI VOWEL SIGN AU"
+   ]
+  },
+  {
+   "label": "ત્રં",
+   "group": "barakhadi",
+   "tier": 2,
+   "codepoints": [
+    "U+0AA4",
+    "U+0ACD",
+    "U+0AB0",
+    "U+0A82"
+   ],
+   "names": [
+    "GUJARATI LETTER TA",
+    "GUJARATI SIGN VIRAMA",
+    "GUJARATI LETTER RA",
+    "GUJARATI SIGN ANUSVARA"
+   ]
+  },
+  {
+   "label": "ત્રઃ",
+   "group": "barakhadi",
+   "tier": 2,
+   "codepoints": [
+    "U+0AA4",
+    "U+0ACD",
+    "U+0AB0",
+    "U+0A83"
+   ],
+   "names": [
+    "GUJARATI LETTER TA",
+    "GUJARATI SIGN VIRAMA",
+    "GUJARATI LETTER RA",
+    "GUJARATI SIGN VISARGA"
+   ]
+  }
+ ]
+}

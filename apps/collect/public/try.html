@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#fbf7f0">
+  <meta name="description" content="Try the open Gujarati handwriting recognizer in your browser.">
+  <title>Try the recognizer</title>
+  <link rel="preload" href="/fonts/NotoSansGujarati.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="/style.css">
+  <link rel="icon" href="/icon.svg" type="image/svg+xml">
+  <link rel="manifest" href="/manifest.webmanifest">
+  <link rel="apple-touch-icon" href="/apple-touch-icon.png">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="mobile-web-app-capable" content="yes">
+  <script src="/common.js"></script>
+  <script src="/pad.js" defer></script>
+  <script src="/try.js" type="module"></script>
+</head>
+<body data-page="try">
+  <div class="app">
+    <header class="nav">
+      <a class="brand" href="/" aria-label="Home"><img src="/icon-192.png" alt="" width="28" height="28"></a>
+      <nav aria-label="Site">
+        <a href="/" data-nav="write" data-i18n="nav.write">Write</a>
+        <a href="/try" data-nav="try" data-i18n="nav.try">Try</a>
+        <a href="/stats" data-nav="progress" data-i18n="nav.progress">Progress</a>
+      </nav>
+      <button id="lang" class="lang" type="button">ગુ</button>
+    </header>
+
+    <main id="trymain" class="trymain">
+      <p id="tryhint" class="try-hint" data-i18n="try.hint">Write any Gujarati letter</p>
+      <div id="padwrap" class="padwrap">
+        <canvas id="pad" class="pad" role="img" data-i18n-aria="pad.label" aria-label="Drawing area"></canvas>
+        <div class="pad-tools">
+          <button id="undo" class="icon-btn" type="button" data-i18n-aria="write.undo" aria-label="Undo">↶</button>
+          <button id="clear" class="icon-btn" type="button" data-i18n-aria="write.clear" aria-label="Clear">✕</button>
+        </div>
+        <div id="toast" class="toast" role="status" hidden></div>
+      </div>
+
+      <section id="result" class="result" aria-live="polite">
+        <div class="top1">
+          <span id="top1" class="top1-glyph" lang="gu"></span>
+          <span class="top1-meta"><span id="top1hint" class="top1-hint"></span><span id="top1p" class="top1-p"></span></span>
+          <span id="status" class="status" data-i18n="try.loading">Loading model…</span>
+        </div>
+        <div id="alts" class="alts"></div>
+        <div id="feedback" class="feedback" hidden>
+          <span data-i18n="try.correct">Correct?</span>
+          <button id="yes" class="btn pill ok" type="button">✓ <span data-i18n="try.yes">Yes</span></button>
+          <button id="no" class="btn pill" type="button">✗ <span data-i18n="try.no">No</span></button>
+        </div>
+        <p id="tryconsent" class="fine" hidden data-i18n="try.consent"></p>
+      </section>
+      <p id="modelline" class="model-line"></p>
+    </main>
+  </div>
+
+  <div id="picker" class="sheet" hidden role="dialog" aria-modal="true" aria-labelledby="picker-title">
+    <div class="sheet-card">
+      <h2 id="picker-title" data-i18n="try.which">Which one did you write?</h2>
+      <div id="picker-top" class="alts big"></div>
+      <input id="picker-search" type="search" autocomplete="off" autocapitalize="off" spellcheck="false" data-i18n-placeholder="try.search" placeholder="Search">
+      <div id="picker-list" class="picker-list scrollable"></div>
+      <button id="picker-cancel" class="btn" type="button" data-i18n="try.cancel">Cancel</button>
+    </div>
+  </div>
+</body>
+</html>

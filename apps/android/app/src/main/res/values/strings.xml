@@ -1,0 +1,63 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Gujarati Handwriting</string>
+    <string name="ime_name">Gujarati Handwriting</string>
+    <string name="subtype_label">ગુજરાતી (handwriting)</string>
+
+    <!-- Keyboard -->
+    <string name="pad_hint">અહીં લખો · Write here</string>
+    <string name="mock_recognizer_notice">Demo recognizer: no model bundled (run scripts/sync_model.sh)</string>
+    <string name="cd_pad">Handwriting pad. Draw one Gujarati character.</string>
+    <string name="cd_candidate">Candidate %1$s, %2$d of %3$d</string>
+    <string name="cd_mode_digits">Digits and punctuation</string>
+    <string name="cd_mode_handwriting">Handwriting pad</string>
+    <string name="cd_switch">Switch keyboard. Long press to choose.</string>
+    <string name="cd_space">Space</string>
+    <string name="cd_clear">Clear drawing</string>
+    <string name="cd_delete">Delete</string>
+    <string name="cd_enter">Enter</string>
+
+    <!-- Home / onboarding -->
+    <string name="home_intro">Write Gujarati letters with your finger, like the iPhone handwriting keyboard. Recognition runs entirely on this device.</string>
+    <string name="setup_title">Set up the keyboard</string>
+    <string name="step_enable">Enable “Gujarati Handwriting” in keyboard settings</string>
+    <string name="step_select">Select it as your current keyboard</string>
+    <string name="open_ime_settings">Open keyboard settings</string>
+    <string name="open_ime_picker">Choose keyboard</string>
+    <string name="privacy_note">Android warns that any keyboard can collect what you type. This keyboard has no network permission; nothing leaves your device.</string>
+    <string name="status_done">done</string>
+    <string name="status_todo">not done</string>
+    <string name="try_it">Try it</string>
+    <string name="contribute">Contribute samples</string>
+    <string name="settings_title">Settings</string>
+    <string name="setting_auto_commit">Auto-commit top candidate when starting a new character</string>
+    <string name="setting_delay">Pause before auto-commit: %1$d ms</string>
+    <string name="setting_haptics">Haptic feedback</string>
+    <string name="model_mock">Recognizer: demo mock (no usable ONNX model in assets)</string>
+    <string name="model_onnx">Recognizer: on-device ONNX model</string>
+
+    <!-- Playground -->
+    <string name="back">Back</string>
+    <string name="clear_text">Clear</string>
+    <string name="playground_placeholder">Draw a character below…</string>
+    <string name="cd_playground_output">Typed text</string>
+
+    <!-- Contribute -->
+    <string name="contribute_consent_title">Help improve recognition (optional)</string>
+    <string name="contribute_consent_body">You will be shown Gujarati characters to write. Your strokes are saved only on this device (app storage). Nothing is uploaded. You can export the file yourself via the share sheet, or delete everything at any time.</string>
+    <string name="contribute_opt_in">I agree, start recording</string>
+    <string name="contribute_tier2">Include consonant + vowel-sign combinations</string>
+    <string name="contribute_saved_count">%1$d samples saved on this device</string>
+    <string name="contribute_pad_hint">Write the character shown above</string>
+    <string name="contribute_local_note">Samples are stored locally in samples.json and never uploaded.</string>
+    <string name="cd_prompt">Write the character %1$s</string>
+    <string name="clear">Clear</string>
+    <string name="skip">Skip</string>
+    <string name="save">Save</string>
+    <string name="undo_last">Undo last</string>
+    <string name="export">Export</string>
+    <string name="nothing_to_export">No samples to export yet</string>
+    <string name="delete_all">Delete all</string>
+    <string name="delete_all_confirm">Delete all %1$d samples from this device?</string>
+    <string name="cancel">Cancel</string>
+</resources>

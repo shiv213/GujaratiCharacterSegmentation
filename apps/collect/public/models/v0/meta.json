@@ -1,0 +1,60 @@
+{
+ "contract_version": 1,
+ "input_size": 64,
+ "box": 52,
+ "line_width": 3.0,
+ "num_classes": 499,
+ "trained_on": [
+  "synthetic: font glyphs -> skeleton strokes -> stroke/image augmentation; families: anekgujarati, arialunicodems, baloobhai, farsan, gujaratimt, gujaratisangammn, mogra, muktavaani, notosansgujarati, novemberindia, octoberindia, rasa, samagujarati, sfgujarati",
+  "real: gujarat_hwd",
+  "real: jaymistry_digits",
+  "real: mkp_gujarati_hcr"
+ ],
+ "val_top1": 0.8207,
+ "val_top5": 0.9418,
+ "val_set": "real_mkp_gujarati_hcr (writers 7-8, held out)",
+ "val_metrics": {
+  "synth_heldout_aug": {
+   "n": 8922,
+   "top1": 0.9683,
+   "top5": 0.9994
+  },
+  "synth_heldout_clean": {
+   "n": 4461,
+   "top1": 0.9848,
+   "top5": 0.9998
+  },
+  "real_gujarat_hwd": {
+   "n": 362,
+   "top1": 0.9613,
+   "top5": 0.9972
+  },
+  "real_jaymistry_digits": {
+   "n": 3007,
+   "top1": 0.9741,
+   "top5": 0.998
+  },
+  "real_mkp_gujarati_hcr": {
+   "n": 842,
+   "top1": 0.8207,
+   "top5": 0.9418
+  }
+ },
+ "synthetic_val_contaminated": false,
+ "heldout_font_families": [
+  "hindvadodara",
+  "notoserifgujarati",
+  "kohinoorgujarati"
+ ],
+ "arch": "base",
+ "params": 2016595,
+ "train_steps": 14000,
+ "checkpoint": "ml/runs/t2_heldout/last.pt",
+ "parity": {
+  "onnx": 7.278089810824895e-07,
+  "coreml": 0.0028681280091404915,
+  "int8_top1_drop": 0.0
+ },
+ "selection": "Shipped t2_heldout (14 train font families; Hind Vadodara, Noto Serif Gujarati, Kohinoor Gujarati held out). Alternative t2_allfonts (all 17 families) scored MKP writer-held-out top1 0.8135 / top5 0.9501 vs 0.8207 / 0.9418 here: a tie within noise, so the run with an uncontaminated held-out-font metric was kept. No in-app collected samples were used (dataset empty; test-split samples are excluded by the loader).",
+ "int8_onnx": "gujarati_hw.int8.onnx: static QDQ, per-channel; top1 drop on synth val = 0.0000"
+}
