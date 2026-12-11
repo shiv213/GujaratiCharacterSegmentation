@@ -1,0 +1,25 @@
+[project]
+name = "gujarati-hw-scout"
+version = "0.1.0"
+description = "Discover and (opt-in) harvest handwritten Gujarati datasets from public repositories and papers"
+requires-python = ">=3.12"
+dependencies = [
+    "requests>=2.31",
+    "pypdf>=4.0",
+]
+
+[project.optional-dependencies]
+dev = ["pytest>=8", "responses>=0.25"]
+
+[project.scripts]
+scout = "scout.cli:main"
+
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools.packages.find]
+include = ["scout*"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

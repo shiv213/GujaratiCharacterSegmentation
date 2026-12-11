@@ -1,0 +1,32 @@
+{
+  "version": "v0",
+  "date": "2026-12-08",
+  "contract_version": 1,
+  "input_size": 64,
+  "num_classes": 499,
+  "metrics": {
+    "val_top1": 0.8207,
+    "val_top5": 0.9418,
+    "val_set": "real_mkp_gujarati_hcr (writers 7-8, held out)"
+  },
+  "files": {
+    "model": {
+      "path": "/models/v0/model.int8.onnx",
+      "sha256": "053e3cf5aec75e1c5c36dc7211bb490341578f40850d4e303f74046e7ee2383f",
+      "bytes": 2102924
+    },
+    "labels": {
+      "path": "/models/v0/labels.json",
+      "sha256": "9d17c12b9328e6ed0b025dc6634818ee3c2cfc79b9836c25b8de753d28518b80",
+      "bytes": 5043
+    },
+    "meta": {
+      "path": "/models/v0/meta.json",
+      "sha256": "9412e6c417a6f3d54914b4a60ae7af7b7c54d5f9cada554b868c9c694538016b",
+      "bytes": 1872
+    }
+  },
+  "versions": [
+    "v0"
+  ]
+}

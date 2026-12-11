@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#fbf7f0">
+  <meta name="description" content="Write a few Gujarati letters to help build a free, open Gujarati handwriting keyboard.">
+  <title>Write Gujarati</title>
+  <link rel="preload" href="/fonts/NotoSansGujarati.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="/style.css">
+  <link rel="icon" href="/icon.svg" type="image/svg+xml">
+  <link rel="manifest" href="/manifest.webmanifest">
+  <link rel="apple-touch-icon" href="/apple-touch-icon.png">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-title" content="ગુજરાતી લખો">
+  <meta name="format-detection" content="telephone=no">
+  <script src="/common.js"></script>
+  <script src="/pad.js" defer></script>
+  <script src="/app.js" defer></script>
+</head>
+<body data-page="write">
+  <div class="app">
+    <header class="nav">
+      <a class="brand" href="/" aria-label="Home"><img src="/icon-192.png" alt="" width="28" height="28"></a>
+      <nav aria-label="Site">
+        <a href="/" data-nav="write" data-i18n="nav.write">Write</a>
+        <a href="/try" data-nav="try" data-i18n="nav.try">Try</a>
+        <a href="/stats" data-nav="progress" data-i18n="nav.progress">Progress</a>
+      </nav>
+      <span id="count" class="count" aria-live="polite"></span>
+      <button id="lang" class="lang" type="button">ગુ</button>
+    </header>
+
+    <main id="intro" class="intro">
+      <div class="intro-inner">
+        <img class="intro-icon" src="/icon-192.png" alt="" width="72" height="72">
+        <h1 data-i18n="intro.title">Teach computers Gujarati handwriting</h1>
+        <p class="lead" data-i18n="intro.lead"></p>
+        <button id="start" class="btn primary big" type="button" data-i18n="intro.start">Start writing</button>
+        <p class="fine"><span data-i18n="consent.line"></span> <button id="details" class="linkish" type="button" aria-expanded="false" aria-controls="privacy" data-i18n="consent.details">Details</button></p>
+        <ul id="privacy" class="privacy" hidden>
+          <li data-i18n="privacy.1"></li><li data-i18n="privacy.2"></li><li data-i18n="privacy.3"></li>
+        </ul>
+      </div>
+    </main>
+
+    <main id="draw" class="draw" aria-label="Writing pad">
+      <section id="prompt" class="prompt" aria-live="polite">
+        <span class="instruction" data-i18n="write.instruction">Write this</span>
+        <span id="glyph" class="glyph" lang="gu">…</span>
+        <span id="hint" class="hint">&nbsp;</span>
+        <div id="profile" class="profile" hidden>
+          <span class="profile-q" data-i18n="profile.q">Native Gujarati writer?</span>
+          <span class="chips">
+            <button type="button" data-v="yes" data-i18n="profile.yes">Yes</button>
+            <button type="button" data-v="learning" data-i18n="profile.learning">Learning</button>
+            <button type="button" data-v="no" data-i18n="profile.no">No</button>
+          </span>
+          <button id="profile-close" class="icon-btn small" type="button" data-i18n-aria="profile.close" aria-label="Dismiss">✕</button>
+        </div>
+      </section>
+
+      <div id="padwrap" class="padwrap">
+        <canvas id="pad" class="pad" role="img" data-i18n-aria="pad.label" aria-label="Drawing area"></canvas>
+        <div id="toast" class="toast" role="status" hidden></div>
+      </div>
+
+      <nav id="controls" class="controls" aria-label="Drawing controls">
+        <button id="undo" class="icon-btn" type="button" data-i18n-aria="write.undo" data-i18n-title="write.undo" aria-label="Undo last stroke">↶</button>
+        <button id="clear" class="icon-btn" type="button" data-i18n-aria="write.clear" data-i18n-title="write.clear" aria-label="Clear">✕</button>
+        <button id="skip" class="btn" type="button" data-i18n="write.skip">Skip</button>
+        <button id="next" class="btn primary" type="button"><span data-i18n="write.next">Next</span> →</button>
+      </nav>
+    </main>
+  </div>
+</body>
+</html>

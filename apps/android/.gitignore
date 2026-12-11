@@ -1,0 +1,15 @@
+.gradle/
+build/
+local.properties
+.idea/
+*.iml
+.kotlin/
+captures/
+# Synced from ../../model and ../../shared by the syncModel task / scripts/sync_model.sh
+app/src/main/assets/gujarati_hw.onnx
+app/src/main/assets/labels.json
+app/src/main/assets/meta.json
+app/src/main/assets/charset.json
+app/src/main/assets/gu_freq.tsv
+app/src/main/assets/gujarati_hw.int8.onnx
+app/src/main/assets/gu_bigrams.tsv

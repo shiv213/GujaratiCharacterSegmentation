@@ -1,57 +1,97 @@
-# Gujarati word segmentation
+# Gujarati Handwriting
 
-Handwritten Gujarati pages, split into word boxes by the gaps between them.
+An open, on-device **Gujarati handwriting keyboard** for iOS and Android. You draw a character and pick it from a candidate bar, like the iPhone Chinese handwriting keyboard. The repo also holds the recognition model and the crowdsourced data behind it.
 
-This repository started as a short OpenCV script that drew vertical lines through whitespace on one photo. It is now a small library plus a command line. It still only does **word-gap segmentation**. It does not recognize characters, akshars, or digits.
+### ✍️ Help build it → **[contribute.shivvtrivedi.com](https://contribute.shivvtrivedi.com)**
 
-## What it does
+Write a few Gujarati letters with your finger or pen. Each one trains the model. No login, and samples are anonymous. You can also **[try the latest model](https://contribute.shivvtrivedi.com/try)** in your browser.
 
-`segment_words` takes an image and returns boxes `(x, y, width, height)`:
+<p>
+  <img src="apps/collect/docs/iphone-13-write.png" width="200" alt="Contribute: write the prompted letter">
+  <img src="apps/collect/docs/iphone-13-try.png" width="200" alt="Try the model in the browser">
+  <img src="apps/ios/docs/keyboard-simulator-2.png" width="200" alt="iOS handwriting keyboard">
+</p>
 
-1. Threshold the page (dark ink on a light background).
-2. Group rows into text lines.
-3. Inside each line, split on vertical runs that are wider than 20 columns and contain fewer than 5 ink pixels. That gap test is the one from the original script.
-4. Tighten each span to the ink inside it.
+## Why
+- iOS has no Gujarati handwriting input. Apple's handwriting keyboard is Chinese/Cantonese only, and Gboard on iOS has no handwriting mode.
+- No public Gujarati *stroke* dataset exists. Public data is a few small sets of scanned digits and characters. This project builds one, openly.
 
-Ruled notebook lines and touching letters can merge or split a word. The boxes are a layout step, not a transcription.
+## Status
 
-```python
-import cv2
-from gujarati_seg import segment_words
+| Part | Path | State |
+|---|---|---|
+| Data collection + "try the model" site | [`apps/collect`](apps/collect) | Live at [contribute.shivvtrivedi.com](https://contribute.shivvtrivedi.com) |
+| Recognition model (499 classes, ~2M params) | [`ml`](ml), [`model`](model) | v0, trained on synthetic + public data |
+| iOS app + keyboard extension | [`apps/ios`](apps/ios) | Simulator build + tests pass; not yet on a device |
+| Android app + IME | [`apps/android`](apps/android) | Build + unit tests pass; not yet on a device |
+| Dataset discovery crawler | [`tools/scout`](tools/scout) | Working |
+| Word frequency list for suggestions | [`data/wordlist`](data/wordlist) | 100k words + 200k bigrams |
 
-page = cv2.imread("input/neat.jpg")
-boxes = segment_words(page)
+**Model v0 accuracy** on real handwriting from writers not seen in training (MKP barakhadi set): **82% top-1, 94% top-5**. Digits: 96–97% top-1. All of its stroke training data is synthetic (font glyphs → skeleton strokes → augmentation). Accuracy on finger-drawn input will improve as contributions come in. Known confusions: ચ/ય and ર/૨.
+
+## How it works
+```
+strokes ─► rasterize (64×64, shared contract) ─► small CNN (Core ML / ONNX) ─► top-k candidates
+                                                                    └─► + word completions
+```
+- [`shared/charset.json`](shared/charset.json) has 499 labels:
+  - vowels, consonants, ક્ષ/જ્ઞ/શ્ર/ત્ર, digits and signs (tier 1)
+  - barakhadi (tier 2)
+- [`shared/MODEL_CONTRACT.md`](shared/MODEL_CONTRACT.md) defines the model input. The rasterizer is ported identically to Python, Swift, Kotlin and JS, verified against [`shared/raster_fixtures.json`](shared/raster_fixtures.json).
+- [`shared/STROKE_FORMAT.md`](shared/STROKE_FORMAT.md) is the sample schema shared by the site and the apps.
+
+## Repo layout
+```
+apps/collect     contribution + try-the-model website (Node/TS, Postgres, Railway)
+apps/ios         SwiftUI app + keyboard extension (XcodeGen)
+apps/android     Kotlin app + InputMethodService (ONNX Runtime)
+ml               training, synthetic data, export (PyTorch → Core ML / ONNX)
+model            current exported model, labels, metadata
+shared           charset, model contract, stroke format, golden fixtures
+tools/scout      dataset discovery + safe harvester
+tools/wordlist   builds data/wordlist from Leipzig (CC BY) + IndicCorp v2 (CC0)
+tools/collect_export  pulls contributed samples into training format
+docs             plan and research (literature review, dataset catalog)
+src/gujarati_seg  word-gap segmentation for scanned pages (OpenCV library + CLI)
 ```
 
-From a shell, write one crop per box and a page with the boxes drawn on it:
+## Quick start
+```sh
+# Train / export (Apple Silicon, uv)
+uv venv --python 3.12 ml/.venv && VIRTUAL_ENV=ml/.venv uv pip install -r ml/pyproject.toml
+ml/.venv/bin/python ml/train.py --tier 2      # see ml/README.md
+ml/.venv/bin/python ml/export.py
 
-```bash
-python -m gujarati_seg input/neat.jpg --out out_dir
+# Publish a new model to the website
+node apps/collect/scripts/publish_model.ts
+
+# Apps
+cd apps/ios && xcodegen generate && open GujaratiHW.xcodeproj
+cd apps/android && ./gradlew assembleDebug
 ```
+Each component's README has details.
 
-That creates `out_dir/overlay.png`, `out_dir/crops/000.png`, …, and `out_dir/boxes.json`.
+## Docs
+- [Plan & roadmap](docs/PLAN.md)
+- [Literature review](docs/research/literature_review.md)
+- [Dataset catalog](docs/research/datasets.md)
 
-## Install
+## Data & licenses
+- **Code:** MIT ([LICENSE](LICENSE)).
+- **Public training data:**
+  - [MKP Gujarati Handwritten Characters](https://huggingface.co/datasets/Meet1265/Gujarati-Handwritten-Characters-Dataset) (Apache-2.0)
+  - Gujarat-HWD digits (CC BY 4.0)
+  - jaymistry456 digits (MIT)
+- **Fonts for synthetic data:** Google Fonts (OFL) and system fonts. Fonts are not redistributed.
+- **Word list:** derived from the Leipzig Corpora Collection (CC BY 4.0) and IndicCorp v2 (CC0). See [`data/wordlist/SOURCES.md`](data/wordlist/SOURCES.md).
 
-```bash
-pip install -e ".[dev]"
-pytest
-ruff check .
+## Word segmentation (offline pages)
+The original 2022 experiment is now a small package, `gujarati_seg`. It splits a photographed
+handwritten page into word boxes using the gaps between words. It does not recognize characters
+and is independent of the keyboard.
+
+```sh
+pip install -e ".[dev]"            # repo root; numpy + opencv-python-headless
+python -m gujarati_seg input/neat.jpg --out out_dir   # overlay.png, crops/, boxes.json
+pytest tests
 ```
-
-Runtime dependencies are `opencv-python-headless` and `numpy`. The library never opens a window and never reads a hardcoded sample path.
-
-## Samples
-
-`input/neat_one_line.jpg` is one line. `input/neat.jpg` is the same hand on three lines. Tests check that each page yields at least one box, that every box stays inside the image, and that the box count is stable across calls.
-
-## Roadmap
-
-Recognition is not in this package yet. The intended path, limited to datasets whose terms are clear enough to script:
-
-1. **Word boxes** (this package), so a later model can see one word at a time.
-2. **Isolated-character data.** [Meet1265 Gujarati Handwritten Characters](https://huggingface.co/datasets/Meet1265/Gujarati-Handwritten-Characters-Dataset) is 432 akshar classes (about 8,230 images) and is published on Kaggle as Apache-2.0. [Goel’s Gujarati handwritten digits](https://github.com/Parth-Goel/gujarati-handwritten-digit-dataset) is a 0–9 set that requires citation and has no SPDX license.
-3. **Tiny classifiers** on those two sets (a digit CNN, then a 432-way akshar CNN), before any full-page recognizer.
-4. **Word-level sets that are not scripted here** until the license is actually known: [IIIT-INDIC-HW-WORDS Gujarati](https://ilocr.iiit.ac.in/dataset/16/) (license not stated on the download page) and the IEEE DataPort Gujarati sets (GHD, PHDIndic_11), which sit behind a login.
-
-A follow-up adds fetch scripts, `DATASETS.md`, and those baselines. This README will point at that note once it exists. Dataset images and trained weights stay out of git.

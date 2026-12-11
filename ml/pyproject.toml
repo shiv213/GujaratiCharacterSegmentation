@@ -1,0 +1,27 @@
+[project]
+name = "gujhw"
+version = "0.1.0"
+description = "Gujarati handwritten character recognizer (training + export)"
+requires-python = ">=3.12,<3.13"
+dependencies = [
+  "torch>=2.4",
+  "torchvision",
+  "numpy",
+  "pillow",
+  "opencv-python-headless",
+  "scikit-image",
+  "fonttools",
+  "uharfbuzz",
+  "freetype-py",
+  "coremltools>=8.0",
+  "onnx",
+  "onnxruntime",
+  "onnxscript",
+  "pytest",
+]
+
+[tool.setuptools]
+packages = ["gujhw"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
