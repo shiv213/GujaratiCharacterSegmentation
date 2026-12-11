@@ -52,6 +52,7 @@ tools/scout      dataset discovery + safe harvester
 tools/wordlist   builds data/wordlist from Leipzig (CC BY) + IndicCorp v2 (CC0)
 tools/collect_export  pulls contributed samples into training format
 docs             plan and research (literature review, dataset catalog)
+src/gujarati_seg  word-gap segmentation for scanned pages (OpenCV library + CLI)
 ```
 
 ## Quick start
@@ -84,4 +85,13 @@ Each component's README has details.
 - **Fonts for synthetic data:** Google Fonts (OFL) and system fonts. Fonts are not redistributed.
 - **Word list:** derived from the Leipzig Corpora Collection (CC BY 4.0) and IndicCorp v2 (CC0). See [`data/wordlist/SOURCES.md`](data/wordlist/SOURCES.md).
 
-The original word-segmentation experiment (`word_segmentation.py`, `input/`) is kept at the repo root.
+## Word segmentation (offline pages)
+The original 2022 experiment is now a small package, `gujarati_seg`. It splits a photographed
+handwritten page into word boxes using the gaps between words. It does not recognize characters
+and is independent of the keyboard.
+
+```sh
+pip install -e ".[dev]"            # repo root; numpy + opencv-python-headless
+python -m gujarati_seg input/neat.jpg --out out_dir   # overlay.png, crops/, boxes.json
+pytest tests
+```
